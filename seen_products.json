@@ -5267,19 +5267,19 @@
    "url": "https://kairyu.fr/products/159-magneton"
   },
   "16084396802383": {
-   "available": true,
+   "available": false,
    "price": 4.9,
    "title": "040 Tortipouss",
    "url": "https://kairyu.fr/products/040-tortipouss"
   },
   "16084399817039": {
-   "available": true,
+   "available": false,
    "price": 4.9,
    "title": "041 Ouisticram",
    "url": "https://kairyu.fr/products/041-ouisticram"
   },
   "16084401717583": {
-   "available": true,
+   "available": false,
    "price": 7.9,
    "title": "042 Tiplouf",
    "url": "https://kairyu.fr/products/042-tiplouf"
@@ -6425,37 +6425,37 @@
    "url": "https://kairyu.fr/products/039-carapuce"
   },
   "16267127619919": {
-   "available": true,
+   "available": false,
    "price": 4.9,
    "title": "043 Brindibou",
    "url": "https://kairyu.fr/products/043-brindibou"
   },
   "16267127652687": {
-   "available": true,
+   "available": false,
    "price": 4.9,
    "title": "044 Flamiaou",
    "url": "https://kairyu.fr/products/044-flamiaou"
   },
   "16267127685455": {
-   "available": true,
+   "available": false,
    "price": 4.9,
    "title": "045 Otaquin",
    "url": "https://kairyu.fr/products/045-otaquin"
   },
   "16267127750991": {
-   "available": true,
+   "available": false,
    "price": 9.9,
    "title": "046 Germignon",
    "url": "https://kairyu.fr/products/046-germignon"
   },
   "16267127783759": {
-   "available": true,
+   "available": false,
    "price": 9.9,
    "title": "047 Héricendre",
    "url": "https://kairyu.fr/products/047-hericendre"
   },
   "16267127816527": {
-   "available": true,
+   "available": false,
    "price": 11.9,
    "title": "048 Kaiminus",
    "url": "https://kairyu.fr/products/048-kaiminus"
@@ -22906,7 +22906,7 @@
   },
   "15026041651525": {
    "available": false,
-   "price": 27.0,
+   "price": 28.0,
    "title": "Boosters en LOOSE - 151 EV3.5 (sortie de coffret)",
    "url": "https://masterset.store/products/boosters-en-loose-151-ev3-5-sortie-de-coffret"
   },
@@ -37497,9 +37497,9 @@
    "url": "https://pika-boutique.fr/products/display-sv10-glory-of-team-rocket-jap"
   },
   "10261714239752": {
-   "available": false,
-   "price": 160.0,
-   "title": "ETB Rivalités Destinées - EV10",
+   "available": true,
+   "price": 150.0,
+   "title": "ETB Rivalités Destinées - EV10 (scellage abimé)",
    "url": "https://pika-boutique.fr/products/etb-rivalites-destinees-ev10-defaut-de-scellage"
   },
   "10331766128904": {
@@ -44527,7 +44527,7 @@
    "url": "https://www.pokemillon.com/products/riftbound-league-of-legends-tcg-deck-jinx"
   },
   "14886123569475": {
-   "available": true,
+   "available": null,
    "price": 199.9,
    "title": "Riftbound: League of Legends TCG | Set One: Origins Booster Display 24 Sobres",
    "url": "https://www.pokemillon.com/products/league-of-legends-booster-display"
@@ -44545,7 +44545,7 @@
    "url": "https://www.pokemillon.com/products/bundle-chispas-fulgurantes"
   },
   "14886845284675": {
-   "available": true,
+   "available": null,
    "price": 4.9,
    "title": "Magic | Play Booster Tarkir: Dragonstorm",
    "url": "https://www.pokemillon.com/products/magic-play-booster-tarkir-dragonstorm"
@@ -49369,7 +49369,7 @@
    "url": "https://www.pokemillon.com/products/gundam-tcg-starter-deck-display-st-09-destiny-ignition"
   },
   "15293651779907": {
-   "available": true,
+   "available": false,
    "price": 49.9,
    "title": "Weiss Schwarz | Booster Box 12 Sobre Sousou no Frieren new edition",
    "url": "https://www.pokemillon.com/products/weiss-schwarz-booster-box-12-sobre-sousou-no-frieren-new-edition"
@@ -53125,7 +53125,7 @@
    "url": "https://www.pokemillon.com/products/sobre-gundam-store-tournament-participation-pack-02-winner-pack"
   },
   "15382756622659": {
-   "available": true,
+   "available": false,
    "price": 32.9,
    "title": "Alolan Vulpix (GRI 21) Guardians Rising Toys R Us",
    "url": "https://www.pokemillon.com/products/alolan-vulpix-gri-21-guardians-rising-toys-r-us"
@@ -55417,7 +55417,7 @@
    "url": "https://www.pokemillon.com/products/caja-16-sobres-juicy-honey-deluxe-2026-18-anos"
   },
   "15472303243587": {
-   "available": false,
+   "available": true,
    "price": 33.99,
    "title": "Dream Painting Gengar Set 1.0 151 Figure Set",
    "url": "https://www.pokemillon.com/products/dream-painting-gengar-set-1-0-151-figure-set"
@@ -56151,7 +56151,7 @@
   "15493496439107": {
    "available": true,
    "price": 39.9,
-   "title": "Weiss Schwarz | Booster Box 10 Touhou Project ～ Black and White Lotus Land",
+   "title": "Weiss Schwarz | Booster Box 10 Sobres Touhou Project ～ Black and White Lotus Land",
    "url": "https://www.pokemillon.com/products/weiss-schwarz-booster-box-10-touhou-project-black-and-white-lotus-land"
   },
   "15493497127235": {
@@ -56393,6 +56393,36 @@
    "price": 4.9,
    "title": "Magic Sobre Reality Fracture | Realidad Fracturada",
    "url": "https://www.pokemillon.com/products/magic-sobre-reality-fracture-realidad-fracturada"
+  },
+  "15500192514371": {
+   "available": true,
+   "price": 249.9,
+   "title": "Club Legacyz Icons 6th Edition Holiday Football Cards Display 10 Sobres",
+   "url": "https://www.pokemillon.com/products/club-legacyz-icons-6th-edition-holiday-football-cards-display-10-sobres"
+  },
+  "15500193005891": {
+   "available": true,
+   "price": 49.9,
+   "title": "Yu-Gi-Oh! | Booster Box 24 Sobres Glorious Victors",
+   "url": "https://www.pokemillon.com/products/yu-gi-oh-booster-box-24-sobres-glorious-victors"
+  },
+  "15500194021699": {
+   "available": true,
+   "price": 59.9,
+   "title": "One Piece Illustration Box Vol 9 Shanks & Beckman",
+   "url": "https://www.pokemillon.com/products/one-piece-illustration-box-vol-9-shanks-beckman"
+  },
+  "15500194283843": {
+   "available": true,
+   "price": 59.9,
+   "title": "One Piece Illustration Box Vol 10 Sanji & Pudding",
+   "url": "https://www.pokemillon.com/products/one-piece-illustration-box-vol-10-sanji-pudding"
+  },
+  "15500194611523": {
+   "available": true,
+   "price": 39.9,
+   "title": "Weiss Schwarz | Booster Box 10 Sobres Forbidden Door",
+   "url": "https://www.pokemillon.com/products/weiss-schwarz-booster-box-10-sobres-forbidden-door"
   },
   "7430823411958": {
    "available": false,
@@ -63279,7 +63309,7 @@
    "url": "https://www.relictcg.com/products/display-flesh-and-blood-super-slam-en"
   },
   "15633602740569": {
-   "available": true,
+   "available": false,
    "price": 40.0,
    "title": "Armory Deck - Pleiades - Flesh and Blood - FR",
    "url": "https://www.relictcg.com/products/armory-deck-pleiades-flesh-and-blood-fr"
@@ -66957,7 +66987,7 @@
    "url": "https://www.relictcg.com/products/duplicate-2101-pokefight-tournoi-league-challenge-1"
   },
   "16264500052313": {
-   "available": true,
+   "available": false,
    "price": 60.0,
    "title": "Armory Deck - Hala - Flesh and Blood - FR",
    "url": "https://www.relictcg.com/products/armory-deck-hala-flesh-and-blood-fr-copie"
@@ -67641,7 +67671,7 @@
    "url": "https://www.relictcg.com/products/duplicate-1708-pokefight-special-worlds"
   },
   "16335230107993": {
-   "available": true,
+   "available": false,
    "price": 40.0,
    "title": "Armory Deck - Arakni - Flesh and Blood - FR",
    "url": "https://www.relictcg.com/products/armory-deck-arakni-flesh-and-blood-fr"
@@ -70605,7 +70635,7 @@
    "url": "https://www.relictcg.com/products/duplicate-1208-classic-constructed-6"
   },
   "16771644752217": {
-   "available": true,
+   "available": false,
    "price": 12.0,
    "title": "SKIRMISH - Riftbound - Radiance - 29 Nov 2026",
    "url": "https://www.relictcg.com/products/relic-skirmish-riftbound-radiance"
@@ -75479,7 +75509,7 @@
    "url": "https://strikegames.shop/products/pokemon-collection-illustration-premiers-partenaires-serie-1-fr"
   },
   "16261887230296": {
-   "available": true,
+   "available": false,
    "price": 199.99,
    "title": "Pokémon EV 8.5 - Evolutions Prismatiques - Collection Super Premium | FR",
    "url": "https://strikegames.shop/products/pokemon-ev-8-5-evolutions-prismatiques-collection-super-premium-fr"
@@ -84589,7 +84619,7 @@
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-le-roi-cramoisi-star-blzd-fr036"
   },
   "15570974343516": {
-   "available": true,
+   "available": false,
    "price": 2.9,
    "title": "Yu-Gi-Oh! Dragon aux Épées Cramoisi : UR BLZD-FR037",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-dragon-aux-epees-cramoisi-ur-blzd-fr037"
@@ -90511,7 +90541,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-duo-pack-de-2-boosters-octobre-2026-ectoplasma-mimiqui-et-marshadow"
   },
   "15855167570268": {
-   "available": true,
+   "available": false,
    "price": 69.9,
    "title": "Pokémon - Lot de 6 boosters ME05.5 : 30e Anniversaire",
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-6-boosters-me05-5-30e-anniversaire"
