@@ -539,14 +539,14 @@
    "url": "https://flashstore.es/producto/pokemon-ruby-sapphire-ex-2004-treecko/"
   },
   "106329": {
-   "available": false,
+   "available": true,
    "price": 15.9,
    "title": "Pokemon Ruby Sapphire Ex 2004 Ralts",
    "url": "https://flashstore.es/producto/pokemon-ruby-sapphire-ex-2004-ralts/"
   },
   "106334": {
-   "available": false,
-   "price": 12.9,
+   "available": true,
+   "price": 13.9,
    "title": "Pokemon Ruby Sapphire Ex 2004 Machamp",
    "url": "https://flashstore.es/producto/pokemon-ruby-sapphire-ex-2004-machamp/"
   },
@@ -1101,7 +1101,7 @@
   "coffret-pokemon-collection-classeur-30e-anniversaire-me05_5-scelle-francais": {
    "available": null,
    "price": null,
-   "title": "Coffret - Pokemon - Collection Classeur - 30e Anniversaire - ME05.5 - Scellé - Français",
+   "title": "coffret pokemon collection classeur 30e anniversaire me05_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-classeur-30e-anniversaire-me05_5-scelle-francais.html"
   },
   "coffret-pokemon-collection-creation-de-deck-scelle-francais": {
@@ -1534,7 +1534,7 @@
   },
   "10034340102473": {
    "available": false,
-   "price": 31.0,
+   "price": 32.0,
    "title": "Pokémon TCG - Booster Bundle Perfect Order (Ingles & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-perfect-order-ingles-espanol"
   },
@@ -1600,7 +1600,7 @@
   },
   "10112622821705": {
    "available": false,
-   "price": 223.0,
+   "price": 224.0,
    "title": "Dragon Ball - FB09 Dual Evolution [Fusion World] (Inglés)",
    "url": "https://www.jjcollection.es/products/dragon-ball-fb09-dual-evolution-fusion-world-ingles"
   },
@@ -1612,7 +1612,7 @@
   },
   "10112687833417": {
    "available": false,
-   "price": 1089.0,
+   "price": 1090.0,
    "title": "Pokémon TCG - Case X6 Booster box Perfect Order (Español & Ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x6-booster-box-perfect-order-espanol-ingles"
   },
@@ -1798,7 +1798,7 @@
   },
   "10188440273225": {
    "available": false,
-   "price": 368.0,
+   "price": 369.0,
    "title": "Pokémon TCG - Team Rocket's Moltres ex Ultra Premium Collection (ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-ingles"
   },
@@ -2122,7 +2122,7 @@
   },
   "10383793324361": {
    "available": false,
-   "price": 184.0,
+   "price": 185.0,
    "title": "Pokémon TCG - 30th Celebration Collection Display Gift Box - Espeon ex & Umbreon ex (Chino) (exterior dañado)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-collection-display-gift-box-espeon-ex-umbreon-ex-chino"
   },
@@ -2470,7 +2470,7 @@
   },
   "9788790800713": {
    "available": true,
-   "price": 22.3,
+   "price": 22.31,
    "title": "JJ COLLECTION - GIFT CARD",
    "url": "https://www.jjcollection.es/products/jj-collection-gift-card"
   },
@@ -2518,7 +2518,7 @@
   },
   "9814632399177": {
    "available": true,
-   "price": 223.0,
+   "price": 224.0,
    "title": "Pokémon TCG - Special Box Pokémon Center Tohoku (Japonés)",
    "url": "https://www.jjcollection.es/products/special-box-pokemon-center-tohoku-pokemon-tcg-japones"
   },
@@ -2638,7 +2638,7 @@
   },
   "9900877349193": {
    "available": false,
-   "price": 145.0,
+   "price": 146.0,
    "title": "Riftbound League of Legends - SpiritForged Booster Box (Inglés)",
    "url": "https://www.jjcollection.es/products/piritforged-booster-box-24"
   },
@@ -2667,7 +2667,7 @@
    "url": "https://www.jjcollection.es/products/mega-evoluciones-phantasmal-flames-booster-box-36-sobres-espanol"
   },
   "9912797626697": {
-   "available": true,
+   "available": false,
    "price": 79.0,
    "title": "Pokémon TCG - Elite Trainer Box Phantasmal Flames Mega Evolution (Español) (dañada)",
    "url": "https://www.jjcollection.es/products/mega-evolution-phantasmal-flames-elite-trainer-box-espanol"
@@ -2873,7 +2873,7 @@
    "url": "https://kairyu.fr/products/scelle-display-ev09-aventures-ensemble-fr"
   },
   "15132311322959": {
-   "available": true,
+   "available": null,
    "price": 74.9,
    "title": "[SCELLE] Elite Trainer Box EV09 - Aventures Ensemble [FR]",
    "url": "https://kairyu.fr/products/scelle-elite-trainer-box-ev09-aventures-ensemble-fr"
@@ -3203,7 +3203,7 @@
    "url": "https://kairyu.fr/products/167-159-reshiram-de-n-copie"
   },
   "15558594986319": {
-   "available": true,
+   "available": false,
    "price": 2.9,
    "title": "170/159 Moumouton de Nabil",
    "url": "https://kairyu.fr/products/169-159-sonistrelle-copie"
@@ -3557,7 +3557,7 @@
    "url": "https://kairyu.fr/products/229-182-sulfura-ex-de-la-team-rocket-copie"
   },
   "15563005690191": {
-   "available": true,
+   "available": false,
    "price": 74.9,
    "title": "234/182 Nostenfer ex de la Team Rocket",
    "url": "https://kairyu.fr/products/233-182-nidoking-ex-de-la-team-rocket-copie"
@@ -3569,7 +3569,7 @@
    "url": "https://kairyu.fr/products/234-182-nostenfer-ex-de-la-team-rocket-copie"
   },
   "15563006148943": {
-   "available": true,
+   "available": false,
    "price": 59.9,
    "title": "236/182 Aventure de Luth",
    "url": "https://kairyu.fr/products/235-182-dogrino-ex-de-pepper-copie"
@@ -4409,7 +4409,7 @@
    "url": "https://kairyu.fr/products/146-132-marshadow-copie"
   },
   "15920456171855": {
-   "available": true,
+   "available": false,
    "price": 3.9,
    "title": "149/132 Gribouraigne",
    "url": "https://kairyu.fr/products/148-132-spiritomb-copie"
@@ -4631,7 +4631,7 @@
    "url": "https://kairyu.fr/products/102-094-axoloto-de-paldea-copie"
   },
   "15922021597519": {
-   "available": true,
+   "available": false,
    "price": 2.9,
    "title": "104/094 Togedemaru",
    "url": "https://kairyu.fr/products/103-094-salarsen-copie"
@@ -4661,7 +4661,7 @@
    "url": "https://kairyu.fr/products/113-094-mega-sharpedo-ex-copie"
   },
   "15922031493455": {
-   "available": true,
+   "available": false,
    "price": 1.9,
    "title": "117/094 Chalumeau",
    "url": "https://kairyu.fr/products/116-094-cage-de-combat-copie"
@@ -4679,7 +4679,7 @@
    "url": "https://kairyu.fr/products/123-094-echange-copie"
   },
   "15922035065167": {
-   "available": true,
+   "available": false,
    "price": 19.9,
    "title": "126/094 Motisma ex",
    "url": "https://kairyu.fr/products/125-094-mega-draceufeu-x-ex-copie"
@@ -4709,7 +4709,7 @@
    "url": "https://kairyu.fr/products/130-094-mega-dracaufeu-x-ex-copie"
   },
   "15966236868943": {
-   "available": true,
+   "available": false,
    "price": 1.9,
    "title": "010/217 Méga-Méganium ex",
    "url": "https://kairyu.fr/products/003-217-rafflesia-derika-ex-copie"
@@ -5285,7 +5285,7 @@
    "url": "https://kairyu.fr/products/042-tiplouf"
   },
   "16085004616015": {
-   "available": true,
+   "available": false,
    "price": 7.9,
    "title": "002/106 Deoxys",
    "url": "https://kairyu.fr/products/002-106-deoxys"
@@ -5357,7 +5357,7 @@
    "url": "https://kairyu.fr/products/091-088-flambusard-copie"
   },
   "16091107426639": {
-   "available": true,
+   "available": false,
    "price": 19.9,
    "title": "094/088 Mélofée",
    "url": "https://kairyu.fr/products/093-088-dedenne-copie"
@@ -5861,7 +5861,7 @@
    "url": "https://kairyu.fr/products/064-086-cobaltium-ex-copie-1"
   },
   "16143887171919": {
-   "available": true,
+   "available": false,
    "price": 5.9,
    "title": "088/086 Grenousse",
    "url": "https://kairyu.fr/products/065-086-mega-kravarech-ex-copie"
@@ -6143,7 +6143,7 @@
    "url": "https://kairyu.fr/products/088-084-oratoria-copie-1"
   },
   "16247570235727": {
-   "available": true,
+   "available": false,
    "price": 2.9,
    "title": "092/084 Roublenard",
    "url": "https://kairyu.fr/products/091-084-sinistrail-copie"
@@ -6851,7 +6851,7 @@
    "url": "https://kairyu.fr/products/scelle-duopack-blister-octobre-2026-me04-me05-fr"
   },
   "16389941264719": {
-   "available": true,
+   "available": null,
    "price": 259.9,
    "title": "[SCELLE] Display ME06 - Règne Delta [FR]",
    "url": "https://kairyu.fr/products/scelle-display-me06-regne-delta-fr"
@@ -6899,7 +6899,7 @@
    "url": "https://kairyu.fr/products/054-128-pikachu-ex"
   },
   "16423306494287": {
-   "available": true,
+   "available": false,
    "price": 1.9,
    "title": "064/128 Mewtwo ex",
    "url": "https://kairyu.fr/products/064-128-mewtwo-ex"
@@ -7553,7 +7553,7 @@
    "url": "https://kairyu.fr/products/master-set-master-set-me04-chaos-ascendant-fr"
   },
   "16501984133455": {
-   "available": true,
+   "available": null,
    "price": 24.9,
    "title": "[SCELLE] Coffret Exagide ex [FR]",
    "url": "https://kairyu.fr/products/scelle-coffret-exagide-ex-fr"
@@ -7733,7 +7733,7 @@
    "url": "https://kairyu.fr/products/scelle-elite-trainer-box-eb10-astres-radieux-fr"
   },
   "7794671059203": {
-   "available": true,
+   "available": null,
    "price": 79.9,
    "title": "[SCELLE] Coffret Pikachu 4.5 Destinées Radieuses [FR]",
    "url": "https://kairyu.fr/products/scelle-coffret-pikachu-4-5-destinees-radieusesfr"
@@ -7811,7 +7811,7 @@
    "url": "https://kairyu.fr/products/041-203-givrali-vmax"
   },
   "7802920435971": {
-   "available": null,
+   "available": true,
    "price": 1.9,
    "title": "048/203 Hydragla V",
    "url": "https://kairyu.fr/products/048-203-hydragla-v"
@@ -7829,7 +7829,7 @@
    "url": "https://kairyu.fr/products/058-203-galvagon-v"
   },
   "7802922270979": {
-   "available": null,
+   "available": true,
    "price": 2.9,
    "title": "059/203 Galvalgon VMax",
    "url": "https://kairyu.fr/products/059-203-galvalgon-vmax"
@@ -8711,7 +8711,7 @@
    "url": "https://kairyu.fr/products/268-264-mew-vmax"
   },
   "7875970269443": {
-   "available": true,
+   "available": false,
    "price": 14.9,
    "title": "267/264 Fulgudog-VMAX",
    "url": "https://kairyu.fr/products/267-264-fulgudog-vmax"
@@ -9827,7 +9827,7 @@
    "url": "https://kairyu.fr/products/019-025-yveltal"
   },
   "7877407932675": {
-   "available": true,
+   "available": false,
    "price": 9.9,
    "title": "015/132 Electhor de Rocket",
    "url": "https://kairyu.fr/products/032-025-rockets-zapdos"
@@ -9851,7 +9851,7 @@
    "url": "https://kairyu.fr/products/solgaleo-021-025"
   },
   "7877408915715": {
-   "available": true,
+   "available": false,
    "price": 14.9,
    "title": "008/082 Leviator Obscur",
    "url": "https://kairyu.fr/products/030-025-leviator-obscur"
@@ -13919,13 +13919,13 @@
    "url": "https://kairyu.fr/products/sv02-sv94-brindibou"
   },
   "7924036993283": {
-   "available": true,
+   "available": false,
    "price": 5.9,
    "title": "SV03/SV94 Efflèche",
    "url": "https://kairyu.fr/products/sv03-sv94-effleche"
   },
   "7924037091587": {
-   "available": true,
+   "available": false,
    "price": 5.9,
    "title": "SV04/SV94 Sovkipou",
    "url": "https://kairyu.fr/products/sv04-sv94-sovkipou"
@@ -16511,7 +16511,7 @@
    "url": "https://kairyu.fr/products/180-165-amonita-1"
   },
   "8711685243215": {
-   "available": true,
+   "available": false,
    "price": 23.9,
    "title": "182/165 Florizarre ex",
    "url": "https://kairyu.fr/products/182-165-florizarre-ex"
@@ -17723,7 +17723,7 @@
    "url": "https://kairyu.fr/products/206-91-rongrigou"
   },
   "8934479331663": {
-   "available": true,
+   "available": false,
    "price": 3.9,
    "title": "207/091 Gourmelet",
    "url": "https://kairyu.fr/products/207-91-gourmelet"
@@ -17753,7 +17753,7 @@
    "url": "https://kairyu.fr/products/211-91-flamenroule"
   },
   "8934481428815": {
-   "available": true,
+   "available": false,
    "price": 1.9,
    "title": "212/091 Foretress ex",
    "url": "https://kairyu.fr/products/212-91-foretress-ex"
@@ -17801,7 +17801,7 @@
    "url": "https://kairyu.fr/products/219-91-terraiste-de-paldea-ex"
   },
   "8934485426511": {
-   "available": true,
+   "available": false,
    "price": 2.9,
    "title": "220/091 Bruyverne ex",
    "url": "https://kairyu.fr/products/220-91-bruyverne-ex"
@@ -18179,7 +18179,7 @@
    "url": "https://kairyu.fr/products/187-162-felinferno-ex"
   },
   "9037913424207": {
-   "available": true,
+   "available": false,
    "price": 3.9,
    "title": "188/162 Feu-Perçant ex",
    "url": "https://kairyu.fr/products/188-162-feu-percant-ex"
@@ -18197,7 +18197,7 @@
    "url": "https://kairyu.fr/products/190-162-triopikeau-ex"
   },
   "9037914997071": {
-   "available": true,
+   "available": false,
    "price": 2.9,
    "title": "191/162 Chef-de-Fer ex",
    "url": "https://kairyu.fr/products/191-162-chef-de-fer-ex"
@@ -18215,7 +18215,7 @@
    "url": "https://kairyu.fr/products/193-162-ectoplasma-ex"
   },
   "9037916373327": {
-   "available": true,
+   "available": false,
    "price": 2.9,
    "title": "194/162 Farigiraf ex",
    "url": "https://kairyu.fr/products/194-162-farigiraf-ex"
@@ -18347,7 +18347,7 @@
    "url": "https://kairyu.fr/products/216-162-chef-de-fer-ex"
   },
   "9037945798991": {
-   "available": true,
+   "available": false,
    "price": 19.9,
    "title": "217/162 Roc-de-Fer ex",
    "url": "https://kairyu.fr/products/217-162-roc-de-fer-ex"
@@ -55522,7 +55522,7 @@
    "available": true,
    "price": 4.9,
    "title": "One Piece | Sobres Romance Dawn OP-01",
-   "url": "https://www.pokemillon.com/products/one-piece-sobres-romance-dawn-op-01"
+   "url": "https://www.pokemillon.com/products/one-piece-sobre-op-01"
   },
   "15477868560707": {
    "available": false,
@@ -61437,7 +61437,7 @@
    "url": "https://www.relictcg.com/products/deck-commander-blitz-de-marqueurs-final-fantasy™-fr"
   },
   "15283517981017": {
-   "available": true,
+   "available": false,
    "price": 80.0,
    "title": "Deck Commander - Héritiers et Magie - Final Fantasy™ - FR",
    "url": "https://www.relictcg.com/products/deck-commander-heritiers-et-magie-final-fantasy™-fr"
@@ -64299,7 +64299,7 @@
    "url": "https://www.relictcg.com/products/duplicate-lorcana-championnat-de-set-le-regne-de-jafar"
   },
   "15821404799321": {
-   "available": true,
+   "available": false,
    "price": 290.0,
    "title": "Lot de 4 Decks Commander - Magic the Gathering : Final Fantasy™ - FR",
    "url": "https://www.relictcg.com/products/lot-de-4-decks-commander-magic-the-gathering-final-fantasy™-fr"
@@ -65781,7 +65781,7 @@
    "url": "https://www.relictcg.com/products/mega-dracaufeu-x-sar-ex-125-094-me02-ccc-9-5-fr"
   },
   "16093522264409": {
-   "available": true,
+   "available": false,
    "price": 200.0,
    "title": "Dracaufeu 3/132 - D&P Merveilles Secrètes- PCA 8 - FR",
    "url": "https://www.relictcg.com/products/dracaufeu-3-132-d-p-merveilles-secretes-pca-8-fr"
@@ -70449,7 +70449,7 @@
    "url": "https://www.relictcg.com/products/booster-chapitre-14-disney-lorcana-hyperia-city-fr"
   },
   "16674385887577": {
-   "available": true,
+   "available": false,
    "price": 96.0,
    "title": "Display Lorcana Chapitre 14 : Hyperia City - FR",
    "url": "https://www.relictcg.com/products/display-lorcana-chapitre-14-hyperia-city-fr"
@@ -70791,7 +70791,7 @@
    "url": "https://www.relictcg.com/products/duplicate-seance-decouverte-flesh-and-blood-85"
   },
   "16771379134809": {
-   "available": true,
+   "available": false,
    "price": 0.0,
    "title": "01/12 Armory Classic Constructed - 1 Dec 2026",
    "url": "https://www.relictcg.com/products/duplicate-0809-armory-silver-age-7"
@@ -75419,7 +75419,7 @@
    "url": "https://strikegames.shop/products/pokemon-eb-02-evolutions-a-paldea-display-36-boosters-fr"
   },
   "15790472233304": {
-   "available": true,
+   "available": false,
    "price": 12.99,
    "title": "Pokémon - Duopack Écarlate et Violet & Mascarade Crépusculaire - EV1 & EV6 | FR",
    "url": "https://strikegames.shop/products/pokemon-duopack-ecarlate-et-violet-mascarade-crepusculaire-ev1-ev6-fr"
@@ -75671,7 +75671,7 @@
    "url": "https://strikegames.shop/products/pokemon-me-6-regne-delta-booster-blister-unitaire-fr"
   },
   "16256769655128": {
-   "available": true,
+   "available": false,
    "price": 35.99,
    "title": "Pokémon ME 6 - Règne Delta - Bundle | FR",
    "url": "https://strikegames.shop/products/pokemon-me-6-regne-delta-bundle-fr"
@@ -90733,13 +90733,13 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-duo-pack-de-2-boosters-octobre-2026-ectoplasma-mimiqui-et-marshadow"
   },
   "15855167570268": {
-   "available": false,
+   "available": true,
    "price": 69.9,
    "title": "Pokémon - Lot de 6 boosters ME05.5 : 30e Anniversaire",
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-6-boosters-me05-5-30e-anniversaire"
   },
   "15855182938460": {
-   "available": false,
+   "available": true,
    "price": 399.9,
    "title": "Pokémon - Display de 10 Mini Tin ME05.5 : 30e Anniversaire",
    "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
@@ -93128,7 +93128,7 @@
   },
   "15926358704476": {
    "available": true,
-   "price": 3.9,
+   "price": 5.9,
    "title": "Riftbound - Mordekaiser, Dominateur : EPIC RAD-137/167 FR",
    "url": "https://tradingcardsxxx.fr/products/riftbound-mordekaiser-dominateur-epic-rad-137-167-fr"
   },
@@ -93823,7 +93823,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-figurine-30e-anniversaire-me05-5-mew"
   },
   "15949995245916": {
-   "available": true,
+   "available": false,
    "price": 89.9,
    "title": "Pokémon - Coffret Collection Premium 30e Anniversaire ME05.5 : Métamorph",
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-30e-anniversaire-me05-5-metamorph"
@@ -93986,7 +93986,7 @@
   },
   "15956359283036": {
    "available": false,
-   "price": 19.9,
+   "price": 24.9,
    "title": "Cyberpunk TCG | Johnny Silverhand - N'abandonne Jamais Le Combat : EPIC MS01-011",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-johnny-silverhand-nabandonne-jamais-le-combat-epic-ms01-011"
   },
@@ -96362,7 +96362,7 @@
   },
   "15967488147804": {
    "available": true,
-   "price": 3.9,
+   "price": 5.9,
    "title": "Yu-Gi-Oh! Trancheur Gordien : UR MAMS-FR108",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-trancheur-gordien-ur-mams-fr108"
   },
