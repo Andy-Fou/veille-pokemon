@@ -34,7 +34,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 279.0,
+   "price": 278.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -43,7 +43,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 279.0,
+   "price": 278.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -1744,7 +1744,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 139.9,
+   "price": 109.9,
    "shop": "Pokemillon",
    "title": "ETB Celebraciones 30 Aniversario | Élite Celebrations 30th",
    "url": "https://www.pokemillon.com/products/etb-30th"
@@ -2146,7 +2146,7 @@
    "url": "https://strikegames.shop/products/pokemon-me-5-5-30e-anniversaire-collection-avec-figurine-mew-fr"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 59.99,
@@ -2245,7 +2245,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2281,7 +2281,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-poster-30e-anniversaire-me05-5-artikodin-electhor-et-sulfura"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 399.9,
@@ -2353,5 +2353,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-11-30T10:36:52+00:00"
+ "updated": "2026-11-30T23:42:31+00:00"
 }
