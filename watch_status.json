@@ -1726,6 +1726,15 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
+   "price": 209.0,
+   "shop": "Pokemillon",
+   "title": "Celebraciones Caja 10 Mini Latas 30th Aniversario | 30 Anniversary Celebrations Mini Tins Display ES",
+   "url": "https://www.pokemillon.com/products/case-mini-latas-30th"
+  },
+  {
+   "available": true,
+   "country": "ES",
+   "kind": "anniv",
    "price": 99.9,
    "shop": "Pokemillon",
    "title": "Ditto Premium Box Celebraciones 30 Aniversario | Celebrations 30th",
@@ -1741,7 +1750,7 @@
    "url": "https://www.pokemillon.com/products/etb-30th"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
    "price": 129.9,
@@ -1834,7 +1843,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 49.9,
+   "price": 25.9,
    "shop": "Pokemillon",
    "title": "Pokémon Artistic Touch 30th Anniversary Celebration Pikachu Figure Set",
    "url": "https://www.pokemillon.com/products/30th-pikachu-figure-set"
@@ -2236,7 +2245,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2344,5 +2353,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-11-29T19:10:43+00:00"
+ "updated": "2026-11-30T01:29:21+00:00"
 }
