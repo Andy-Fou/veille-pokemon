@@ -952,7 +952,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 79.0,
+   "price": 78.0,
    "shop": "Masterset",
    "title": "Ultra Pro - Zip PRO-Binder 12 cases - MTG 30th Anniv.",
    "url": "https://masterset.store/products/ultra-pro-zip-pro-binder-12-cases-mtg-30th-anniv"
@@ -1060,7 +1060,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 79.0,
+   "price": 78.0,
    "shop": "Masterset",
    "title": "[PRECOMMANDE] Vanguard [EN]- Boîte de 10 Boosters Premium- VGE-DZ-TBP02 - Persona 30th Anniversary",
    "url": "https://masterset.store/products/vanguard-en-bo-te-de-10-boosters-premium-vge-dz-tbp02-persona-30th-anniversary"
@@ -1978,6 +1978,24 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
+   "price": 65.0,
+   "shop": "Relic TCG",
+   "title": "Jirachi ex SAR - 30c 155/128 - 30 ans Célébration - CCC 9.5 - FR",
+   "url": "https://www.relictcg.com/products/jirachi-ex-sar-30c-155-128-30-ans-celebration-ccc-9-5-fr"
+  },
+  {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 65.0,
+   "shop": "Relic TCG",
+   "title": "Mew ex FUR - 30c 158/128 - 30 ans Célébration - CCC 9.5 - FR",
+   "url": "https://www.relictcg.com/products/mew-ex-fur-30c-158-128-30-ans-celebration-ccc-9-5-fr"
+  },
+  {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
    "price": 8.0,
    "shop": "Relic TCG",
    "title": "POKÉMON DAY ANNIVERSAIRE 30 ANS  - 1 Mar 2026",
@@ -2236,7 +2254,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-30e-anniversaire-me05-5-metamorph"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 159.9,
@@ -2353,5 +2371,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-11-30T23:42:31+00:00"
+ "updated": "2026-12-01T15:28:03+00:00"
 }
