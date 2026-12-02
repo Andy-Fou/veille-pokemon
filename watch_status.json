@@ -34,7 +34,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 278.0,
+   "price": 277.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -43,7 +43,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 278.0,
+   "price": 277.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -133,7 +133,7 @@
    "available": true,
    "country": "ES",
    "kind": "watch",
-   "price": 269.9,
+   "price": 289.9,
    "shop": "Pokemillon",
    "title": "Ultra Premium Espeon Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ultra-premium-30th-espeon"
@@ -142,7 +142,7 @@
    "available": true,
    "country": "ES",
    "kind": "watch",
-   "price": 289.9,
+   "price": 299.9,
    "shop": "Pokemillon",
    "title": "Ultra Premium Umbreon Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ultra-premium-umbreon-30th"
@@ -907,7 +907,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 61.0,
+   "price": 60.0,
    "shop": "Masterset",
    "title": "Pokémon - Bundle de 6 Boosters - 30e Anniversaire",
    "url": "https://masterset.store/products/pok-mon-bundle-de-6-boosters-30e-anniversaire"
@@ -916,7 +916,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 21.0,
+   "price": 20.0,
    "shop": "Masterset",
    "title": "Pokémon - Duopack - 30e Anniversaire - Evoli",
    "url": "https://masterset.store/products/pok-mon-duopack-30e-anniversaire-evoli"
@@ -925,7 +925,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 41.0,
+   "price": 40.0,
    "shop": "Masterset",
    "title": "Pokémon - Pokebox - 30e Anniversaire - Amphinobi-ex",
    "url": "https://masterset.store/products/pok-mon-pokebox-30e-anniversaire-amphinobi-ex"
@@ -934,7 +934,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 41.0,
+   "price": 40.0,
    "shop": "Masterset",
    "title": "Pokémon - Pokebox - 30e Anniversaire - Nymphali-ex",
    "url": "https://masterset.store/products/pok-mon-pokebox-30e-anniversaire-nymphali-ex"
@@ -988,7 +988,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 31.0,
+   "price": 30.0,
    "shop": "Masterset",
    "title": "[LIMITE 1] Pokémon - Tripack Collection autocollant réajustable - 30e Anniversaire - Lucario",
    "url": "https://masterset.store/products/pok-mon-tripack-collection-autocollant-r-ajustable-30e-anniversaire-lucario"
@@ -997,7 +997,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 31.0,
+   "price": 30.0,
    "shop": "Masterset",
    "title": "[LIMITE 1] Pokémon - Tripack Collection autocollant réajustable - 30e Anniversaire - Noadkoko d’Alola",
    "url": "https://masterset.store/products/pok-mon-tripack-collection-autocollant-r-ajustable-30e-anniversaire-noadkoko-d-alola"
@@ -1042,7 +1042,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 21.0,
+   "price": 20.0,
    "shop": "Masterset",
    "title": "[Limite 2] Pokémon - Mini-Tins - 30e Anniversaire",
    "url": "https://masterset.store/products/pok-mon-mini-tins-30e-anniversaire"
@@ -1051,7 +1051,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 41.0,
+   "price": 40.0,
    "shop": "Masterset",
    "title": "[Limite de 1] [1 au choix] Pokémon - Coffret 4 boosters - 30e Anniversaire - Amphinobi-ex ou Nymphali-ex",
    "url": "https://masterset.store/products/limite-de-1-1-au-choix-pokemon-coffret-4-boosters-30e-anniversaire-amphinobi-ex-ou-nymphali-ex"
@@ -1192,7 +1192,7 @@
    "url": "https://metamorphcenter.com/products/poster-collection-30th-celebration-ingles"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 70.0,
@@ -1271,6 +1271,15 @@
    "shop": "Philibert",
    "title": "Pokémon - Deck Combat 30 ans – Noctali‑ex",
    "url": "https://www.philibertnet.com/fr/pokemon/184148-pokemon-deck-combat-30e-anniversaire-noctaliex-2100001427856.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "Philibert",
+   "title": "Pokémon 30 ans - Bundle 6 Boosters",
+   "url": "https://www.philibertnet.com/fr/pokemon/183081-bundle-6-boosters-196214145221.html"
   },
   {
    "available": null,
@@ -1978,7 +1987,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 65.0,
+   "price": 60.0,
    "shop": "Relic TCG",
    "title": "Jirachi ex SAR - 30c 155/128 - 30 ans Célébration - CCC 9.5 - FR",
    "url": "https://www.relictcg.com/products/jirachi-ex-sar-30c-155-128-30-ans-celebration-ccc-9-5-fr"
@@ -1991,6 +2000,15 @@
    "shop": "Relic TCG",
    "title": "Mew ex FUR - 30c 158/128 - 30 ans Célébration - CCC 9.5 - FR",
    "url": "https://www.relictcg.com/products/mew-ex-fur-30c-158-128-30-ans-celebration-ccc-9-5-fr"
+  },
+  {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 60.0,
+   "shop": "Relic TCG",
+   "title": "Nymphali ex SAR - 30c 153/128 - 30 ans Célébration - CCC 9.5 - FR",
+   "url": "https://www.relictcg.com/products/nymphali-ex-sar-30c-153-128-30-ans-celebration-ccc-9-5-fr"
   },
   {
    "available": true,
@@ -2245,7 +2263,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 89.9,
@@ -2254,7 +2272,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-collection-premium-30e-anniversaire-me05-5-metamorph"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 159.9,
@@ -2272,7 +2290,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-30e-anniversaire-me05-5-classeur"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 74.9,
@@ -2371,5 +2389,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-01T15:28:03+00:00"
+ "updated": "2026-12-02T13:17:43+00:00"
 }
