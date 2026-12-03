@@ -34,7 +34,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 277.0,
+   "price": 276.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -43,7 +43,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 277.0,
+   "price": 276.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -484,7 +484,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 73.0,
+   "price": 72.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Elite Trainer Box 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-30th-celebration-ingles"
@@ -493,7 +493,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 53.0,
+   "price": 52.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Figure Collection Mew 30th Celebration (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-figure-collection-mew-espanol"
@@ -502,7 +502,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 37.0,
+   "price": 36.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - First Partners Illustration Collection - Series 1 - 30th Anniversary (Ingles & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol"
@@ -511,7 +511,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 37.0,
+   "price": 36.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - First Partners Illustration Collection - Series 2 - 30th Anniversary (Ingles & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-2-30th-anniversary-ingles-espanol"
@@ -538,7 +538,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 64.0,
+   "price": 63.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Binder collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-binder-collection-espanol"
@@ -547,7 +547,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 53.0,
+   "price": 52.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Figure Collection Mewtwo | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo-espanol"
@@ -583,7 +583,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 33.0,
+   "price": 32.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Poster Collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-poster-collection-espanol"
@@ -832,7 +832,7 @@
    "url": "https://lebordelmagique.com/products/funism-poke-ball-palmsize-wonders-4-first-partner-30th"
   },
   {
-   "available": true,
+   "available": null,
    "country": "FR",
    "kind": "anniv",
    "price": 249.99,
@@ -859,7 +859,7 @@
    "url": "https://lebordelmagique.com/products/lot-2-etb-30th-fr-3-etb-energy-3-coffret-1st-partners-copie"
   },
   {
-   "available": true,
+   "available": null,
    "country": "FR",
    "kind": "anniv",
    "price": 69.99,
@@ -884,6 +884,51 @@
    "shop": "Le Bordel Magique",
    "title": "Lot Pokémon : 1 Tripack Pokémon 30th FR + 1 1st Partner 3 CHN",
    "url": "https://lebordelmagique.com/products/lot-pokemon-1-tripack-pokemon-30th-fr-1-1st-partner-3-chn"
+  },
+  {
+   "available": false,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 64.99,
+   "shop": "Le Bordel Magique",
+   "title": "Lot de Noël : 1 Coffret Amphinobi 30 ans + 1 Duopack 30 ans + 1 Deck Pokémon au choix",
+   "url": "https://lebordelmagique.com/products/6-lot-de-noel-coffret-amphinobi-30-ans-duopack-30-ans-deck-pokemon"
+  },
+  {
+   "available": false,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 59.99,
+   "shop": "Le Bordel Magique",
+   "title": "Lot de Noël : 1 Coffret Mewtwo OU Mew 30 ans + 1 Coffret cadre CHN",
+   "url": "https://lebordelmagique.com/products/4-lot-de-noel-coffret-mewtwo-ou-mew-30-ans-coffret-pokemon-chn"
+  },
+  {
+   "available": false,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 84.99,
+   "shop": "Le Bordel Magique",
+   "title": "Lot de Noël : 1 Coffret classeur 30 ans + 1 Duopack 30 ans + 1 Deck Mewtwo Ex Rocket",
+   "url": "https://lebordelmagique.com/products/5-lot-de-noel-coffret-classeur-30-ans-duopack-30-ans-deck-rocket"
+  },
+  {
+   "available": false,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 29.99,
+   "shop": "Le Bordel Magique",
+   "title": "Lot de Noël : 1 Duopack 30 ans + 1 Duopack Ectoplasma",
+   "url": "https://lebordelmagique.com/products/1-lot-de-noel-duopack-30-ans-duopack-ectoplasma"
+  },
+  {
+   "available": false,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 36.99,
+   "shop": "Le Bordel Magique",
+   "title": "Lot de Noël : 1 Tripack 30 ans + 1 Coffret cadre CHN",
+   "url": "https://lebordelmagique.com/products/3-lot-de-noel-tripack-30-ans-coffret-pokemon-chn"
   },
   {
    "available": false,
@@ -1015,7 +1060,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 112.0,
+   "price": 111.0,
    "shop": "Masterset",
    "title": "[Limite 1] Pokemon - ETB (Coffret dresseur d'élite) - 30e Anniversaire (+Acrylique)",
    "url": "https://masterset.store/products/pokemon-etb-coffret-dresseur-d-lite-30e-anniversaire"
@@ -1069,7 +1114,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 73.0,
+   "price": 72.0,
    "shop": "Masterset",
    "title": "[PRECOMMANDE] Weiss Schwarz [EN] - Boîte de 10 Boosters - Persona 30th Anniversary",
    "url": "https://masterset.store/products/weiss-schwarz-en-bo-te-de-10-boosters-persona-30th-anniversary"
@@ -1415,6 +1460,15 @@
    "shop": "Pika-Boutique",
    "title": "Lot Coffret Classeur 30 ans + Coffret Dracaufeu ex",
    "url": "https://pika-boutique.fr/products/lot-coffret-classeur-30-ans-coffret-dracaufeu-ex"
+  },
+  {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 129.9,
+   "shop": "Pika-Boutique",
+   "title": "Lot Coffret Mew 30 ans + Coffret Mewtwo 30 ans",
+   "url": "https://pika-boutique.fr/products/lot-coffret-mew-30-ans-coffret-mewtwo-30-ans"
   },
   {
    "available": true,
@@ -1798,7 +1852,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 28.9,
+   "price": 25.9,
    "shop": "Pokemillon",
    "title": "First Partner Series 3 | Primer Compañero 30 Aniversario",
    "url": "https://www.pokemillon.com/products/first-partner-serie-3-oscuridad-absoluta-pitch-black"
@@ -1984,7 +2038,7 @@
    "url": "https://www.relictcg.com/products/tri-pack-pokemon-day-30-ans-me01-me02-pikachu-promo-fr"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 60.0,
@@ -1993,7 +2047,7 @@
    "url": "https://www.relictcg.com/products/jirachi-ex-sar-30c-155-128-30-ans-celebration-ccc-9-5-fr"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 65.0,
@@ -2263,7 +2317,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 89.9,
@@ -2329,7 +2383,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 69.9,
+   "price": 54.9,
    "shop": "Trading Cards XXX",
    "title": "Pokémon - Lot de 2 Collection Autocollant 30e Anniversaire ME05.5 : Noadkoko et Lucario",
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-2-collection-autocollant-30e-anniversaire-me05-5-noadkoko-et-lucario"
@@ -2362,7 +2416,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-pack-2-boosters-30e-anniversaire-me05-5-evoli"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2371,7 +2425,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-pokebox-30e-anniversaire-me05-5-amphinobi-ex"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2389,5 +2443,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-02T13:17:43+00:00"
+ "updated": "2026-12-03T15:59:00+00:00"
 }
