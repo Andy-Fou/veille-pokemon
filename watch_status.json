@@ -1359,6 +1359,15 @@
    "kind": "anniv",
    "price": null,
    "shop": "Philibert",
+   "title": "Pokémon 30 ans - Mini Tin",
+   "url": "https://www.philibertnet.com/fr/pokemon/183080-pokemon-30-ans-mini-tin-0196214146297.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "Philibert",
    "title": "Pokémon 30 ans - Tripack - Collection Autocollant Lucario",
    "url": "https://www.philibertnet.com/fr/pokemon/185357-pokemon-30-ans-tripack-collection-autocollant-lucario-2100001438814.html"
   },
@@ -1798,7 +1807,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 99.9,
+   "price": 89.9,
    "shop": "Pokemillon",
    "title": "Ditto Premium Box Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ditto-premium-box-30th"
@@ -1816,7 +1825,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 129.9,
+   "price": 139.9,
    "shop": "Pokemillon",
    "title": "Espeon ex and Umbreon ex Deck Pokémon 30th Anniversary",
    "url": "https://www.pokemillon.com/products/premium-deck-pokemon-30th-anniversary"
@@ -2443,5 +2452,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-03T15:59:00+00:00"
+ "updated": "2026-12-04T08:56:17+00:00"
 }
