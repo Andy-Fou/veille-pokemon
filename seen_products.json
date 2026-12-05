@@ -1059,7 +1059,7 @@
   "booster-pokemon-heros-transcendants-me02_5-scelle-francais": {
    "available": null,
    "price": null,
-   "title": "Booster - Pokemon - Héros Transcendants - ME02.5 - Scellé - Français",
+   "title": "booster pokemon heros transcendants me02_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/booster-pokemon-heros-transcendants-me02_5-scelle-francais.html"
   },
   "booster-pokemon-mega-evolution-me01-scelle-francais": {
@@ -2019,7 +2019,7 @@
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-30th-celebration-ingles"
   },
   "10338196488521": {
-   "available": true,
+   "available": false,
    "price": 45.0,
    "title": "Pokémon TCG - Booster Bundle 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-30th-celebration-ingles-espanol"
@@ -2098,7 +2098,7 @@
   },
   "10374053757257": {
    "available": false,
-   "price": 33.0,
+   "price": 32.0,
    "title": "Pokémon TCG — 30th Celebration Poster Collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-poster-collection-espanol"
   },
@@ -2158,7 +2158,7 @@
   },
   "10381959201097": {
    "available": true,
-   "price": 1492.0,
+   "price": 1491.0,
    "title": "Riftbound x T1 2025 Worlds Champion Signature Edition Box – Chino",
    "url": "https://www.jjcollection.es/products/riftbound-league-of-legends-1"
   },
@@ -2769,7 +2769,7 @@
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-fulgor-negro-espanol"
   },
   "9923522134345": {
-   "available": false,
+   "available": true,
    "price": 194.0,
    "title": "Magic The Gathering - Play Booster Box Final Fantasy (Inglés)",
    "url": "https://www.jjcollection.es/products/magic-the-gathering-play-booster-box-final-fantasy-ingles"
@@ -17075,7 +17075,7 @@
    "url": "https://kairyu.fr/products/scelle-coffret-premium-ev04-5-fr"
   },
   "8823639540047": {
-   "available": true,
+   "available": null,
    "price": 69.9,
    "title": "[SCELLE] Bundle EV04.5 - Destinées de Paldea [FR]",
    "url": "https://kairyu.fr/products/scelle-bundle-ev04-5-destinees-de-paldea-fr"
@@ -21193,7 +21193,7 @@
    "url": "https://lebordelmagique.com/products/disney-lorcana-coffret-cadeau-la-belle-et-la-bete"
   },
   "16643949101401": {
-   "available": true,
+   "available": false,
    "price": 79.99,
    "title": "Display Pokémon 30th  M6a CHN",
    "url": "https://lebordelmagique.com/products/display-pokemon-30th-m6a-chn"
@@ -21625,13 +21625,13 @@
    "url": "https://lebordelmagique.com/products/4-lot-de-noel-coffret-mewtwo-ou-mew-30-ans-coffret-pokemon-chn"
   },
   "16867993780569": {
-   "available": true,
+   "available": false,
    "price": 84.99,
    "title": "Lot de Noël : 1 Coffret classeur 30 ans + 1 Duopack 30 ans + 1 Deck Mewtwo Ex Rocket",
    "url": "https://lebordelmagique.com/products/5-lot-de-noel-coffret-classeur-30-ans-duopack-30-ans-deck-rocket"
   },
   "16868103848281": {
-   "available": true,
+   "available": false,
    "price": 64.99,
    "title": "Lot de Noël : 1 Coffret Amphinobi 30 ans + 1 Duopack 30 ans + 1 Deck Pokémon au choix",
    "url": "https://lebordelmagique.com/products/6-lot-de-noel-coffret-amphinobi-30-ans-duopack-30-ans-deck-pokemon"
@@ -29603,7 +29603,7 @@
   "16123520811333": {
    "available": false,
    "price": 67.0,
-   "title": "Vanguard [EN]- Boîte de 16 Boosters - DZ-BT17 Parallactic Dawn",
+   "title": "Vanguard [EN]- Boîte de 16 Boosters - DZ-BT17 Parallactic Fate",
    "url": "https://masterset.store/products/vanguard-en-bo-te-de-16-boosters-dz-bt17-parallactic-dawn"
   },
   "16123520844101": {
@@ -31036,7 +31036,7 @@
   },
   "7916743196915": {
    "available": false,
-   "price": 78.0,
+   "price": 111.0,
    "title": "Coffret 4 boosters - 1 figurine - Arceus V",
    "url": "https://masterset.store/products/coffret-4-boosters-arceus-v"
   },
@@ -31144,7 +31144,7 @@
   },
   "7963498709235": {
    "available": false,
-   "price": 67.0,
+   "price": 105.0,
    "title": "Coffret Pokémon GO Premium - Dracolosse V-Star",
    "url": "https://masterset.store/products/coffret-pokemon-go-premium-dracolosse-v-star"
   },
@@ -45985,7 +45985,7 @@
    "url": "https://www.pokemillon.com/products/caja-mega-latias-ex"
   },
   "15061755953475": {
-   "available": true,
+   "available": false,
    "price": 67.9,
    "title": "Weiß Schwarz | Booster Box 12 Sobre Goddess Of Victory: Nikke Reprint",
    "url": "https://www.pokemillon.com/products/box-goddess-of-victory-nikke"
@@ -48589,7 +48589,7 @@
    "url": "https://www.pokemillon.com/products/metacrilato-para-3-sobres"
   },
   "15244037325123": {
-   "available": true,
+   "available": false,
    "price": 49.9,
    "title": "Chien-Pao ex (PAL 261) Paldea Evolved",
    "url": "https://www.pokemillon.com/products/chien-pao-ex-pal-261-paldea-evolved"
@@ -49742,7 +49742,7 @@
   },
   "15285597077827": {
    "available": true,
-   "price": 179.9,
+   "price": 119.0,
    "title": "Charizard V (BRS 153) Astros Brillantes",
    "url": "https://www.pokemillon.com/products/charizard-v-brs-153-astros-brillantes"
   },
@@ -51883,13 +51883,13 @@
    "url": "https://www.pokemillon.com/products/premium-box-pokemon-30th-anniversary"
   },
   "15346158272835": {
-   "available": true,
+   "available": false,
    "price": 139.9,
    "title": "Espeon ex and Umbreon ex Deck Pokémon 30th Anniversary",
    "url": "https://www.pokemillon.com/products/premium-deck-pokemon-30th-anniversary"
   },
   "15346159157571": {
-   "available": true,
+   "available": false,
    "price": 22.9,
    "title": "First Partner Illustration Collections Pokémon 30th Anniversary",
    "url": "https://www.pokemillon.com/products/first-partner-30th"
@@ -52741,7 +52741,7 @@
    "url": "https://www.pokemillon.com/products/blister-premium-1-sobre-luxray-oscuridad-absoluta-pitch-black"
   },
   "15362770239811": {
-   "available": true,
+   "available": false,
    "price": 299.9,
    "title": "Ultra Premium Umbreon Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ultra-premium-umbreon-30th"
@@ -52801,13 +52801,13 @@
    "url": "https://www.pokemillon.com/products/caja-knock-out-collection-celebraciones-30-aniversario-celebrations-30th"
   },
   "15362836463939": {
-   "available": false,
+   "available": true,
    "price": 38.9,
    "title": "Blíster Exeggutor Tech Sticker Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/blister-30th-exeguttor"
   },
   "15362837283139": {
-   "available": false,
+   "available": true,
    "price": 39.9,
    "title": "Blíster Lucario Tech Sticker Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/blister-lucario-30th"
@@ -55219,7 +55219,7 @@
    "url": "https://www.pokemillon.com/products/caja-10-sobres-terastal-gathering-csv9-5c"
   },
   "15413472723267": {
-   "available": true,
+   "available": false,
    "price": 37.9,
    "title": "Caja Slim 15 Sobres Scarlet & Violet: Chasing Glory Together CSV10C",
    "url": "https://www.pokemillon.com/products/caja-slim-15-sobres-scarlet-violet-chasing-glory-together-csv10c"
@@ -55405,7 +55405,7 @@
    "url": "https://www.pokemillon.com/products/weiss-schwarz-booster-box-24-sobre-chivalrous-xiii-ex-13-extra"
   },
   "15425824981315": {
-   "available": true,
+   "available": false,
    "price": 14.99,
    "title": "Blister Gengar 2 Sobre Oscuridad Absoluta Caos Creciente | Pitch Black Chaos Rising",
    "url": "https://www.pokemillon.com/products/blister-gengar-2-sobres"
@@ -67863,7 +67863,7 @@
    "url": "https://www.relictcg.com/products/nymphali-ex-sv8a-212-terastal-festival-pca-10-jpn"
   },
   "16284700311897": {
-   "available": true,
+   "available": false,
    "price": 20.0,
    "title": "Mentali EX 52/122 - XY Rupture Turbo - Akatsu Grading 8 - FR",
    "url": "https://www.relictcg.com/products/mentali-ex-52-122-xy-rupture-turbo-akatsu-grading-8-fr"
@@ -71523,7 +71523,7 @@
    "url": "https://www.relictcg.com/products/booster-la-domination-de-dieu-op18-one-piece-card-game-fr"
   },
   "16808926871897": {
-   "available": true,
+   "available": false,
    "price": 170.0,
    "title": "Display - La Domination de Dieu - OP18 - One Piece Card Game - FR",
    "url": "https://www.relictcg.com/products/display-la-domination-de-dieu-op18-one-piece-card-game-fr"
@@ -74631,7 +74631,7 @@
    "url": "https://www.relictcg.com/products/deck-commander-desert-blom-outlaws-of-thunder-junction-en-copie"
   },
   "8954771767641": {
-   "available": true,
+   "available": false,
    "price": 28.0,
    "title": "Booster - Écarlate et Violet : 151 [EV3.5] - FR",
    "url": "https://www.relictcg.com/products/booster-ecarlate-et-violet-151-ev3-5-fr"
@@ -86467,7 +86467,7 @@
    "url": "https://tradingcardsxxx.fr/products/disney-lorcana-tcg-master-pack-chapitre-12-contrees-inconnues"
   },
   "15589315248476": {
-   "available": true,
+   "available": false,
    "price": 219.9,
    "title": "Pokémon - Display de 36 boosters ME04 : Chaos Ascendant",
    "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-36-boosters-me04-chaos-ascendant"
@@ -88718,7 +88718,7 @@
   },
   "15669316616540": {
    "available": true,
-   "price": 39.9,
+   "price": 44.9,
    "title": "Riftbound TCG | League Of Legends - Coffret Set 1 : Origines Premiers Pas",
    "url": "https://tradingcardsxxx.fr/products/riftbound-tcg-league-of-legends-coffret-set-1-origines-premiers-pas"
   },
