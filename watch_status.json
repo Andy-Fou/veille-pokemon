@@ -895,7 +895,7 @@
    "url": "https://lebordelmagique.com/products/6-lot-de-noel-coffret-amphinobi-30-ans-duopack-30-ans-deck-pokemon"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 59.99,
@@ -2344,7 +2344,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2452,5 +2452,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-04T17:51:27+00:00"
+ "updated": "2026-12-05T00:48:19+00:00"
 }
