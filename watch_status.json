@@ -583,7 +583,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 32.0,
+   "price": 33.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Poster Collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-poster-collection-espanol"
@@ -1888,7 +1888,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 20.9,
+   "price": 19.5,
    "shop": "Pokemillon",
    "title": "Mini Lata Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/mini-lata-30th"
@@ -2452,5 +2452,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-05T23:57:14+00:00"
+ "updated": "2026-12-06T07:08:24+00:00"
 }
