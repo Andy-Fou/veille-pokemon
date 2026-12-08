@@ -34,7 +34,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 277.0,
+   "price": 278.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -43,7 +43,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 277.0,
+   "price": 278.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -157,7 +157,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-ultra-premium-30ᵉ-anniversaire-me05-5-journee-mentali"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "watch",
    "price": 549.9,
@@ -1489,19 +1489,19 @@
    "url": "https://pika-boutique.fr/products/lot-coffret-metamorph-30th-coffret-ampibidou"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 39.9,
+   "price": 49.9,
    "shop": "Pika-Boutique",
    "title": "Pokebox Amphinobi - Pokémon 30 ans",
    "url": "https://pika-boutique.fr/products/pokebox-amphinobi-pokemon-30-ans"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 39.9,
+   "price": 49.9,
    "shop": "Pika-Boutique",
    "title": "Pokebox Nymphali - Pokémon 30 ans",
    "url": "https://pika-boutique.fr/products/pokebox-nymphali-pokemon-30-ans"
@@ -2452,5 +2452,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-07T15:46:31+00:00"
+ "updated": "2026-12-08T04:54:59+00:00"
 }
