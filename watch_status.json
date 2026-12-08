@@ -139,7 +139,7 @@
    "url": "https://www.pokemillon.com/products/ultra-premium-30th-espeon"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "watch",
    "price": 299.9,
@@ -157,7 +157,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-ultra-premium-30ᵉ-anniversaire-me05-5-journee-mentali"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "watch",
    "price": 549.9,
@@ -895,7 +895,7 @@
    "url": "https://lebordelmagique.com/products/6-lot-de-noel-coffret-amphinobi-30-ans-duopack-30-ans-deck-pokemon"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 59.99,
@@ -1006,6 +1006,15 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
+   "price": 78.0,
+   "shop": "Masterset",
+   "title": "Vanguard [EN]- Boîte de 10 Boosters Premium- VGE-DZ-TBP02 - Persona 30th Anniversary",
+   "url": "https://masterset.store/products/vanguard-en-bo-te-de-10-boosters-premium-vge-dz-tbp02-persona-30th-anniversary"
+  },
+  {
+   "available": false,
+   "country": "FR",
+   "kind": "anniv",
    "price": 86.0,
    "shop": "Masterset",
    "title": "[EXPEDITION] [Limite 1] Pokémon - Coffret Collection Premium Métamorph - 30e Anniversaire",
@@ -1100,15 +1109,6 @@
    "shop": "Masterset",
    "title": "[Limite de 1] [1 au choix] Pokémon - Coffret 4 boosters - 30e Anniversaire - Amphinobi-ex ou Nymphali-ex",
    "url": "https://masterset.store/products/limite-de-1-1-au-choix-pokemon-coffret-4-boosters-30e-anniversaire-amphinobi-ex-ou-nymphali-ex"
-  },
-  {
-   "available": false,
-   "country": "FR",
-   "kind": "anniv",
-   "price": 78.0,
-   "shop": "Masterset",
-   "title": "[PRECOMMANDE] Vanguard [EN]- Boîte de 10 Boosters Premium- VGE-DZ-TBP02 - Persona 30th Anniversary",
-   "url": "https://masterset.store/products/vanguard-en-bo-te-de-10-boosters-premium-vge-dz-tbp02-persona-30th-anniversary"
   },
   {
    "available": false,
@@ -1471,7 +1471,7 @@
    "url": "https://pika-boutique.fr/products/lot-coffret-classeur-30-ans-coffret-dracaufeu-ex"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 129.9,
@@ -1915,15 +1915,6 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 22.9,
-   "shop": "Pokemillon",
-   "title": "Pokémon Artistic Touch 30th Anniversary Celebration Pikachu Figure Set",
-   "url": "https://www.pokemillon.com/products/30th-pikachu-figure-set"
-  },
-  {
-   "available": true,
-   "country": "ES",
-   "kind": "anniv",
    "price": 49.9,
    "shop": "Pokemillon",
    "title": "Pokémon Center 30th Celebration Camiseta",
@@ -1996,6 +1987,15 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
+   "price": 22.9,
+   "shop": "Pokemillon",
+   "title": "Pokémon Figura Pikachu 30th Celebraciones",
+   "url": "https://www.pokemillon.com/products/30th-pikachu-figure-set"
+  },
+  {
+   "available": true,
+   "country": "ES",
+   "kind": "anniv",
    "price": 5.99,
    "shop": "Pokemillon",
    "title": "Sobre Pokémon 30th Anniversary",
@@ -2032,6 +2032,15 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
+   "price": 10.0,
+   "shop": "Relic TCG",
+   "title": "Booster - Pokémon - 30 ans Célébrations - FR",
+   "url": "https://www.relictcg.com/products/booster-pokemon-30-ans-celebrations-fr"
+  },
+  {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
    "price": 58.0,
    "shop": "Relic TCG",
    "title": "Coffret - Figurine Premium Pokémon - 30 ans - Mewtwo - FR",
@@ -2045,6 +2054,15 @@
    "shop": "Relic TCG",
    "title": "Coffret 3 boosters Pokémon DAY 30 ANS - 2026 - ME01 + ME02 - Pikachu Promo - FR",
    "url": "https://www.relictcg.com/products/tri-pack-pokemon-day-30-ans-me01-me02-pikachu-promo-fr"
+  },
+  {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 58.0,
+   "shop": "Relic TCG",
+   "title": "Collection Classeur Pokémon - Célébrations 30 ans - FR",
+   "url": "https://www.relictcg.com/products/collection-classeur-pokemon-celebrations-30-ans-fr"
   },
   {
    "available": false,
@@ -2452,5 +2470,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-08T04:54:59+00:00"
+ "updated": "2026-12-08T16:29:04+00:00"
 }
