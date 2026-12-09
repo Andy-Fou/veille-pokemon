@@ -1,5 +1,6 @@
 {
  "errors": {
+  "Pika-Boutique": "404 Client Error: Not Found for url: https://pika-boutique.fr/products.json?limit=250&page=1",
   "PokeElite TCG": "HTTPSConnectionPool(host='pokeelitetcg.com', port=443): Max retries exceeded with url: /products.json?limit=250&page=1 (Caused by NewConnectionError(\"HTTPSConnection(host='pokeelitetcg.com', port=443)"
  },
  "products": [
@@ -668,6 +669,15 @@
    "shop": "Kairyu",
    "title": "[SCELLE] Deck Noctali - Mentali - 30 Ans [FR]",
    "url": "https://kairyu.fr/products/scelle-deck-me05-5-30-ans-fr"
+  },
+  {
+   "available": false,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 119.9,
+   "shop": "Kairyu",
+   "title": "[SCELLE] Elite Trainer Box ME05.5 - 30 Ans [FR]",
+   "url": "https://kairyu.fr/products/scelle-elite-trainer-box-me05-5-30-ans-fr"
   },
   {
    "available": false,
@@ -2344,7 +2354,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 89.9,
@@ -2470,5 +2480,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-08T16:29:04+00:00"
+ "updated": "2026-12-09T02:09:27+00:00"
 }
