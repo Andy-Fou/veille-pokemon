@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 278.0,
+   "price": 275.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 278.0,
+   "price": 275.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -476,7 +476,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 45.0,
+   "price": 44.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Booster Bundle 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-30th-celebration-ingles-espanol"
@@ -485,7 +485,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 73.0,
+   "price": 72.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Elite Trainer Box 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-30th-celebration-ingles"
@@ -494,7 +494,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 53.0,
+   "price": 52.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Figure Collection Mew 30th Celebration (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-figure-collection-mew-espanol"
@@ -503,7 +503,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 37.0,
+   "price": 36.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - First Partner Illustration Collection Series 2 (Inglés y Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-2-30th-anniversary-ingles-espanol"
@@ -512,7 +512,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 37.0,
+   "price": 36.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - First Partners Illustration Collection - Series 1 - 30th Anniversary (Ingles & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol"
@@ -530,7 +530,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 78.0,
+   "price": 77.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Mega Gardevoir ex Premium Poster Collection (Español & Ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol-copia"
@@ -539,7 +539,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 64.0,
+   "price": 63.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Binder collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-binder-collection-espanol"
@@ -548,7 +548,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 53.0,
+   "price": 52.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Figure Collection Mewtwo | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo-espanol"
@@ -584,7 +584,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 33.0,
+   "price": 32.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Poster Collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-poster-collection-espanol"
@@ -811,7 +811,7 @@
    "kind": "anniv",
    "price": 79.99,
    "shop": "Le Bordel Magique",
-   "title": "Display Pokémon 30th  M6a CHN",
+   "title": "Display Pokémon 30th M6A CHN",
    "url": "https://lebordelmagique.com/products/display-pokemon-30th-m6a-chn"
   },
   {
@@ -887,7 +887,7 @@
    "url": "https://lebordelmagique.com/products/lot-5-etb-30th-display-ev9-etb-me03"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 36.99,
@@ -2021,7 +2021,7 @@
    "url": "https://www.pokemillon.com/products/30th-pikachu-figure-set"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 5.99,
@@ -2498,5 +2498,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-10T05:50:28+00:00"
+ "updated": "2026-12-10T22:18:08+00:00"
 }
