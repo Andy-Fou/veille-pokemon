@@ -140,7 +140,7 @@
    "url": "https://www.pokemillon.com/products/ultra-premium-30th-espeon"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "watch",
    "price": 299.9,
@@ -1133,7 +1133,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 73.0,
+   "price": 72.0,
    "shop": "Masterset",
    "title": "[PRECOMMANDE] Weiss Schwarz [EN] - Boîte de 10 Boosters - Persona 30th Anniversary",
    "url": "https://masterset.store/products/weiss-schwarz-en-bo-te-de-10-boosters-persona-30th-anniversary"
@@ -1299,6 +1299,15 @@
    "shop": "Metamorph Center",
    "title": "Álbum para colecciones Celebración 30.º Aniversario 30C - Español",
    "url": "https://metamorphcenter.com/products/album-colecciones-30-aniversario-espanol"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "Philibert",
+   "title": "Pokémon - 30 ans : Coffret Dresseur d'Elite (boite descellée)",
+   "url": "https://www.philibertnet.com/fr/pokemon/181759-pokemon-30-ans-coffret-dresseur-d-elite-boite-descellee-196214144835.html"
   },
   {
    "available": null,
@@ -2213,7 +2222,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 34.99,
+   "price": 29.99,
    "shop": "Strike Games",
    "title": "Pokémon ME 5.5 - 30e Anniversaire - Autocollant réajustable Noadkoko d'Alola ou Lucario (1x boîte aléatoire) | FR",
    "url": "https://strikegames.shop/products/pokemon-me-5-5-30e-anniversaire-autocollant-reajustable-noadkoko-dalola-ou-lucario-1x-boite-aleatoire-fr"
@@ -2240,7 +2249,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 49.99,
+   "price": 39.99,
    "shop": "Strike Games",
    "title": "Pokémon ME 5.5 - 30e Anniversaire - Coffret Amphinobi-ex | FR",
    "url": "https://strikegames.shop/products/pokemon-me-5-5-30e-anniversaire-coffret-amphinobi-ex-fr"
@@ -2258,7 +2267,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 49.99,
+   "price": 39.99,
    "shop": "Strike Games",
    "title": "Pokémon ME 5.5 - 30e Anniversaire - Coffret Nymphali-ex | FR",
    "url": "https://strikegames.shop/products/pokemon-me-5-5-30e-anniversaire-coffret-nymphali-ex-fr"
@@ -2303,7 +2312,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 44.99,
+   "price": 39.99,
    "shop": "Strike Games",
    "title": "Pokémon ME 5.5 - 30e Anniversaire - Collection poster | FR",
    "url": "https://strikegames.shop/products/pokemon-me-5-5-30e-anniversaire-collection-poster-fr"
@@ -2471,7 +2480,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-pokebox-30e-anniversaire-me05-5-amphinobi-ex"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2489,5 +2498,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-09T15:06:44+00:00"
+ "updated": "2026-12-10T05:50:28+00:00"
 }
