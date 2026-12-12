@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 277.0,
+   "price": 276.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 277.0,
+   "price": 276.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -334,8 +334,44 @@
    "kind": "anniv",
    "price": null,
    "shop": "InvestCollect",
-   "title": "[27-11-2026] Display 10 Mini Tins - Pokemon - 30e Anniversaire - ME05.5 - Scellé - Français",
-   "url": "https://investcollect.com/eshop/p/display-10-mini-tins-pokemon-30e-anniversaire-me05_5-scelle-francais.html"
+   "title": "Coffret - Pokemon - Bundle - 30e Anniversaire - ME05.5 - Scellé - Français",
+   "url": "https://investcollect.com/eshop/p/coffret-pokemon-bundle-30e-anniversaire-me05_5-scelle-francais.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "InvestCollect",
+   "title": "Coffret - Pokemon - Collection Figurine Mew - 30e Anniversaire - ME05.5 - Scellé - Français",
+   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-figurine-mew-30e-anniversaire-me05_5-scelle-francais.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "InvestCollect",
+   "title": "Coffret - Pokemon - Collection Figurine Mewtwo - 30e Anniversaire - ME05.5 - Scellé - Français",
+   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-figurine-mewtwo-30e-anniversaire-me05_5-scelle-francais.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "InvestCollect",
+   "title": "Coffret - Pokemon - Collection Premium Metamorph - 30e Anniversaire - ME05.5 - Scellé - Français",
+   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-premium-metamorph-30e-anniversaire-me05_5-scelle-francais.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "InvestCollect",
+   "title": "Deck - Pokemon - Combat 30e Anniversaire - Mentali ex - Scellé - Français",
+   "url": "https://investcollect.com/eshop/p/deck-pokemon-combat-30e-anniversaire-mentali-ex-scelle-francais.html"
   },
   {
    "available": null,
@@ -361,15 +397,6 @@
    "kind": "anniv",
    "price": null,
    "shop": "InvestCollect",
-   "title": "coffret pokemon bundle 30e anniversaire me05_5 scelle francais.html",
-   "url": "https://investcollect.com/eshop/p/coffret-pokemon-bundle-30e-anniversaire-me05_5-scelle-francais.html"
-  },
-  {
-   "available": null,
-   "country": "FR",
-   "kind": "anniv",
-   "price": null,
-   "shop": "InvestCollect",
    "title": "coffret pokemon collection classeur 30e anniversaire me05_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-classeur-30e-anniversaire-me05_5-scelle-francais.html"
   },
@@ -379,44 +406,17 @@
    "kind": "anniv",
    "price": null,
    "shop": "InvestCollect",
-   "title": "coffret pokemon collection figurine mew 30e anniversaire me05_5 scelle francais.html",
-   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-figurine-mew-30e-anniversaire-me05_5-scelle-francais.html"
-  },
-  {
-   "available": null,
-   "country": "FR",
-   "kind": "anniv",
-   "price": null,
-   "shop": "InvestCollect",
-   "title": "coffret pokemon collection figurine mewtwo 30e anniversaire me05_5 scelle francais.html",
-   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-figurine-mewtwo-30e-anniversaire-me05_5-scelle-francais.html"
-  },
-  {
-   "available": null,
-   "country": "FR",
-   "kind": "anniv",
-   "price": null,
-   "shop": "InvestCollect",
-   "title": "coffret pokemon collection premium metamorph 30e anniversaire me05_5 scelle francais.html",
-   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-premium-metamorph-30e-anniversaire-me05_5-scelle-francais.html"
-  },
-  {
-   "available": null,
-   "country": "FR",
-   "kind": "anniv",
-   "price": null,
-   "shop": "InvestCollect",
-   "title": "deck pokemon combat 30e anniversaire mentali ex scelle francais.html",
-   "url": "https://investcollect.com/eshop/p/deck-pokemon-combat-30e-anniversaire-mentali-ex-scelle-francais.html"
-  },
-  {
-   "available": null,
-   "country": "FR",
-   "kind": "anniv",
-   "price": null,
-   "shop": "InvestCollect",
    "title": "deck pokemon combat 30e anniversaire noctali ex scelle francais.html",
    "url": "https://investcollect.com/eshop/p/deck-pokemon-combat-30e-anniversaire-noctali-ex-scelle-francais.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "InvestCollect",
+   "title": "display 10 mini tins pokemon 30e anniversaire me05_5 scelle francais.html",
+   "url": "https://investcollect.com/eshop/p/display-10-mini-tins-pokemon-30e-anniversaire-me05_5-scelle-francais.html"
   },
   {
    "available": null,
@@ -476,7 +476,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 45.0,
+   "price": 44.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Booster Bundle 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-30th-celebration-ingles-espanol"
@@ -530,7 +530,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 78.0,
+   "price": 77.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Mega Gardevoir ex Premium Poster Collection (Español & Ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol-copia"
@@ -584,7 +584,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 33.0,
+   "price": 32.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Poster Collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-poster-collection-espanol"
@@ -1025,7 +1025,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 78.0,
+   "price": 77.0,
    "shop": "Masterset",
    "title": "Vanguard [EN]- Boîte de 10 Boosters Premium- VGE-DZ-TBP02 - Persona 30th Anniversary",
    "url": "https://masterset.store/products/vanguard-en-bo-te-de-10-boosters-premium-vge-dz-tbp02-persona-30th-anniversary"
@@ -1052,7 +1052,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 65.0,
+   "price": 64.0,
    "shop": "Masterset",
    "title": "[LIMITE 1] Pokémon - Coffret Collection Classeur - 30e Anniversaire",
    "url": "https://masterset.store/products/pok-mon-coffret-collection-classeur-30e-anniversaire"
@@ -2093,6 +2093,24 @@
    "url": "https://www.relictcg.com/products/collection-classeur-pokemon-celebrations-30-ans-fr"
   },
   {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 40.0,
+   "shop": "Relic TCG",
+   "title": "Deck Pokémon - Combat Célébrations 30 ans - Mentali ex - Promo AR Victini - FR",
+   "url": "https://www.relictcg.com/products/deck-pokemon-combat-celebrations-30-ans-mentali-fr"
+  },
+  {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 45.0,
+   "shop": "Relic TCG",
+   "title": "Deck Pokémon - Combat Célébrations 30 ans - Noctali ex - Promo AR Zeraora - FR",
+   "url": "https://www.relictcg.com/products/deck-pokemon-combat-celebrations-30-ans-noctali-ex-promo-ar-zeraora-fr"
+  },
+  {
    "available": false,
    "country": "FR",
    "kind": "anniv",
@@ -2111,7 +2129,7 @@
    "url": "https://www.relictcg.com/products/mew-ex-fur-30c-158-128-30-ans-celebration-ccc-9-5-fr"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 60.0,
@@ -2246,7 +2264,7 @@
    "url": "https://strikegames.shop/products/pokemon-me-5-5-30e-anniversaire-bundle-30e-anniversaire-fr"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 39.99,
@@ -2264,7 +2282,7 @@
    "url": "https://strikegames.shop/products/pokemon-me-5-5-30e-anniversaire-coffret-dresseur-delite-fr"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 39.99,
@@ -2372,7 +2390,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 89.9,
@@ -2384,7 +2402,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 159.9,
+   "price": 149.9,
    "shop": "Trading Cards XXX",
    "title": "Pokémon - Coffret Dresseur d'Élite ME05.5 : 30e Anniversaire",
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
@@ -2498,5 +2516,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-11T11:38:58+00:00"
+ "updated": "2026-12-12T04:32:24+00:00"
 }
