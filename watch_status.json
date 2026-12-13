@@ -361,15 +361,6 @@
    "kind": "anniv",
    "price": null,
    "shop": "InvestCollect",
-   "title": "Coffret - Pokemon - Collection Premium Metamorph - 30e Anniversaire - ME05.5 - Scellé - Français",
-   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-premium-metamorph-30e-anniversaire-me05_5-scelle-francais.html"
-  },
-  {
-   "available": null,
-   "country": "FR",
-   "kind": "anniv",
-   "price": null,
-   "shop": "InvestCollect",
    "title": "Deck - Pokemon - Combat 30e Anniversaire - Mentali ex - Scellé - Français",
    "url": "https://investcollect.com/eshop/p/deck-pokemon-combat-30e-anniversaire-mentali-ex-scelle-francais.html"
   },
@@ -399,6 +390,15 @@
    "shop": "InvestCollect",
    "title": "coffret pokemon collection classeur 30e anniversaire me05_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-classeur-30e-anniversaire-me05_5-scelle-francais.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "InvestCollect",
+   "title": "coffret pokemon collection premium metamorph 30e anniversaire me05_5 scelle francais.html",
+   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-premium-metamorph-30e-anniversaire-me05_5-scelle-francais.html"
   },
   {
    "available": null,
@@ -1247,7 +1247,7 @@
    "url": "https://metamorphcenter.com/products/lata-pokemon-ex-30-aniversario-espanol"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 40.0,
@@ -2516,5 +2516,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-12T20:07:34+00:00"
+ "updated": "2026-12-13T08:45:39+00:00"
 }

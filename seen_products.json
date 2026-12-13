@@ -1173,7 +1173,7 @@
   "coffret-pokemon-collection-illustration-premiers-partenaires-serie-2-scelle-francais": {
    "available": null,
    "price": null,
-   "title": "Coffret - Pokemon - Collection Illustration Premiers Partenaires - Série 2 - Scellé - Français",
+   "title": "coffret pokemon collection illustration premiers partenaires serie 2 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-illustration-premiers-partenaires-serie-2-scelle-francais.html"
   },
   "coffret-pokemon-collection-illustration-premiers-partenaires-serie-3-scelle-francais": {
@@ -1203,7 +1203,7 @@
   "coffret-pokemon-collection-premium-metamorph-30e-anniversaire-me05_5-scelle-francais": {
    "available": null,
    "price": null,
-   "title": "Coffret - Pokemon - Collection Premium Metamorph - 30e Anniversaire - ME05.5 - Scellé - Français",
+   "title": "coffret pokemon collection premium metamorph 30e anniversaire me05_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-premium-metamorph-30e-anniversaire-me05_5-scelle-francais.html"
   },
   "coffret-pokemon-collection-ultra-premium-mentali-ex-30e-anniversaire-me_5-scelle-francais": {
@@ -10115,7 +10115,7 @@
    "url": "https://kairyu.fr/products/181-203-golemastoc-v"
   },
   "7877450105091": {
-   "available": true,
+   "available": false,
    "price": 34.9,
    "title": "182/203 Golemastoc V",
    "url": "https://kairyu.fr/products/182-203-golemastoc-v"
@@ -20875,7 +20875,7 @@
    "url": "https://lebordelmagique.com/products/re-ment-pokemon-nighty-night"
   },
   "16322619244889": {
-   "available": true,
+   "available": false,
    "price": 16.99,
    "title": "Re-Ment Pokémon Ovaltique Collection",
    "url": "https://lebordelmagique.com/products/re-ment-pokemon-ovaltique-collection"
@@ -37175,7 +37175,7 @@
    "url": "https://metamorphcenter.com/products/danada-album-colecciones-30-aniversario-espanol"
   },
   "11472238969174": {
-   "available": true,
+   "available": false,
    "price": 40.0,
    "title": "Poster Collection 30th Celebration 30C - Inglés",
    "url": "https://metamorphcenter.com/products/poster-collection-30th-celebration-ingles"
@@ -37361,7 +37361,7 @@
    "url": "https://metamorphcenter.com/products/carta-promo-meowth-192-sv-p-japones"
   },
   "11561265725782": {
-   "available": true,
+   "available": false,
    "price": 119.95,
    "title": "Pikachu & Zekrom GX #041 SM12a Tag Team GX All Stars PSA 10 - Japonés",
    "url": "https://metamorphcenter.com/products/pikachu-zekrom-gx-041-tag-all-stars-psa-10-japones-147667070"
@@ -53203,7 +53203,7 @@
    "url": "https://www.pokemillon.com/products/godzilla-card-game-sleeve-card-set-ink-brushed-monster-rampage"
   },
   "15357630349635": {
-   "available": true,
+   "available": false,
    "price": 31.9,
    "title": "Lata Mega Charizard ex Y",
    "url": "https://www.pokemillon.com/products/lata-mega-charizard-ex-y"
@@ -96302,7 +96302,7 @@
   },
   "15956359283036": {
    "available": true,
-   "price": 24.9,
+   "price": 21.9,
    "title": "Cyberpunk TCG | Johnny Silverhand - N'abandonne Jamais Le Combat : EPIC MS01-011",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-johnny-silverhand-nabandonne-jamais-le-combat-epic-ms01-011"
   },
@@ -96524,7 +96524,7 @@
   },
   "15956361150812": {
    "available": true,
-   "price": 4.9,
+   "price": 6.5,
    "title": "Cyberpunk TCG | Jackie Welles - Marche ou Crève : EPIC MS01-048",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-jackie-welles-marche-ou-creve-epic-ms01-048"
   },
@@ -96614,7 +96614,7 @@
   },
   "15956361773404": {
    "available": true,
-   "price": 3.9,
+   "price": 4.9,
    "title": "Cyberpunk TCG | La Relic - Biopuce Expérimentale : EPIC MS01-063",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-la-relic-biopuce-experimentale-epic-ms01-063"
   },
@@ -96788,7 +96788,7 @@
   },
   "15956363313500": {
    "available": true,
-   "price": 2.9,
+   "price": 7.9,
    "title": "Cyberpunk TCG | Overwatch - Cadeau de Panam : EPIC MS01-093",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-overwatch-cadeau-de-panam-epic-ms01-093"
   },
@@ -97046,7 +97046,7 @@
   },
   "15956365869404": {
    "available": true,
-   "price": 9.9,
+   "price": 13.9,
    "title": "Cyberpunk TCG | Destruction de Tour : EPIC MS01-138",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-destruction-de-tour-epic-ms01-138"
   },
@@ -97225,32 +97225,32 @@
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-destruction-de-tour-ior-ms01-167"
   },
   "15956376158556": {
-   "available": false,
-   "price": 19.9,
+   "available": true,
+   "price": 24.9,
    "title": "Cyberpunk TCG | Johnny Silverhand - Rock'n'Rebelle : SE MS01-003",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-johnny-silverhand-rocknrebelle-se-ms01-003"
   },
   "15956376224092": {
-   "available": false,
+   "available": true,
    "price": 11.9,
    "title": "Cyberpunk TCG | Panam Palmer - La Famille Fait la Force : SE MS01-085",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-panam-palmer-la-famille-fait-la-force-se-ms01-085"
   },
   "15956376256860": {
-   "available": false,
-   "price": 19.9,
+   "available": true,
+   "price": 24.9,
    "title": "Cyberpunk TCG | Sasha Yakovleva - Tu Peux Compter Sur Moi : SE MS01-109",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-sasha-yakovleva-tu-peux-compter-sur-moi-se-ms01-109"
   },
   "15956376289628": {
-   "available": false,
+   "available": true,
    "price": 9.9,
    "title": "Cyberpunk TCG | Judy Álvarez - Pas l'Ombre d'un Doute : SE MS01-116",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-judy-alvarez-pas-lombre-dun-doute-se-ms01-116"
   },
   "15956376322396": {
    "available": true,
-   "price": 799.9,
+   "price": 599.9,
    "title": "Cyberpunk TCG | Johnny Silverhand - Rock'n'Rebelle : ISR MS01-168",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-johnny-silverhand-rocknrebelle-isr-ms01-168"
   },
@@ -97261,14 +97261,14 @@
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-sasha-yakovleva-tu-peux-compter-sur-moi-isr-ms01-169"
   },
   "15956376453468": {
-   "available": false,
-   "price": 499.9,
+   "available": true,
+   "price": 399.9,
    "title": "Cyberpunk TCG | Panam Palmer - La Famille Fait la Force : ISR MS01-170",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-panam-palmer-la-famille-fait-la-force-isr-ms01-170"
   },
   "15956376486236": {
    "available": true,
-   "price": 499.9,
+   "price": 399.9,
    "title": "Cyberpunk TCG | Judy Álvarez - Pas l'Ombre d'un Doute : ISR MS01-171",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-judy-alvarez-pas-lombre-dun-doute-isr-ms01-171"
   },
