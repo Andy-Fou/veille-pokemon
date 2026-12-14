@@ -134,7 +134,7 @@
    "available": true,
    "country": "ES",
    "kind": "watch",
-   "price": 289.9,
+   "price": 369.9,
    "shop": "Pokemillon",
    "title": "Ultra Premium Espeon Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ultra-premium-30th-espeon"
@@ -143,7 +143,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 299.9,
+   "price": 399.9,
    "shop": "Pokemillon",
    "title": "Ultra Premium Umbreon Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ultra-premium-umbreon-30th"
@@ -1655,7 +1655,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 79.9,
+   "price": 64.9,
    "shop": "Pokemillon",
    "title": "30th Celebration Álbum Collection Box Celebraciones 30 Aniversario",
    "url": "https://www.pokemillon.com/products/30th-celebration-album-collection-box-celebraciones-30-aniversario"
@@ -1664,7 +1664,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 42.95,
+   "price": 38.95,
    "shop": "Pokemillon",
    "title": "30th Poster Collection Box Celebraciones 30 Aniversario",
    "url": "https://www.pokemillon.com/products/30th-poster-collection-box-celebraciones-30-aniversario"
@@ -1877,7 +1877,7 @@
    "url": "https://www.pokemillon.com/products/first-partner"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 25.9,
@@ -2084,7 +2084,7 @@
    "url": "https://www.relictcg.com/products/tri-pack-pokemon-day-30-ans-me01-me02-pikachu-promo-fr"
   },
   {
-   "available": true,
+   "available": null,
    "country": "FR",
    "kind": "anniv",
    "price": 58.0,
@@ -2516,5 +2516,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-14T00:43:46+00:00"
+ "updated": "2026-12-14T15:28:16+00:00"
 }
