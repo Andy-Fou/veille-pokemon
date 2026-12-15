@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 275.0,
+   "price": 274.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 275.0,
+   "price": 274.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -352,15 +352,6 @@
    "kind": "anniv",
    "price": null,
    "shop": "InvestCollect",
-   "title": "Deck - Pokemon - Combat 30e Anniversaire - Mentali ex - Scellé - Français",
-   "url": "https://investcollect.com/eshop/p/deck-pokemon-combat-30e-anniversaire-mentali-ex-scelle-francais.html"
-  },
-  {
-   "available": null,
-   "country": "FR",
-   "kind": "anniv",
-   "price": null,
-   "shop": "InvestCollect",
    "title": "case 10 etb pokemon 30e anniversaire me05_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/case-10-etb-pokemon-30e-anniversaire-me05_5-scelle-francais.html"
   },
@@ -399,6 +390,15 @@
    "shop": "InvestCollect",
    "title": "coffret pokemon collection premium metamorph 30e anniversaire me05_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-premium-metamorph-30e-anniversaire-me05_5-scelle-francais.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "InvestCollect",
+   "title": "deck pokemon combat 30e anniversaire mentali ex scelle francais.html",
+   "url": "https://investcollect.com/eshop/p/deck-pokemon-combat-30e-anniversaire-mentali-ex-scelle-francais.html"
   },
   {
    "available": null,
@@ -1016,7 +1016,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 78.0,
+   "price": 77.0,
    "shop": "Masterset",
    "title": "Ultra Pro - Zip PRO-Binder 12 cases - MTG 30th Anniv.",
    "url": "https://masterset.store/products/ultra-pro-zip-pro-binder-12-cases-mtg-30th-anniv"
@@ -1088,7 +1088,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 111.0,
+   "price": 110.0,
    "shop": "Masterset",
    "title": "[Limite 1] Pokemon - ETB (Coffret dresseur d'élite) - 30e Anniversaire (+Acrylique)",
    "url": "https://masterset.store/products/pokemon-etb-coffret-dresseur-d-lite-30e-anniversaire"
@@ -1823,7 +1823,7 @@
    "url": "https://www.pokemillon.com/products/case-6-first-partner-series-3-primer-companero-30-aniversario-espanol"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 209.0,
@@ -2003,7 +2003,7 @@
    "url": "https://www.pokemillon.com/products/pokemon-center-pokemon-30th-celebration-playmat"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 34.9,
@@ -2408,7 +2408,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 64.9,
@@ -2516,5 +2516,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-14T15:28:16+00:00"
+ "updated": "2026-12-15T12:13:41+00:00"
 }
