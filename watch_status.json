@@ -199,7 +199,7 @@
    "kind": "anniv",
    "price": null,
    "shop": "Arakemon",
-   "title": "Coffret Pokémon 30e Anniversaire – Collection avec figurine Mew 🇫🇷 Prix 64,99 €",
+   "title": "Coffret Pokémon 30e Anniversaire – Collection avec figurine Mew 🇫🇷 Rupture de stock",
    "url": "https://www.arakemon.com/product-page/coffret-pokemon-30-ans-figurine-mew-fr"
   },
   {
@@ -527,12 +527,12 @@
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-3-30th-anniversary-ingles-espanol-copia"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 77.0,
+   "price": 109.0,
    "shop": "JJ Collection",
-   "title": "Pokémon TCG - Mega Gardevoir ex Premium Poster Collection (Español & Ingles)",
+   "title": "Pokémon TCG - Mega Gardevoir ex Premium Poster Collection (ES-LA)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol-copia"
   },
   {
@@ -2516,7 +2516,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-pokebox-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 120.0,
@@ -2534,5 +2534,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-16T17:03:57+00:00"
+ "updated": "2026-12-16T23:29:37+00:00"
 }
