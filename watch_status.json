@@ -343,15 +343,6 @@
    "kind": "anniv",
    "price": null,
    "shop": "InvestCollect",
-   "title": "Coffret - Pokemon - Collection Figurine Mew - 30e Anniversaire - ME05.5 - Scellé - Français",
-   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-figurine-mew-30e-anniversaire-me05_5-scelle-francais.html"
-  },
-  {
-   "available": null,
-   "country": "FR",
-   "kind": "anniv",
-   "price": null,
-   "shop": "InvestCollect",
    "title": "case 10 etb pokemon 30e anniversaire me05_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/case-10-etb-pokemon-30e-anniversaire-me05_5-scelle-francais.html"
   },
@@ -372,6 +363,15 @@
    "shop": "InvestCollect",
    "title": "coffret pokemon collection classeur 30e anniversaire me05_5 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-classeur-30e-anniversaire-me05_5-scelle-francais.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "InvestCollect",
+   "title": "coffret pokemon collection figurine mew 30e anniversaire me05_5 scelle francais.html",
+   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-figurine-mew-30e-anniversaire-me05_5-scelle-francais.html"
   },
   {
    "available": null,
@@ -1306,8 +1306,17 @@
    "kind": "anniv",
    "price": null,
    "shop": "Philibert",
-   "title": "Pokémon - 30 ans : Coffret Dresseur d'Elite (boite descellée)",
+   "title": "Pokémon - 30 ans : Coffret Dresseur d'Elite",
    "url": "https://www.philibertnet.com/fr/pokemon/181759-pokemon-30-ans-coffret-dresseur-d-elite-boite-descellee-196214144835.html"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "Philibert",
+   "title": "Pokémon - 30 ans : Pack deux Boosters - Evoli",
+   "url": "https://www.philibertnet.com/fr/pokemon/181754-pokemon-balladur-chirac-30-ans-evoli-2100001405960.html"
   },
   {
    "available": null,
@@ -1733,7 +1742,7 @@
    "url": "https://www.pokemillon.com/products/caja-20-sobres-pokemon-30th-anniversary-m6a"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 116.9,
@@ -2507,7 +2516,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-pokebox-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 120.0,
@@ -2516,5 +2525,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-15T12:13:41+00:00"
+ "updated": "2026-12-16T06:01:29+00:00"
 }
