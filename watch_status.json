@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 274.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 274.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -152,7 +152,7 @@
    "available": true,
    "country": "FR",
    "kind": "watch",
-   "price": 499.9,
+   "price": 399.9,
    "shop": "Trading Cards XXX",
    "title": "Pokémon - Collection Ultra Premium 30ᵉ Anniversaire ME05.5 Journée : Mentali",
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-ultra-premium-30ᵉ-anniversaire-me05-5-journee-mentali"
@@ -161,7 +161,7 @@
    "available": true,
    "country": "FR",
    "kind": "watch",
-   "price": 549.9,
+   "price": 449.9,
    "shop": "Trading Cards XXX",
    "title": "Pokémon - Collection Ultra Premium 30ᵉ Anniversaire ME05.5 Soirée : Noctali",
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-ultra-premium-30ᵉ-anniversaire-me05-5-soiree-noctali"
@@ -485,7 +485,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 71.0,
+   "price": 72.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Elite Trainer Box 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-30th-celebration-ingles"
@@ -557,7 +557,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Greninja Ex Box | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-greninja-ex-box-espanol"
@@ -593,7 +593,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Sylveon Ex Box | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-sylveon-ex-box-espanol"
@@ -629,7 +629,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration battle deck Espeon Ex | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-battle-deck-espeon-ex-espanol"
@@ -638,7 +638,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration battle deck Umbreon Ex | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-battle-deck-umbreon-ex-espanol"
@@ -2408,7 +2408,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 89.9,
@@ -2438,7 +2438,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 74.9,
+   "price": 69.9,
    "shop": "Trading Cards XXX",
    "title": "Pokémon - Collection Figurine 30e Anniversaire ME05.5 : Mew",
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-figurine-30e-anniversaire-me05-5-mew"
@@ -2447,7 +2447,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 69.9,
+   "price": 59.9,
    "shop": "Trading Cards XXX",
    "title": "Pokémon - Collection Figurine 30e Anniversaire ME05.5 : Mewtwo",
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-figurine-30e-anniversaire-me05-5-mewtwo"
@@ -2471,7 +2471,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2483,7 +2483,7 @@
    "available": true,
    "country": "FR",
    "kind": "anniv",
-   "price": 99.9,
+   "price": 74.9,
    "shop": "Trading Cards XXX",
    "title": "Pokémon - Lot de 2 Decks Combat 30e Anniversaire ME05.5 : Mentali et Noctali ex",
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-2-decks-combat-30e-anniversaire-me05-5-mentali-et-noctali-ex"
@@ -2543,5 +2543,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-17T16:57:24+00:00"
+ "updated": "2026-12-17T21:06:31+00:00"
 }
