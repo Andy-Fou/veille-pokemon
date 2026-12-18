@@ -566,7 +566,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 35.0,
+   "price": 36.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Greninja ex Tin | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-greninja-ex-tin-espanol"
@@ -602,7 +602,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 35.0,
+   "price": 36.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Sylveon ex Tin | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-sylveon-ex-tin-espanol"
@@ -971,7 +971,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 60.0,
+   "price": 59.0,
    "shop": "Masterset",
    "title": "Pokémon - Bundle de 6 Boosters - 30e Anniversaire",
    "url": "https://masterset.store/products/pok-mon-bundle-de-6-boosters-30e-anniversaire"
@@ -1034,7 +1034,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 72.0,
+   "price": 71.0,
    "shop": "Masterset",
    "title": "Weiss Schwarz [EN] - Boîte de 10 Boosters - Persona 30th Anniversary",
    "url": "https://masterset.store/products/weiss-schwarz-en-bo-te-de-10-boosters-persona-30th-anniversary"
@@ -1679,7 +1679,7 @@
    "url": "https://www.pokemillon.com/products/30th-poster-collection-box-celebraciones-30-aniversario"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
    "price": 169.9,
@@ -1738,17 +1738,8 @@
    "kind": "anniv",
    "price": 99.9,
    "shop": "Pokemillon",
-   "title": "Booster Box 20 Sobres Pokémon 30th Celebration Ch",
+   "title": "Booster Box 20 Sobres Pokémon 30th Celebration",
    "url": "https://www.pokemillon.com/products/caja-20-sobres-pokemon-30th-anniversary-m6a"
-  },
-  {
-   "available": true,
-   "country": "ES",
-   "kind": "anniv",
-   "price": 97.9,
-   "shop": "Pokemillon",
-   "title": "Booster Box 20 Sobres Pokémon 30th Celebration m6a",
-   "url": "https://www.pokemillon.com/products/pokemon-30th-anniversary"
   },
   {
    "available": true,
@@ -1758,6 +1749,15 @@
    "shop": "Pokemillon",
    "title": "Bundle Celebraciones 30 Aniversario | Celebrations 30th (6 Sobres)",
    "url": "https://www.pokemillon.com/products/bundle-30th-anniversary"
+  },
+  {
+   "available": true,
+   "country": "ES",
+   "kind": "anniv",
+   "price": 97.9,
+   "shop": "Pokemillon",
+   "title": "Caja 20 Sobres Pokémon 30th Aniversario Celebration m6a",
+   "url": "https://www.pokemillon.com/products/pokemon-30th-anniversary"
   },
   {
    "available": true,
@@ -1868,12 +1868,12 @@
    "url": "https://www.pokemillon.com/products/premium-deck-pokemon-30th-anniversary"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
    "price": 22.9,
    "shop": "Pokemillon",
-   "title": "First Partner Illustration Collections Pokémon 30th Anniversary",
+   "title": "First Partner Illustration Collections Pokémon 30th Anniversary (2 Sobres)",
    "url": "https://www.pokemillon.com/products/first-partner-30th"
   },
   {
@@ -2543,5 +2543,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-18T00:49:07+00:00"
+ "updated": "2026-12-18T06:24:20+00:00"
 }
