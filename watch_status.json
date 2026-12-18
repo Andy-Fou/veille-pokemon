@@ -485,7 +485,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 72.0,
+   "price": 71.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Elite Trainer Box 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-30th-celebration-ingles"
@@ -566,7 +566,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 35.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Greninja ex Tin | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-greninja-ex-tin-espanol"
@@ -602,7 +602,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 35.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Sylveon ex Tin | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-sylveon-ex-tin-espanol"
@@ -2471,7 +2471,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2543,5 +2543,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-18T06:24:20+00:00"
+ "updated": "2026-12-18T13:23:56+00:00"
 }

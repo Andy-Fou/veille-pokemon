@@ -959,7 +959,7 @@
    "url": "https://flashstore.es/producto/pokemon-center-special-box-hiroshima/"
   },
   "77506": {
-   "available": false,
+   "available": true,
    "price": 125.9,
    "title": "Pokemon Center Special Box Fukuoka",
    "url": "https://flashstore.es/producto/pokemon-center-special-box-fukuoka/"
@@ -1193,6 +1193,12 @@
    "price": null,
    "title": "Coffret - Pokemon - Collection Poster Premium Méga-Gardevoir - Héros Transcendants - ME02.5 - Scellé - Français",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-poster-premium-mega-gardevoir-heros-transcendants-me02_5-scelle-francais.html"
+  },
+  "coffret-pokemon-collection-poster-premium-mega-lucario-heros-transcendants-me02_5-scelle-francais": {
+   "available": null,
+   "price": null,
+   "title": "Coffret - Pokemon - Collection Poster Premium Méga-Lucario - Héros Transcendants - ME02.5 - Scellé - Français",
+   "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-poster-premium-mega-lucario-heros-transcendants-me02_5-scelle-francais.html"
   },
   "coffret-pokemon-collection-premium-mega-amphinobi-ex-scelle-francais": {
    "available": null,
@@ -1522,7 +1528,7 @@
  "jjcollection": {
   "10005780070729": {
    "available": true,
-   "price": 198.0,
+   "price": 197.0,
    "title": "Pokémon TCG - Booster Box Surging Sparks (Español e Inglés)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-box-surging-sparks-ingles"
   },
@@ -1570,7 +1576,7 @@
   },
   "10024469659977": {
    "available": false,
-   "price": 581.0,
+   "price": 579.0,
    "title": "Pokémon TCG - Display Bundle Destinos de paldea (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-display-bundle-destinos-de-paldea-espanol"
   },
@@ -1594,7 +1600,7 @@
   },
   "10034143756617": {
    "available": false,
-   "price": 1342.0,
+   "price": 1338.0,
    "title": "Pokémon TCG - Display booster bundle Destined Rivals (ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-display-booster-bundle-rivales-predestinados"
   },
@@ -1636,7 +1642,7 @@
   },
   "10074734723401": {
    "available": false,
-   "price": 658.0,
+   "price": 656.0,
    "title": "Pokémon TCG - Case X10 ETB Ascended Heroes (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x10-etb-ascended-heroes-espanol"
   },
@@ -1648,19 +1654,19 @@
   },
   "10081469432137": {
    "available": false,
-   "price": 190.0,
+   "price": 189.0,
    "title": "Pokémon TCG - Case x6 Mega Charizard ex Tin (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-mega-charizard-ex-tin-espanol"
   },
   "10090848584009": {
    "available": false,
-   "price": 211.0,
+   "price": 210.0,
    "title": "Pokémon TCG - Case x6 Mega Latias box (ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-mega-latias-box-ingles"
   },
   "10090869227849": {
    "available": false,
-   "price": 569.0,
+   "price": 568.0,
    "title": "Pokémon TCG - Case X10 ETB Fuegos fantasmales (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-etb-fuegos-fantasmales-espanol"
   },
@@ -1672,7 +1678,7 @@
   },
   "10102136471881": {
    "available": true,
-   "price": 154.0,
+   "price": 153.0,
    "title": "Pokémon TCG - Pokémon TCG Unova Heavy Hitters Premium Collection (ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-pokemon-tcg-unova-heavy-hitters-premium-collection-ingles-usa-exclusivo"
   },
@@ -1684,13 +1690,13 @@
   },
   "10112659718473": {
    "available": false,
-   "price": 548.0,
+   "price": 547.0,
    "title": "Pokémon TCG - Case X10 ETB Perfect Order (Español & Ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x10-etb-fuegos-fantasmales-espanol-copia"
   },
   "10112687833417": {
    "available": false,
-   "price": 1070.0,
+   "price": 1067.0,
    "title": "Pokémon TCG - Case X6 Booster box Perfect Order (Español & Ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x6-booster-box-perfect-order-espanol-ingles"
   },
@@ -1714,13 +1720,13 @@
   },
   "10121701032265": {
    "available": false,
-   "price": 62.0,
+   "price": 61.0,
    "title": "Pokémon TCG - Elite Trainer Box Chaos Rising (Ingles & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-chaos-rising-ingles-espanol"
   },
   "10121743597897": {
    "available": true,
-   "price": 174.0,
+   "price": 173.0,
    "title": "Pokémon TCG - Booster Box Chaos Rising (Inglés y Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-box-chaos-rising-ingles-espanol"
   },
@@ -1744,7 +1750,7 @@
   },
   "10147102425417": {
    "available": false,
-   "price": 25.0,
+   "price": 24.0,
    "title": "Riftbound League of Legends - Champion Deck Vex Unleashed (Inglés)",
    "url": "https://www.jjcollection.es/products/riftbound-league-of-legends-champion-deck-vex-unleashed-ingles"
   },
@@ -1780,7 +1786,7 @@
   },
   "10170897039689": {
    "available": false,
-   "price": 154.0,
+   "price": 153.0,
    "title": "One Piece Card Game - Booster Box OP-14 The Azure Sea's Seven (Inglés)",
    "url": "https://www.jjcollection.es/products/one-piece-card-game-booster-box-op-14-the-azure-seas-seven-ingles"
   },
@@ -1846,7 +1852,7 @@
   },
   "10177151500617": {
    "available": true,
-   "price": 184.0,
+   "price": 183.0,
    "title": "Magic The Gathering - Marvel Super Heroes Play Booster Box 30 Sobres",
    "url": "https://www.jjcollection.es/products/magic-the-gathering-marvel-super-heroes-play-booster-box-30-sobres-ingles"
   },
@@ -1876,7 +1882,7 @@
   },
   "10188440273225": {
    "available": false,
-   "price": 362.0,
+   "price": 361.0,
    "title": "Pokémon TCG - Team Rocket's Moltres ex Ultra Premium Collection (ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-team-rockets-moltres-ex-ultra-premium-collection-ingles"
   },
@@ -1888,7 +1894,7 @@
   },
   "10195896435017": {
    "available": true,
-   "price": 329.0,
+   "price": 328.0,
    "title": "Pokémon TCG - Booster box Origen perdido (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-box-origen-perdido-espanol"
   },
@@ -1906,7 +1912,7 @@
   },
   "10202161381705": {
    "available": true,
-   "price": 209.0,
+   "price": 208.0,
    "title": "LEGO® Pokémon™ — Pikachu y Poké Ball",
    "url": "https://www.jjcollection.es/products/lego®-pokemon™-pikachu-y-poke-ball"
   },
@@ -1930,13 +1936,13 @@
   },
   "10234751582537": {
    "available": true,
-   "price": 165.0,
+   "price": 164.0,
    "title": "Pokémon TCG - Terastal Grand Gathering | Advanced Gift Box (Chino Simplificado)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-terastal-grand-gathering-advanced-gift-box-chino-simplificado"
   },
   "10234781204809": {
    "available": false,
-   "price": 351.0,
+   "price": 350.0,
    "title": "Pokémon TCG - Terastal Grand Gathering | Premium Box (Chino Simplificado)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-terastal-grand-gathering-premium-box-chino-simplificado"
   },
@@ -1948,7 +1954,7 @@
   },
   "10234836320585": {
    "available": true,
-   "price": 36.0,
+   "price": 35.0,
    "title": "Pokémon TCG - Terastal Grand Gathering | Quicksand Display Charm (Chino Simplificado)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-terastal-grand-gathering-quicksand-display-charm-chino-simplificado"
   },
@@ -1978,7 +1984,7 @@
   },
   "10278014714185": {
    "available": true,
-   "price": 36.0,
+   "price": 35.0,
    "title": "Riftbound League of Legends - Vendetta Vault (Inglés)",
    "url": "https://www.jjcollection.es/products/riftbound-league-of-legends-vendetta-vault-ingles"
   },
@@ -2038,7 +2044,7 @@
   },
   "10338194489673": {
    "available": false,
-   "price": 72.0,
+   "price": 71.0,
    "title": "Pokémon TCG - Elite Trainer Box 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-30th-celebration-ingles"
   },
@@ -2062,7 +2068,7 @@
   },
   "10344523006281": {
    "available": false,
-   "price": 187.0,
+   "price": 186.0,
    "title": "One Piece Card Game - Booster Box OP-17 The World's Strongest Warriors (Inglés)",
    "url": "https://www.jjcollection.es/products/one-piece-card-game-booster-box-op-17-the-worlds-strongest-warriors-ingles"
   },
@@ -2128,13 +2134,13 @@
   },
   "10374060278089": {
    "available": false,
-   "price": 36.0,
+   "price": 35.0,
    "title": "Pokémon TCG — 30th Celebration Sylveon ex Tin | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-sylveon-ex-tin-espanol"
   },
   "10374063522121": {
    "available": false,
-   "price": 36.0,
+   "price": 35.0,
    "title": "Pokémon TCG — 30th Celebration Greninja ex Tin | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-greninja-ex-tin-espanol"
   },
@@ -2182,7 +2188,7 @@
   },
   "10381959201097": {
    "available": true,
-   "price": 1479.0,
+   "price": 1475.0,
    "title": "Riftbound x T1 2025 Worlds Champion Signature Edition Box – Chino",
    "url": "https://www.jjcollection.es/products/riftbound-league-of-legends-1"
   },
@@ -2218,19 +2224,19 @@
   },
   "10398841569609": {
    "available": false,
-   "price": 176.0,
+   "price": 175.0,
    "title": "Pokémon TCG - 30th Celebration booster box (Japonés)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-booster-box-japones"
   },
   "10398857658697": {
    "available": true,
-   "price": 105.0,
+   "price": 104.0,
    "title": "Pokémon TCG - Storm Esmerald booster box (Japonés)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-storm-esmerald-booster-box-japones"
   },
   "10398869291337": {
    "available": false,
-   "price": 143.0,
+   "price": 142.0,
    "title": "Riftbound League of Legends - Gift of the Rift Bundle (Inglés)",
    "url": "https://www.jjcollection.es/products/riftbound-league-of-legends-gift-rift-box-ingles"
   },
@@ -2290,7 +2296,7 @@
   },
   "10439240548681": {
    "available": true,
-   "price": 36.0,
+   "price": 35.0,
    "title": "Riftbound League of Legends - Radiance Album",
    "url": "https://www.jjcollection.es/products/riftbound-league-of-legends-radiance-album"
   },
@@ -2308,13 +2314,13 @@
   },
   "10525224272201": {
    "available": false,
-   "price": 165.0,
+   "price": 164.0,
    "title": "One Piece Card Game - Booster Box OP-18 Dominance of God (ingles)",
    "url": "https://www.jjcollection.es/products/one-piece-card-game-booster-box-op-18-dominance-of-god-ingles"
   },
   "10525319233865": {
    "available": true,
-   "price": 209.0,
+   "price": 208.0,
    "title": "Pokémon TCG - Dominio Delta - Booster Box (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-box-delta"
   },
@@ -2332,7 +2338,7 @@
   },
   "10525338534217": {
    "available": false,
-   "price": 72.0,
+   "price": 71.0,
    "title": "Pokémon TCG - Elite Trainer Box Delta Reign (Inglés y Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-etb-delta"
   },
@@ -2362,7 +2368,7 @@
   },
   "10554038157641": {
    "available": false,
-   "price": 154.0,
+   "price": 153.0,
    "title": "Dragon Ball Super Card Game - Booster Box Chromatic Ascension BT32 (Inglés)",
    "url": "https://www.jjcollection.es/products/dragon-ball-booster-box-chromatic-ascension-bt32-ingles"
   },
@@ -2404,7 +2410,7 @@
   },
   "9759955583305": {
    "available": false,
-   "price": 83.0,
+   "price": 82.0,
    "title": "Pokémon TCG - Charizard ex Super Premium Collection Figura (Inglés)",
    "url": "https://www.jjcollection.es/products/charizard-ex-super-premium-collection-figura-ingles"
   },
@@ -2440,7 +2446,7 @@
   },
   "9760309477705": {
    "available": true,
-   "price": 143.0,
+   "price": 142.0,
    "title": "Pokémon TCG - Super-Premium Collection Evoluciones Prismáticas (Inglés)",
    "url": "https://www.jjcollection.es/products/evoluciones-prismaticas-super-premium-collection-jcc-pokemon"
   },
@@ -2488,7 +2494,7 @@
   },
   "9764071178569": {
    "available": false,
-   "price": 176.0,
+   "price": 175.0,
    "title": "Magic The Gathering - Phyrexia All Will Be One Draft Booster Box 30 Sobres (Español)",
    "url": "https://www.jjcollection.es/products/caja-de-sobres-phyrexia-all-will-be-one-mtg"
   },
@@ -2554,7 +2560,7 @@
   },
   "9788790800713": {
    "available": true,
-   "price": 21.9,
+   "price": 21.84,
    "title": "JJ COLLECTION - GIFT CARD",
    "url": "https://www.jjcollection.es/products/jj-collection-gift-card"
   },
@@ -2626,19 +2632,19 @@
   },
   "9814826942793": {
    "available": true,
-   "price": 274.0,
+   "price": 273.0,
    "title": "Pokémon TCG - Special Box Pokémon Center Fukuoka (Japonés)",
    "url": "https://www.jjcollection.es/products/special-box-pokemon-center-fukuoka-pokemon-tcg-japones"
   },
   "9814851191113": {
    "available": true,
-   "price": 274.0,
+   "price": 273.0,
    "title": "Pokémon TCG - Special Box Pokémon Center Hiroshima (Japonés)",
    "url": "https://www.jjcollection.es/products/special-box-pokemon-center-hiroshima-pokemon-tcg-japones"
   },
   "9815155343689": {
    "available": true,
-   "price": 25.0,
+   "price": 24.0,
    "title": "Ultra Pro - Elite Series Pikachu Alcove Flip Caja de Mazo Pokémon",
    "url": "https://www.jjcollection.es/products/serie-elite-pikachu-alcove-flip-deck-box-ultra-pro-pokemon"
   },
@@ -2674,7 +2680,7 @@
   },
   "9837626261833": {
    "available": false,
-   "price": 48.0,
+   "price": 47.0,
    "title": "Ultra Pro - PRO Binder Elite Gengar 12 Bolsillos con Cremallera Pokémon",
    "url": "https://www.jjcollection.es/products/carpeta-12-bolsillos-con-cremallera-pro-binder-elite-gengar-pokemon-ultra-pro"
   },
@@ -2692,7 +2698,7 @@
   },
   "9873809342793": {
    "available": false,
-   "price": 72.0,
+   "price": 71.0,
    "title": "Pokémon TCG - Elite Trainer Box Lucario Mega Evoluciones (Español)",
    "url": "https://www.jjcollection.es/products/mega-evoluciones-elite-trainer-box-lucario"
   },
@@ -2716,13 +2722,13 @@
   },
   "9873840505161": {
    "available": false,
-   "price": 25.0,
+   "price": 24.0,
    "title": "Pokémon TCG - Prismatic Evolutions Mini Tin (Inglés)",
    "url": "https://www.jjcollection.es/products/evoluciones-prismaticas-mini-latas-ingles"
   },
   "9900877349193": {
    "available": false,
-   "price": 143.0,
+   "price": 142.0,
    "title": "Riftbound League of Legends - SpiritForged Booster Box (Inglés)",
    "url": "https://www.jjcollection.es/products/piritforged-booster-box-24"
   },
@@ -2842,13 +2848,13 @@
   },
   "9948436201801": {
    "available": false,
-   "price": 121.0,
+   "price": 120.0,
    "title": "Pokémon TCG - Inferno x Booster Box (Japonés)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-inferno-x-booster-box-japones"
   },
   "9948456059209": {
    "available": false,
-   "price": 94.0,
+   "price": 93.0,
    "title": "Pokémon TCG - Booster Box Mega Brave (Japonés)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-mega-brave-booster-box-japones"
   },
@@ -22242,6 +22248,18 @@
    "title": "Staross V (ASR 166) - NM",
    "url": "https://lebordelmagique.com/products/staross-v-asr-166-nm"
   },
+  "16950329573721": {
+   "available": true,
+   "price": 34.99,
+   "title": "Binder Eeveelution",
+   "url": "https://lebordelmagique.com/products/binder-eeveelution"
+  },
+  "16950454878553": {
+   "available": true,
+   "price": 9.99,
+   "title": "Classeur 151 Modèle Aléatoire",
+   "url": "https://lebordelmagique.com/products/classeur-151-modele-aleatoire"
+  },
   "8373591376217": {
    "available": false,
    "price": 114.99,
@@ -37103,7 +37121,7 @@
    "url": "https://metamorphcenter.com/products/coleccion-sylveon-ex-30-aniversario-espanol"
   },
   "11335239139670": {
-   "available": false,
+   "available": true,
    "price": 69.95,
    "title": "Caja Yu-Gi-Oh! Original Artwork Collection - Japonés",
    "url": "https://metamorphcenter.com/products/caja-yugioh-original-artwork-collection-japones"
@@ -37338,7 +37356,7 @@
   },
   "11472234578262": {
    "available": false,
-   "price": 69.95,
+   "price": 66.95,
    "title": "Caja Aura Seeker M7 - Japonés",
    "url": "https://metamorphcenter.com/products/caja-aura-seeker-pokemon-japones"
   },
@@ -47911,7 +47929,7 @@
    "url": "https://www.pokemillon.com/products/blister-3-sobres-ascended-heroes"
   },
   "15190834905411": {
-   "available": true,
+   "available": false,
    "price": 21.9,
    "title": "Blíster 3 Sobres Gastly Héroes Ascendentes | Ascended Heroes",
    "url": "https://www.pokemillon.com/products/blister-3-gastly"
@@ -69261,10 +69279,16 @@
    "url": "https://www.relictcg.com/products/duplicate-1405-silver-age-2"
   },
   "16303295365465": {
-   "available": false,
-   "price": 650.0,
+   "available": true,
+   "price": 500.0,
    "title": "Monkey D. Luffy - Convention Exclusive Foil - One Piece - P-043 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/monkey-d-luffy-convention-exclusive-foil-one-piece-p-043-en-psa-10"
+  },
+  "16303304933721": {
+   "available": true,
+   "price": 400.0,
+   "title": "Monkey D. Luffy - 3rd Anniversary Tournament - One Piece - ST-01-012 SR - EN - [PSA 10]",
+   "url": "https://www.relictcg.com/products/monkey-d-luffy-3rd-anniversary-tournament-one-piece-st-01-012-sr-en-psa-10"
   },
   "16303333998937": {
    "available": false,
@@ -69429,8 +69453,8 @@
    "url": "https://www.relictcg.com/products/pikachu-vmax-corocoro-comics-265-s-p-psa10-jpn"
   },
   "16319000117593": {
-   "available": false,
-   "price": 40.0,
+   "available": true,
+   "price": 30.0,
    "title": "Pell - One Piece - OP04-013 SR - JPN - [PSA 10]",
    "url": "https://www.relictcg.com/products/pell-one-piece-op04-013-sr-jpn-psa-10"
   },
@@ -69915,8 +69939,8 @@
    "url": "https://www.relictcg.com/products/marshall-d-teach-sr-093-op09-one-piece-ccc-9-fr"
   },
   "16394908369241": {
-   "available": false,
-   "price": 350.0,
+   "available": true,
+   "price": 220.0,
    "title": "Gear Second - OP11-080 - One Piece - CCC 9.5 - FR",
    "url": "https://www.relictcg.com/products/monkey-d-luffy-sp-05-119-op09-one-piece-ccc-9-5-fr"
   },
@@ -70461,8 +70485,8 @@
    "url": "https://www.relictcg.com/products/booster-collector-magic-marvel-super-heroes-en"
   },
   "16448822444377": {
-   "available": false,
-   "price": 170.0,
+   "available": true,
+   "price": 100.0,
    "title": "Nami - 2025 PREMIUM CARD COLLECTION - VOL.4 - #070 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/nami-2025-premium-card-collection-vol-4-070-en-psa-10"
   },
@@ -70473,32 +70497,32 @@
    "url": "https://www.relictcg.com/products/monkey-d-luffy-2024-1st-anniversary-set-006-en-psa-10"
   },
   "16448885424473": {
-   "available": false,
-   "price": 570.0,
+   "available": true,
+   "price": 630.0,
    "title": "Nami - 2024 1st Anniversary Set - #016 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/nami-2024-1st-anniversary-set-016-en-psa-10"
   },
   "16448929857881": {
    "available": false,
-   "price": 860.0,
+   "price": 800.0,
    "title": "Roronoa Zoro - 2024 1st Anniversary Set - #025 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/roronoa-zoro-2024-1st-anniversary-set-025-en-psa-10"
   },
   "16448952467801": {
-   "available": false,
-   "price": 280.0,
+   "available": true,
+   "price": 150.0,
    "title": "Usopp - 2024 1st Anniversary Set - #004 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/usopp-2024-1st-anniversary-set-004-en-psa-10"
   },
   "16448972194137": {
-   "available": false,
-   "price": 590.0,
+   "available": true,
+   "price": 450.0,
    "title": "Nico Robin - 2024 1st Anniversary Set - #017 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/nico-robin-2024-1st-anniversary-set-017-en-psa-10"
   },
   "16448994607449": {
-   "available": false,
-   "price": 670.0,
+   "available": true,
+   "price": 630.0,
    "title": "Tony Tony Chopper - 2024 1st Anniversary Set - #006 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/tony-tony-chopper-2024-1st-anniversary-set-016-en-psa-10"
   },
@@ -70533,14 +70557,14 @@
    "url": "https://www.relictcg.com/products/nami-premium-card-collection-girls-edition-016-jpn-psa-10"
   },
   "16453784273241": {
-   "available": false,
-   "price": 110.0,
+   "available": true,
+   "price": 80.0,
    "title": "Nami - Premium Card Collection - Best Selection VOL.1 #036 - JPN - [PSA 10]",
    "url": "https://www.relictcg.com/products/nami-premium-card-collection-best-selection-vol-1-036-jpn-psa-10"
   },
   "16453791351129": {
-   "available": false,
-   "price": 350.0,
+   "available": true,
+   "price": 180.0,
    "title": "Yamato - Championship Event Pack #046 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/yamato-championship-event-pack-046-en-psa-10"
   },
@@ -70575,14 +70599,14 @@
    "url": "https://www.relictcg.com/products/deck-de-demarrage-st36-one-piece-card-game-eustass-kidd-fr"
   },
   "16455079788889": {
-   "available": null,
-   "price": 190.0,
+   "available": true,
+   "price": 100.0,
    "title": "Tony Tony Chopper - Premium Card Collection - 25th Anniversary #006 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/tony-tony-chopper-premium-card-collection-25th-anniversary-006-en-psa-10"
   },
   "16455082869081": {
-   "available": false,
-   "price": 130.0,
+   "available": true,
+   "price": 110.0,
    "title": "Nami - Premium Card Collection - 25th Anniversary #016 - EN - [PSA 10]",
    "url": "https://www.relictcg.com/products/nami-premium-card-collection-25th-anniversary-016-en-psa-10"
   },
@@ -70671,7 +70695,7 @@
    "url": "https://www.relictcg.com/products/playmat-gamegenic-the-hobbit-the-shire-magic-the-gathering"
   },
   "16476099215705": {
-   "available": true,
+   "available": false,
    "price": 30.0,
    "title": "PLAYMAT Gamegenic - The Hobbit - Leaving Hobbiton - Magic the Gathering",
    "url": "https://www.relictcg.com/products/playmat-gamegenic-the-hobbit-leaving-hobbiton-magic-the-gathering"
@@ -71559,14 +71583,14 @@
    "url": "https://www.relictcg.com/products/duplicate-2904-pokefight-tournoi-league-challenge-1"
   },
   "16623982969177": {
-   "available": false,
-   "price": 1100.0,
+   "available": true,
+   "price": 950.0,
    "title": "Borsalino #73 - One Piece - OP16 EN - MANGA ALTERNATE ART - [PSA 10]",
    "url": "https://www.relictcg.com/products/borsalino-73-one-piece-op16-en-manga-alternate-art-psa-10"
   },
   "16624704455001": {
-   "available": false,
-   "price": 1300.0,
+   "available": true,
+   "price": 950.0,
    "title": "Kuzan #63 - One Piece - OP16 EN - MANGA ALTERNATE ART - [PSA 10]",
    "url": "https://www.relictcg.com/products/kuzan-63-one-piece-op16-en-manga-alternate-art-psa-10-copie"
   },
@@ -71595,8 +71619,8 @@
    "url": "https://www.relictcg.com/products/nami-031-treasure-cup-top-64-one-piece-en-psa-9"
   },
   "16625009033561": {
-   "available": false,
-   "price": 770.0,
+   "available": true,
+   "price": 600.0,
    "title": "Ms. All Sunday #084 - One Piece - OP16 EN - SPECIAL ALTERNATE ART - [PSA 10]",
    "url": "https://www.relictcg.com/products/ms-all-sunday-084-one-piece-op16-en-special-alternate-art-psa-10"
   },
@@ -72147,7 +72171,7 @@
    "url": "https://www.relictcg.com/products/booster-league-of-legend-riftbound-set-5-radiance-en"
   },
   "16674250948953": {
-   "available": true,
+   "available": false,
    "price": 6.0,
    "title": "Booster - League of Legend - Riftbound : Set 5 - Radiance - FR",
    "url": "https://www.relictcg.com/products/booster-league-of-legend-riftbound-set-5-radiance-fr"
@@ -72327,7 +72351,7 @@
    "url": "https://www.relictcg.com/products/deck-commander-magic-star-trek-flotte-de-la-federation-fr"
   },
   "16677371969881": {
-   "available": true,
+   "available": false,
    "price": 70.0,
    "title": "Deck Commander - Magic - Star Trek - Equipe d'exploration - FR",
    "url": "https://www.relictcg.com/products/deck-commander-magic-star-trek-equipe-dexploration-fr"
@@ -73707,7 +73731,7 @@
    "url": "https://www.relictcg.com/products/kabutops-holo-skyridge-150-144-psa-9-us"
   },
   "16936620949849": {
-   "available": true,
+   "available": null,
    "price": 800.0,
    "title": "Rayquaza V - Evolution Celeste 194/203 - PSA 9 - FR",
    "url": "https://www.relictcg.com/products/rayquaza-v-evolution-celeste-194-203-psa-9-fr"
@@ -73777,6 +73801,30 @@
    "price": 10.0,
    "title": "Arkane Shield - Protection Acrylique - Booster Pack Holder rigide - L Size [UV99+]",
    "url": "https://www.relictcg.com/products/arkane-shield-booster-pack-holder-rigide-l-size-uv99"
+  },
+  "16950523068761": {
+   "available": true,
+   "price": 480.0,
+   "title": "Trafalgar Law - One Piece - #069 - Official Event Top Prize 2025 - [PSA 10] - JPN",
+   "url": "https://www.relictcg.com/products/trafalgar-law-one-piece-069-official-event-top-prize-2025-psa-10-jpn"
+  },
+  "16950603710809": {
+   "available": true,
+   "price": 980.0,
+   "title": "Boa Hancock SP - EB03-026 - One Piece - CCC 9.5 - FR",
+   "url": "https://www.relictcg.com/products/boa-hancock-sp-eb03-026-one-piece-ccc-9-5-fr"
+  },
+  "16950692774233": {
+   "available": true,
+   "price": 100.0,
+   "title": "Don! Kumamon & Luffy - One Piece - [PSA 9] - JPN",
+   "url": "https://www.relictcg.com/products/don-kumamon-luffy-one-piece-psa-9-jpn"
+  },
+  "16950709813593": {
+   "available": true,
+   "price": 120.0,
+   "title": "Monkey D. Luffy - PCC - One Piece Day'25 - #110 - JPN - [PSA 10]",
+   "url": "https://www.relictcg.com/products/monkey-d-luffy-pcc-one-piece-day25-110-jpn-psa-10"
   },
   "7441091887327": {
    "available": false,
@@ -78619,7 +78667,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-display-boite-de-36-boosters-ev08-etincelles-deferlantes"
   },
   "14765846004060": {
-   "available": false,
+   "available": true,
    "price": 99.9,
    "title": "Dragon Ball Super Fusion World - Display de 24 boosters FB04 : Ultra Limit",
    "url": "https://tradingcardsxxx.fr/products/dragon-ball-super-fusion-world-display-boite-de-24-boosters-fb04-ultra-limit"
@@ -78642,11 +78690,47 @@
    "title": "Pokémon - Coffret Dresseur d'Élite EV08.5 Évolutions Prismatiques : Évoli",
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-ev08-5-evolutions-prismatiques-evoli"
   },
+  "14885100388700": {
+   "available": true,
+   "price": 34.9,
+   "title": "One Piece - Deck pour Débutant ST-15 Rouge : Edward Newgate",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-deck-pour-debutant-st-15-rouge-edward-newgate"
+  },
+  "14885113233756": {
+   "available": true,
+   "price": 24.9,
+   "title": "One Piece - Deck pour Débutant ST-16 Vert : Uta",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-decks-pour-debutant-st-16-vert-uta"
+  },
+  "14885122736476": {
+   "available": true,
+   "price": 34.9,
+   "title": "One Piece - Deck pour Débutant ST-17 Bleu : Don Quijote Doflamingo",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-decks-pour-debutant-st-17-bleu-don-quijote-doflamingo"
+  },
+  "14885127192924": {
+   "available": true,
+   "price": 44.9,
+   "title": "One Piece - Deck pour Débutant ST-18 Violet : Monkey D. Luffy",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-decks-pour-debutant-st-18-violet-monkey-d-luffy"
+  },
+  "14885129453916": {
+   "available": true,
+   "price": 24.9,
+   "title": "One Piece - Deck pour Débutant ST-19 Noir : Smoker",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-deck-pour-debutant-st-19-noir-smoker"
+  },
   "14891252089180": {
    "available": true,
    "price": 199.9,
    "title": "Dragon Ball Super Fusion World - Display de 24 boosters FB05 : New Adventure",
    "url": "https://tradingcardsxxx.fr/products/dragon-ball-super-fusion-world-display-boite-de-24-boosters-fb05-new-adventure"
+  },
+  "14904868503900": {
+   "available": true,
+   "price": 349.9,
+   "title": "One Piece - Display / Boite de 20 Premium Boosters PRB-01 : The Best",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-display-boite-de-20-premium-boosters-prb-01-the-best"
   },
   "14911583256924": {
    "available": true,
@@ -78661,10 +78745,16 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-pokebox-tin-cube-mars-2025-paradoxe"
   },
   "14945899086172": {
-   "available": false,
+   "available": true,
    "price": 749.9,
    "title": "Dragon Ball Super Masters - Display / Boite de 24 boosters B27 : History of Z",
    "url": "https://tradingcardsxxx.fr/products/dragon-ball-super-masters-display-boite-de-24-boosters-b27-history-of-z"
+  },
+  "14955161518428": {
+   "available": true,
+   "price": 17.9,
+   "title": "Yu-Gi-Oh! Pack de 3 boosters : La Ruée du Quart de Siècle",
+   "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-pack-de-3-boosters-la-ruee-du-quart-de-siecle"
   },
   "14956227789148": {
    "available": false,
@@ -78685,7 +78775,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-collection-speciale-pochettes-a-accessoires-ev08-5-evolutions-prismatiques"
   },
   "15004605055324": {
-   "available": false,
+   "available": true,
    "price": 219.9,
    "title": "Pokémon - Coffret Collection Super Premium EV08.5 : Évolutions Prismatiques",
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-collection-super-premium-ev08-5-evolutions-prismatiques"
@@ -78696,11 +78786,59 @@
    "title": "Pokémon - Booster sous blister de 10 cartes EV10 : Rivalités Destinées",
    "url": "https://tradingcardsxxx.fr/products/pokemon-booster-sous-blister-de-10-cartes-ev10-rivalites-destinees"
   },
+  "15021879951708": {
+   "available": true,
+   "price": 149.9,
+   "title": "Pokémon - Coffret Dresseur d'Élite EV10 Rivalités Destinées : Mewtwo ex de la Team Rocket",
+   "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-ev10-rivalites-destinees-mewtwo-ex-de-la-team-rocket"
+  },
   "15031472423260": {
    "available": false,
    "price": 19.9,
    "title": "One Piece - Extra Booster de 12 cartes EB-02 : Anime 25th Collection",
    "url": "https://tradingcardsxxx.fr/products/one-piece-extra-booster-de-12-cartes-eb-02-anime-25th-collection"
+  },
+  "15045271028060": {
+   "available": true,
+   "price": 4.9,
+   "title": "One Piece - Booster de 12 cartes OP-10 : Royal Blood - VERSION ANGLAISE",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-booster-de-12-cartes-sous-blister-op-10-royal-blood-version-anglaise"
+  },
+  "15058377998684": {
+   "available": true,
+   "price": 29.9,
+   "title": "One Piece - Deck pour Débutant ST-23 Rouge : Shanks",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-deck-pour-debutant-st-23-rouge-shanks"
+  },
+  "15058384093532": {
+   "available": true,
+   "price": 24.9,
+   "title": "One Piece - Deck pour Débutant ST-24 Vert : Jewelry Bonney",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-deck-pour-debutant-st-24-vert-jewelry-bonney"
+  },
+  "15058390090076": {
+   "available": true,
+   "price": 39.9,
+   "title": "One Piece - Deck pour Débutant ST-25 Bleu : Baggy",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-deck-pour-debutant-st-25-bleu-baggy"
+  },
+  "15058390843740": {
+   "available": true,
+   "price": 39.9,
+   "title": "One Piece - Deck pour Débutant ST-26 Violet/Noir : Monkey D. Luffy",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-deck-pour-debutant-st-26-violet-noir-monkey-d-luffy"
+  },
+  "15058391138652": {
+   "available": true,
+   "price": 34.9,
+   "title": "One Piece - Deck pour Débutant ST-27 Noir : Marshall D. Teach",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-deck-pour-debutant-st-27-noir-marshall-d-teach"
+  },
+  "15058393137500": {
+   "available": true,
+   "price": 24.9,
+   "title": "One Piece - Deck pour Débutant ST-28 Jaune/Vert : Yamato",
+   "url": "https://tradingcardsxxx.fr/products/one-piece-deck-pour-debutant-st-28-jaune-vert-yamato"
   },
   "15070603739484": {
    "available": true,
@@ -78713,6 +78851,12 @@
    "price": 29.9,
    "title": "Pokémon - Collection Autocollant Réajustable EV10.5 Foudre Noire : Symbios",
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-autocollant-reajustable-ev10-5-foudre-noire-symbios"
+  },
+  "15216234922332": {
+   "available": true,
+   "price": 399.9,
+   "title": "Dragon Ball Super Fusion World - Display de 24 boosters FB07 : Wish for Shenron",
+   "url": "https://tradingcardsxxx.fr/products/dragon-ball-super-fusion-world-display-de-24-boosters-fb07-wish-for-sheron"
   },
   "15243384586588": {
    "available": true,
@@ -78744,6 +78888,12 @@
    "title": "Pokémon - Coffret Octobre 2025 : Méga-Latias ex",
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-octobre-2025-mega-latias-ex"
   },
+  "15250992726364": {
+   "available": true,
+   "price": 44.9,
+   "title": "Ultra PRO - Classeur Pokémon Elite Series 12-Pocket Pro Binder : Ectoplasma",
+   "url": "https://tradingcardsxxx.fr/products/ultra-pro-classeur-pokemon-elite-series-12-pocket-pro-binder-ectoplasma"
+  },
   "15254212936028": {
    "available": false,
    "price": 149.9,
@@ -78761,6 +78911,24 @@
    "price": 90.0,
    "title": "[SV] Pokémon - Coffret Dresseur d'Élite ME01 Méga-Évolution : Lucario",
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-coffret-dresseur-delite-me01-mega-evolution-lucario"
+  },
+  "15279532474716": {
+   "available": true,
+   "price": 29.9,
+   "title": "Riftbound TCG - Champion Deck Set 1 Origins : Jinx - VERSION ANGLAISE",
+   "url": "https://tradingcardsxxx.fr/products/riftbound-tcg-champion-deck-set-1-origins-jinx"
+  },
+  "15279579300188": {
+   "available": true,
+   "price": 39.9,
+   "title": "Riftbound TCG - Champion Deck Set 1 Origins : Victor - VERSION ANGLAISE",
+   "url": "https://tradingcardsxxx.fr/products/riftbound-tcg-champion-deck-set-1-origins-victor"
+  },
+  "15279589753180": {
+   "available": true,
+   "price": 29.9,
+   "title": "Riftbound TCG - Champion Deck Set 1 Origins : Lee Sin - VERSION ANGLAISE",
+   "url": "https://tradingcardsxxx.fr/products/riftbound-tcg-champion-deck-set-1-origins-lee-sin"
   },
   "15287217783132": {
    "available": false,
@@ -79843,8 +80011,8 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-36-boosters-ev09-avec-carte-promo-aventures-ensemble"
   },
   "15340108743004": {
-   "available": false,
-   "price": 149.9,
+   "available": true,
+   "price": 199.9,
    "title": "Dragon Ball Super Fusion World - Display de 24 boosters FB08 : Saiyan's Pride",
    "url": "https://tradingcardsxxx.fr/products/dragon-ball-super-fusion-world-display-de-24-boosters-fb08-saiyans-pride"
   },
@@ -79919,6 +80087,12 @@
    "price": 119.9,
    "title": "Pokémon - Display de 18 boosters EV09 : Aventures Ensemble",
    "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-18-boosters-ev09-aventures-ensemble"
+  },
+  "15376255353180": {
+   "available": true,
+   "price": 12.9,
+   "title": "Pokémon - Duo Pack de 2 boosters Janvier 2026 : Raikou",
+   "url": "https://tradingcardsxxx.fr/products/pokemon-duo-pack-de-2-boosters-janvier-2026-raikou"
   },
   "15389535600988": {
    "available": null,
@@ -80323,7 +80497,7 @@
    "url": "https://tradingcardsxxx.fr/products/dragon-ball-super-masters-booster-de-12-cartes-b29-fearsome-rivals"
   },
   "15406382154076": {
-   "available": false,
+   "available": true,
    "price": 199.9,
    "title": "One Piece - Display 24 boosters OP14-EB04 : Les Sept de la Mer d'Azur",
    "url": "https://tradingcardsxxx.fr/products/one-piece-display-24-boosters-op14-eb04-les-sept-de-la-mer-dazur"
@@ -80347,7 +80521,7 @@
    "url": "https://tradingcardsxxx.fr/products/one-piece-deck-de-demarrage-st29-egg-head"
   },
   "15406469120348": {
-   "available": false,
+   "available": true,
    "price": 29.9,
    "title": "Pokémon - Coffret Collection Journée Pokémon 2026 : Pikachu",
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-collection-journee-pokemon-2026-pikachu"
@@ -81181,10 +81355,22 @@
    "url": "https://tradingcardsxxx.fr/products/riftbound-tcg-booster-de-14-cartes-set-2-spiritforged"
   },
   "15432465580380": {
-   "available": false,
+   "available": true,
    "price": 19.9,
    "title": "Riftbound TCG - Coffret de 324 runes : Bulk Runes - VERSION ANGLAISE",
    "url": "https://tradingcardsxxx.fr/products/riftbound-tcg-coffret-de-324-runes-bulk-runes"
+  },
+  "15432487043420": {
+   "available": true,
+   "price": 19.9,
+   "title": "Riftbound TCG - Champion Deck Set 2 Spiritforged : Rumble - VERSION ANGLAISE",
+   "url": "https://tradingcardsxxx.fr/products/riftbound-tcg-champion-deck-set-2-spiritforged-rumble"
+  },
+  "15432497168732": {
+   "available": true,
+   "price": 34.9,
+   "title": "Riftbound TCG - Champion Deck Set 2 Spiritforged : Fiora - VERSION ANGLAISE",
+   "url": "https://tradingcardsxxx.fr/products/riftbound-tcg-champion-deck-set-2-spiritforged-fiora"
   },
   "15436273844572": {
    "available": null,
@@ -81205,7 +81391,7 @@
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-booster-de-7-cartes-le-labyrinthe-des-morts"
   },
   "15436318277980": {
-   "available": null,
+   "available": true,
    "price": 11.9,
    "title": "Yu-Gi-Oh! Pack de 3 boosters : Le Labyrinthe des Morts",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-pack-de-3-boosters-le-labyrinthe-des-morts"
@@ -81239,6 +81425,12 @@
    "price": 44.9,
    "title": "Disney Lorcana TCG - Coffret Trésor des Illumineurs Chapitre 11 : Givresort",
    "url": "https://tradingcardsxxx.fr/products/disney-lorcana-tcg-coffret-tresor-des-illumineurs-chapitre-11-givresort"
+  },
+  "15440532013404": {
+   "available": true,
+   "price": 249.9,
+   "title": "Pokémon - Display de 10 Mini Tin ME02.5 : Héros Transcendants",
+   "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-10-mini-tin-me02-5-heros-transcendants"
   },
   "15440609018204": {
    "available": true,
@@ -82111,7 +82303,7 @@
    "url": "https://tradingcardsxxx.fr/products/one-piece-display-de-24-extra-boosters-eb03-heroines-edition"
   },
   "15446272704860": {
-   "available": false,
+   "available": true,
    "price": 11.9,
    "title": "One Piece - Extra Booster de 12 cartes EB03 : Heroines Edition",
    "url": "https://tradingcardsxxx.fr/products/one-piece-extra-booster-de-12-cartes-eb03-heroines-edition"
@@ -82243,7 +82435,7 @@
    "url": "https://tradingcardsxxx.fr/products/dragon-ball-super-masters-booster-de-12-cartes-b30-three-glorious-fighters"
   },
   "15515139244380": {
-   "available": true,
+   "available": false,
    "price": 199.9,
    "title": "One Piece - Display 24 boosters OP15-EB04 : Aventure sur l’île de Dieu",
    "url": "https://tradingcardsxxx.fr/products/one-piece-display-24-boosters-op15-eb04-aventure-sur-l-ile-de-dieu"
@@ -82801,13 +82993,13 @@
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-traceur-rokkette-ul-ra05-fr015"
   },
   "15528058847580": {
-   "available": true,
+   "available": null,
    "price": 2.9,
    "title": "Yu-Gi-Oh! Traceur Rokkette : CR RA05-FR015",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-traceur-rokkette-cr-ra05-fr015"
   },
   "15528058913116": {
-   "available": true,
+   "available": null,
    "price": 0.5,
    "title": "Yu-Gi-Oh! Loptr, Ombre des Boss Genèraideur : SR RA05-FR016",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-loptr-ombre-des-boss-generaideur-sr-ra05-fr016"
@@ -82819,133 +83011,133 @@
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-loptr-ombre-des-boss-generaideur-ur-ra05-fr016"
   },
   "15528059044188": {
-   "available": true,
+   "available": null,
    "price": 1.0,
    "title": "Yu-Gi-Oh! Loptr, Ombre des Boss Genèraideur : SE RA05-FR016",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-loptr-ombre-des-boss-generaideur-se-ra05-fr016"
   },
   "15528059076956": {
-   "available": true,
+   "available": null,
    "price": 2.9,
    "title": "Yu-Gi-Oh! Loptr, Ombre des Boss Genèraideur : PS RA05-FR016",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-loptr-ombre-des-boss-generaideur-ps-ra05-fr016"
   },
   "15528059109724": {
-   "available": true,
+   "available": null,
    "price": 9.9,
    "title": "Yu-Gi-Oh! Loptr, Ombre des Boss Genèraideur : STAR RA05-FR016",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-loptr-ombre-des-boss-generaideur-star-ra05-fr016"
   },
   "15528059142492": {
-   "available": true,
+   "available": null,
    "price": 2.9,
    "title": "Yu-Gi-Oh! Loptr, Ombre des Boss Genèraideur : UL RA05-FR016",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-loptr-ombre-des-boss-generaideur-ul-ra05-fr016"
   },
   "15528059175260": {
-   "available": true,
+   "available": null,
    "price": 2.9,
    "title": "Yu-Gi-Oh! Loptr, Ombre des Boss Genèraideur : CR RA05-FR016",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-loptr-ombre-des-boss-generaideur-cr-ra05-fr016"
   },
   "15528059208028": {
-   "available": true,
+   "available": null,
    "price": 1.0,
    "title": "Yu-Gi-Oh! Devineresse du Héraut : SR RA05-FR017",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-devineresse-du-heraut-sr-ra05-fr017"
   },
   "15528059273564": {
-   "available": true,
+   "available": null,
    "price": 1.0,
    "title": "Yu-Gi-Oh! Devineresse du Héraut : UR RA05-FR017",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-devineresse-du-heraut-ur-ra05-fr017"
   },
   "15528059306332": {
-   "available": true,
+   "available": null,
    "price": 1.9,
    "title": "Yu-Gi-Oh! Devineresse du Héraut : SE RA05-FR017",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-devineresse-du-heraut-se-ra05-fr017"
   },
   "15528059339100": {
-   "available": true,
+   "available": null,
    "price": 4.9,
    "title": "Yu-Gi-Oh! Devineresse du Héraut : PS RA05-FR017",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-devineresse-du-heraut-ps-ra05-fr017"
   },
   "15528059371868": {
-   "available": true,
+   "available": null,
    "price": 19.9,
    "title": "Yu-Gi-Oh! Devineresse du Héraut : STAR RA05-FR017",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-devineresse-du-heraut-star-ra05-fr017"
   },
   "15528059404636": {
-   "available": true,
+   "available": null,
    "price": 4.9,
    "title": "Yu-Gi-Oh! Devineresse du Héraut : UL RA05-FR017",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-devineresse-du-heraut-ul-ra05-fr017"
   },
   "15528059437404": {
-   "available": true,
+   "available": null,
    "price": 4.9,
    "title": "Yu-Gi-Oh! Devineresse du Héraut : CR RA05-FR017",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-devineresse-du-heraut-cr-ra05-fr017"
   },
   "15528059470172": {
-   "available": true,
+   "available": null,
    "price": 0.5,
    "title": "Yu-Gi-Oh! DoSolfaccord Coolia : SR RA05-FR018",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-dosolfaccord-coolia-sr-ra05-fr018"
   },
   "15528059535708": {
-   "available": true,
+   "available": null,
    "price": 0.5,
    "title": "Yu-Gi-Oh! DoSolfaccord Coolia : UR RA05-FR018",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-dosolfaccord-coolia-ur-ra05-fr018"
   },
   "15528059601244": {
-   "available": true,
+   "available": null,
    "price": 1.0,
    "title": "Yu-Gi-Oh! DoSolfaccord Coolia : SE RA05-FR018",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-dosolfaccord-coolia-se-ra05-fr018"
   },
   "15528059634012": {
-   "available": true,
+   "available": null,
    "price": 1.9,
    "title": "Yu-Gi-Oh! DoSolfaccord Coolia : PS RA05-FR018",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-dosolfaccord-coolia-ps-ra05-fr018"
   },
   "15528059896156": {
-   "available": true,
+   "available": null,
    "price": 9.9,
    "title": "Yu-Gi-Oh! DoSolfaccord Coolia : STAR RA05-FR018",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-dosolfaccord-coolia-star-ra05-fr018"
   },
   "15528059928924": {
-   "available": true,
+   "available": null,
    "price": 1.9,
    "title": "Yu-Gi-Oh! DoSolfaccord Coolia : UL RA05-FR018",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-dosolfaccord-coolia-ul-ra05-fr018"
   },
   "15528059961692": {
-   "available": true,
+   "available": null,
    "price": 1.9,
    "title": "Yu-Gi-Oh! DoSolfaccord Coolia : CR RA05-FR018",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-dosolfaccord-coolia-cr-ra05-fr018"
   },
   "15528059994460": {
-   "available": true,
+   "available": null,
    "price": 0.5,
    "title": "Yu-Gi-Oh! Albion le Dragon Obscur : SR RA05-FR019",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-albion-le-dragon-obscur-sr-ra05-fr019"
   },
   "15528060027228": {
-   "available": true,
+   "available": null,
    "price": 0.5,
    "title": "Yu-Gi-Oh! Albion le Dragon Obscur : UR RA05-FR019",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-albion-le-dragon-obscur-ur-ra05-fr019"
   },
   "15528060059996": {
-   "available": true,
+   "available": null,
    "price": 1.0,
    "title": "Yu-Gi-Oh! Albion le Dragon Obscur : SE RA05-FR019",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-albion-le-dragon-obscur-se-ra05-fr019"
@@ -82957,55 +83149,55 @@
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-albion-le-dragon-obscur-ps-ra05-fr019"
   },
   "15528060125532": {
-   "available": true,
+   "available": null,
    "price": 14.9,
    "title": "Yu-Gi-Oh! Albion le Dragon Obscur : STAR RA05-FR019",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-albion-le-dragon-obscur-star-ra05-fr019"
   },
   "15528060158300": {
-   "available": true,
+   "available": null,
    "price": 2.9,
    "title": "Yu-Gi-Oh! Albion le Dragon Obscur : UL RA05-FR019",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-albion-le-dragon-obscur-ul-ra05-fr019"
   },
   "15528060191068": {
-   "available": true,
+   "available": null,
    "price": 2.9,
    "title": "Yu-Gi-Oh! Albion le Dragon Obscur : CR RA05-FR019",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-albion-le-dragon-obscur-cr-ra05-fr019"
   },
   "15528060223836": {
-   "available": true,
+   "available": null,
    "price": 0.5,
    "title": "Yu-Gi-Oh! Serpent de l'Épée de Nuit : SR RA05-FR020",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-serpent-de-lepee-de-nuit-sr-ra05-fr020"
   },
   "15528060256604": {
-   "available": true,
+   "available": null,
    "price": 0.5,
    "title": "Yu-Gi-Oh! Serpent de l'Épée de Nuit : UR RA05-FR020",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-serpent-de-lepee-de-nuit-ur-ra05-fr020"
   },
   "15528060289372": {
-   "available": true,
+   "available": null,
    "price": 1.0,
    "title": "Yu-Gi-Oh! Serpent de l'Épée de Nuit : SE RA05-FR020",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-serpent-de-lepee-de-nuit-se-ra05-fr020"
   },
   "15528060322140": {
-   "available": true,
+   "available": null,
    "price": 1.9,
    "title": "Yu-Gi-Oh! Serpent de l'Épée de Nuit : PS RA05-FR020",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-serpent-de-lepee-de-nuit-ps-ra05-fr020"
   },
   "15528060354908": {
-   "available": true,
+   "available": null,
    "price": 4.9,
    "title": "Yu-Gi-Oh! Serpent de l'Épée de Nuit : STAR RA05-FR020",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-serpent-de-lepee-de-nuit-star-ra05-fr020"
   },
   "15528060387676": {
-   "available": true,
+   "available": null,
    "price": 1.9,
    "title": "Yu-Gi-Oh! Serpent de l'Épée de Nuit : UL RA05-FR020",
    "url": "https://tradingcardsxxx.fr/products/yu-gi-oh-serpent-de-lepee-de-nuit-ul-ra05-fr020"
@@ -96097,7 +96289,7 @@
    "url": "https://tradingcardsxxx.fr/products/riftbound-mordekaiser-dominateur-epic-rad-137-167-fr"
   },
   "15926358770012": {
-   "available": true,
+   "available": false,
    "price": 24.9,
    "title": "Riftbound - Mordekaiser, Dominateur : Alt SH RAD-137a/167 FR",
    "url": "https://tradingcardsxxx.fr/products/riftbound-mordekaiser-dominateur-alt-sh-rad-137a-167-fr"
@@ -97729,7 +97921,7 @@
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-royce-psychoverdose-ilr-ms01-143"
   },
   "15956366098780": {
-   "available": true,
+   "available": false,
    "price": 59.9,
    "title": "Cyberpunk TCG | V - Gosse Des Rues : ILR MS01-144",
    "url": "https://tradingcardsxxx.fr/products/cyberpunk-tcg-v-gosse-des-rues-ilr-ms01-144"
@@ -99517,7 +99709,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-creation-de-deck-miaouss-ex"
   },
   "15971123888476": {
-   "available": true,
+   "available": false,
    "price": 59.9,
    "title": "Pokémon - Lot de 2 Collection Autocollant 30e Anniversaire ME05.5 : Noadkoko et Lucario",
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-2-collection-autocollant-30e-anniversaire-me05-5-noadkoko-et-lucario"
@@ -100602,6 +100794,18 @@
    "title": "Ultra PRO - Classeur Elite Series 12-Pocket Zippered Pro-Binder : Arceus",
    "url": "https://tradingcardsxxx.fr/products/ultra-pro-classeur-elite-series-12-pocket-zippered-pro-binder-arceus"
   },
+  "7610978926763": {
+   "available": true,
+   "price": 299.9,
+   "title": "Pokémon - Display / Boite de 36 boosters EV01 : Écarlate et Violet",
+   "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-36-boosters-ev01-ecarlate-et-violet"
+  },
+  "7612609659051": {
+   "available": true,
+   "price": 179.9,
+   "title": "Pokémon - Coffret Dresseur d'Élite EV01 Écarlate et Violet : Miraidon",
+   "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-ev01-ecarlate-et-violet-miraidon"
+  },
   "8397265338716": {
    "available": true,
    "price": 39.9,
@@ -100637,6 +100841,18 @@
    "price": 199.9,
    "title": "Disney Lorcana TCG - Display / Boite de 24 boosters : Premier Chapitre",
    "url": "https://tradingcardsxxx.fr/products/disney-lorcana-tcg-display-boite-de-24-boosters-premier-chapitre"
+  },
+  "8539771273564": {
+   "available": true,
+   "price": 399.9,
+   "title": "Pokémon - Coffret Dresseur d'Élite EV03.5 Écarlate et Violet - 151 : Ronflex",
+   "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-dresseur-delite-ev03-5-ecarlate-et-violet-151-ronflex"
+  },
+  "8587482857820": {
+   "available": true,
+   "price": 499.9,
+   "title": "Pokémon - Display sous blister de 10 Mini Tin EV03.5 : Écarlate et Violet - 151",
+   "url": "https://tradingcardsxxx.fr/products/pokemon-display-sous-blister-de-10-mini-tin-ev03-5-ecarlate-et-violet-151"
   },
   "8600496439644": {
    "available": true,
@@ -100685,6 +100901,12 @@
    "price": 8.9,
    "title": "One Piece - Booster de 12 cartes OP-07 : 500 years in the Future - VERSION ANGLAISE",
    "url": "https://tradingcardsxxx.fr/products/one-piece-booster-de-12-cartes-op07-500-years-in-the-future"
+  },
+  "9539597042012": {
+   "available": true,
+   "price": 199.9,
+   "title": "Dragon Ball Super Fusion World - Display de 24 boosters FB01 : Awakened Pulse",
+   "url": "https://tradingcardsxxx.fr/products/dragon-ball-super-fusion-world-display-boite-de-24-boosters-fb01-awakened-pulse"
   },
   "9547904745820": {
    "available": true,
