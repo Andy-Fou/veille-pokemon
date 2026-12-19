@@ -767,7 +767,7 @@
    "url": "https://flashstore.es/producto/pokemon-go-exeggutor-collection/"
   },
   "35848": {
-   "available": true,
+   "available": false,
    "price": 4.9,
    "title": "Pokemon Fingerboard",
    "url": "https://flashstore.es/producto/pokemon-fingerboard/"
@@ -30262,9 +30262,9 @@
   },
   "16250745520453": {
    "available": false,
-   "price": 181.0,
-   "title": "Dragon Ball Super CG Fusion World - Boîte de 20 Boosters - ST01 Story Booster [Japonais]",
-   "url": "https://masterset.store/products/dragon-ball-super-cg-fusion-world-japonais-boite-de-20-boosters-st01-story-booster-japonais"
+   "price": 99.0,
+   "title": "Dragon Ball Super CG Fusion World - Boîte de 20 Boosters - FB12 REACH THE GOD [Japonais]",
+   "url": "https://masterset.store/products/dragon-ball-super-cg-fusion-world-japonais-boite-de-20-boosters-fb12-reach-the-god-japonais"
   },
   "16252149236037": {
    "available": false,
@@ -31765,6 +31765,12 @@
    "price": 82.0,
    "title": "[PRECOMMANDE]  Yu-Gi-Oh! TCG - Boîte de 24 Boosters - Pride and Soul",
    "url": "https://masterset.store/products/yu-gi-oh-tcg-boite-de-24-boosters-pride-and-soul"
+  },
+  "16512812876101": {
+   "available": false,
+   "price": 11.0,
+   "title": "Pokemon - Coffret Création de Deck Miaouss-Ex",
+   "url": "https://masterset.store/products/pokemon-coffret-creation-de-deck-miaouss-ex"
   },
   "7906569748723": {
    "available": false,
@@ -36995,7 +37001,7 @@
    "url": "https://metamorphcenter.com/products/caja-30th-celebration-pokemon-japones"
   },
   "11276777587030": {
-   "available": true,
+   "available": false,
    "price": 96.95,
    "title": "Caja 30th Anniversary Celebration - Chino",
    "url": "https://metamorphcenter.com/products/caja-30th-celebration-pokemon-chino"
@@ -37037,7 +37043,7 @@
    "url": "https://metamorphcenter.com/products/set-sail-deck-set-sd01-one-piece-ingles"
   },
   "11291193147734": {
-   "available": true,
+   "available": false,
    "price": 80.95,
    "title": "[ DAÑADA ] Caja OP17 The World's Strongest Warriors - Japonés",
    "url": "https://metamorphcenter.com/products/danada-caja-op17-the-worlds-strongest-warriors-japones"
@@ -37223,7 +37229,7 @@
    "url": "https://metamorphcenter.com/products/pikachu-ex-122-super-rare-psa-10-japones-152456841"
   },
   "11353831440726": {
-   "available": true,
+   "available": false,
    "price": 244.95,
    "title": "Mega Greninja ex #114 Special Art Rare M4 Ninja Spinner PSA 10 - Japonés",
    "url": "https://metamorphcenter.com/products/mega-greninja-ex-114-special-art-rare-psa-10-japones-158905756"
@@ -37643,7 +37649,7 @@
    "url": "https://metamorphcenter.com/products/special-box-pokemon-center-fukuoka-japones"
   },
   "11585037795670": {
-   "available": false,
+   "available": true,
    "price": 59.95,
    "title": "Tapete y Caja Championship Set 2022 Monkey D. Luffy One Piece - Bandai",
    "url": "https://metamorphcenter.com/products/championship-set-2022-monkey-d-luffy-one-piece"
@@ -52777,7 +52783,7 @@
    "url": "https://www.pokemillon.com/products/snow-hazard-clay-burst-pokemon-center-gym-set"
   },
   "15344716054851": {
-   "available": true,
+   "available": false,
    "price": 5.99,
    "title": "Sobre Pokémon 30th Anniversary",
    "url": "https://www.pokemillon.com/products/sobre-pokemon-30th-anniversary"
@@ -70173,7 +70179,7 @@
    "url": "https://www.relictcg.com/products/leafeon-vstar-fa-jp-psa-10-107028318"
   },
   "16405317550425": {
-   "available": true,
+   "available": null,
    "price": 300.0,
    "title": "Giratina VSTAR GOLD - VSTAR Universe 261/172 - PSA 10 - JPN",
    "url": "https://www.relictcg.com/products/giratina-vstar-fa-jp-psa-10-74449311"
@@ -74042,6 +74048,12 @@
    "title": "Booster Pokémon - Leader's Stadium - Gym Expansion 1 - JPN",
    "url": "https://www.relictcg.com/products/booster-pokemon-leaders-stadium-gym-expansion-1-jpn"
   },
+  "16955149156697": {
+   "available": true,
+   "price": 35.0,
+   "title": "Booster Blister (Carton) - Épée et Bouclier : Poing de Fusion [EB08] - FR",
+   "url": "https://www.relictcg.com/products/booster-blister-carton-epee-et-bouclier-poing-de-fusion-eb08-fr"
+  },
   "7441091887327": {
    "available": false,
    "price": 12.5,
@@ -74295,7 +74307,7 @@
    "url": "https://www.relictcg.com/products/pokemon-booster-epee-et-bouclier-01-fr"
   },
   "7441257890015": {
-   "available": false,
+   "available": true,
    "price": 15.0,
    "title": "Booster - Pokémon - Épée et Bouclier : Clash des Rebelles [EB02] - FR",
    "url": "https://www.relictcg.com/products/pokemon-booster-epee-et-bouclier-clash-des-rebelles-eb02-fr"
@@ -74546,6 +74558,12 @@
    "title": "Dragon Shield Standard Sleeves - Dual Matte Snow (100)",
    "url": "https://www.relictcg.com/products/dragon-shield-standard-sleeves-dual-matte-snow-100"
   },
+  "7441322934495": {
+   "available": true,
+   "price": 25.0,
+   "title": "Pokémon - Booster Blister - Épée et Bouclier : Styles de Combat [EB05] - FR",
+   "url": "https://www.relictcg.com/products/pokemon-booster-blister-epee-et-bouclier-style-de-combat-eb05-fr"
+  },
   "7441326899423": {
    "available": false,
    "price": 135.0,
@@ -74716,7 +74734,7 @@
   },
   "7812148789471": {
    "available": true,
-   "price": 20.0,
+   "price": 16.0,
    "title": "Booster Blister - Épée et Bouclier : Stars Étincelantes [EB09] - FR",
    "url": "https://www.relictcg.com/products/booster-blister-epee-et-bouclier-stars-etincelantes-eb09-fr"
   },
@@ -74912,6 +74930,12 @@
    "title": "Booster - Épée et Bouclier : Origine Perdue [EB11] - FR",
    "url": "https://www.relictcg.com/products/booster-epee-et-bouclier-origine-perdue-eb11-fr"
   },
+  "7866093895903": {
+   "available": true,
+   "price": 22.0,
+   "title": "Booster Blister - Épée et Bouclier : Origine Perdue [EB11] - FR",
+   "url": "https://www.relictcg.com/products/booster-blister-epee-et-bouclier-origine-perdue-eb11-fr"
+  },
   "7868712419551": {
    "available": false,
    "price": 1000.0,
@@ -74941,6 +74965,12 @@
    "price": 85.0,
    "title": "Display - Incandescent Arcana - S11A - JPN",
    "url": "https://www.relictcg.com/products/display-incandescent-arcana-s11a-jpn"
+  },
+  "7885252919519": {
+   "available": true,
+   "price": 18.0,
+   "title": "Booster Blister - Épée et Bouclier : Tempête Argentée [EB12] - FR",
+   "url": "https://www.relictcg.com/products/booster-blister-epee-et-bouclier-tempete-argentee-eb12-fr"
   },
   "7885257736415": {
    "available": false,
@@ -75919,6 +75949,12 @@
    "price": 15.0,
    "title": "Deck de Démarrage Chapitre 3 - Disney Lorcana - Pongo Et Peter Pan - FR",
    "url": "https://www.relictcg.com/products/demarrage-chapitre-3-disney-lorcana-pongo-et-peter-pan-fr"
+  },
+  "8616183234905": {
+   "available": true,
+   "price": 50.0,
+   "title": "Booster Blister - Épée et Bouclier : Évolution Céleste [EB07] - FR",
+   "url": "https://www.relictcg.com/products/copie-de-booster-blister-epee-et-bouclier-evolution-celeste-eb07-fr"
   },
   "8630325248345": {
    "available": true,
@@ -77866,7 +77902,7 @@
   },
   "9609936306521": {
    "available": true,
-   "price": 22.0,
+   "price": 20.0,
    "title": "Booster Blister - Épée et Bouclier : Règne de Glace [EB06] - FR",
    "url": "https://www.relictcg.com/products/booster-blister-epee-et-bouclier-regne-de-glace-eb06-fr"
   },
@@ -91142,7 +91178,7 @@
   },
   "15721517318492": {
    "available": true,
-   "price": 34.9,
+   "price": 29.9,
    "title": "Pokémon - Collection Illustration Premiers Partenaires : Série 3",
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-illustration-premiers-partenaires-serie-3"
   },
@@ -99979,7 +100015,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-figurine-30e-anniversaire-me05-5-mewtwo"
   },
   "16010877043036": {
-   "available": true,
+   "available": false,
    "price": 399.9,
    "title": "Pokémon - Collection Ultra Premium 30ᵉ Anniversaire ME05.5 Journée : Mentali",
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-ultra-premium-30ᵉ-anniversaire-me05-5-journee-mentali"
