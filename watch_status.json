@@ -539,7 +539,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 62.0,
+   "price": 63.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Binder collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-binder-collection-espanol"
@@ -2507,7 +2507,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-6-boosters-me05-5-30e-anniversaire"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 29.9,
@@ -2552,5 +2552,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-20T15:51:26+00:00"
+ "updated": "2026-12-20T19:54:41+00:00"
 }
