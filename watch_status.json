@@ -149,10 +149,10 @@
    "url": "https://www.pokemillon.com/products/ultra-premium-umbreon-30th"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "watch",
-   "price": 399.9,
+   "price": 449.9,
    "shop": "Trading Cards XXX",
    "title": "Pokémon - Collection Ultra Premium 30ᵉ Anniversaire ME05.5 Journée : Mentali",
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-ultra-premium-30ᵉ-anniversaire-me05-5-journee-mentali"
@@ -318,6 +318,15 @@
    "shop": "Aux Trois Koalas",
    "title": "Pokémon - Pack Mini-Tin 30e Anniversaire (Aléatoire)",
    "url": "https://www.auxtroiskoalas.fr/shop/pokemon-coffrets-428/pok260122-1-pokemon-pack-mini-tin-30e-anniversaire-aleatoire-46016"
+  },
+  {
+   "available": null,
+   "country": "FR",
+   "kind": "anniv",
+   "price": null,
+   "shop": "Aux Trois Koalas",
+   "title": "Pokémon - Pack Pokébox 30e Anniversaire (Aléatoire) + Coffret Collection Premium Méga-Zygarde-ex",
+   "url": "https://www.auxtroiskoalas.fr/shop/pokemon-coffrets-428/pp3accpmz-pokemon-pack-pokebox-30e-anniversaire-aleatoire-coffret-collection-premium-mega-zygarde-ex-46705"
   },
   {
    "available": null,
@@ -530,7 +539,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 109.0,
+   "price": 110.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Mega Gardevoir ex Premium Poster Collection (ES-LA)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol-copia"
@@ -2039,7 +2048,7 @@
    "url": "https://www.pokemillon.com/products/30th-pikachu-figure-set"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
    "price": 5.99,
@@ -2318,7 +2327,7 @@
    "url": "https://strikegames.shop/products/pokemon-me-5-5-30e-anniversaire-coffret-nymphali-ex-fr"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 79.99,
@@ -2444,7 +2453,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-30e-anniversaire-me05-5-classeur"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 69.9,
@@ -2552,5 +2561,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-21T09:41:02+00:00"
+ "updated": "2026-12-21T19:30:34+00:00"
 }
