@@ -131,7 +131,7 @@
    "url": "https://www.pokemillon.com/products/premium-box-pokemon-30th-anniversary"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "watch",
    "price": 369.9,
@@ -1214,7 +1214,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 49.95,
+   "price": 54.95,
    "shop": "Metamorph Center",
    "title": "Colección con Figura Mew Celebración 30.º Aniversario 30C - Español",
    "url": "https://metamorphcenter.com/products/coleccion-figura-mew-30-aniversario-espanol"
@@ -1931,7 +1931,7 @@
    "url": "https://www.pokemillon.com/products/greninja-special-box-celebraciones-30-aniversario-elite-celebrations-30th"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 49.9,
@@ -2426,7 +2426,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 89.9,
@@ -2561,5 +2561,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-22T16:14:43+00:00"
+ "updated": "2026-12-22T21:35:30+00:00"
 }
