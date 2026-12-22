@@ -539,7 +539,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 109.0,
+   "price": 110.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Mega Gardevoir ex Premium Poster Collection (ES-LA)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol-copia"
@@ -2426,7 +2426,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-coffret-30e-anniversaire-me05-5-nymphali-ex"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 89.9,
@@ -2453,7 +2453,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-collection-30e-anniversaire-me05-5-classeur"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 69.9,
@@ -2516,7 +2516,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-6-boosters-me05-5-30e-anniversaire"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 29.9,
@@ -2561,5 +2561,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-22T08:41:32+00:00"
+ "updated": "2026-12-22T16:14:43+00:00"
 }
