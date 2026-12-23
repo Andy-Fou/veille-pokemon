@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 272.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 272.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -131,7 +131,7 @@
    "url": "https://www.pokemillon.com/products/premium-box-pokemon-30th-anniversary"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "watch",
    "price": 369.9,
@@ -140,7 +140,7 @@
    "url": "https://www.pokemillon.com/products/ultra-premium-30th-espeon"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "watch",
    "price": 399.9,
@@ -548,7 +548,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 63.0,
+   "price": 62.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Binder collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-binder-collection-espanol"
@@ -1736,7 +1736,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 38.9,
+   "price": 33.9,
    "shop": "Pokemillon",
    "title": "Blíster Exeggutor Tech Sticker Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/blister-30th-exeguttor"
@@ -1745,7 +1745,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 39.9,
+   "price": 34.9,
    "shop": "Pokemillon",
    "title": "Blíster Lucario Tech Sticker Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/blister-lucario-30th"
@@ -2048,7 +2048,7 @@
    "url": "https://www.pokemillon.com/products/30th-pikachu-figure-set"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 5.99,
@@ -2561,5 +2561,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-23T08:36:40+00:00"
+ "updated": "2026-12-23T16:00:32+00:00"
 }
