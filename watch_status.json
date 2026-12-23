@@ -1844,7 +1844,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 199.8,
+   "price": 149.5,
    "shop": "Pokemillon",
    "title": "Case 6 First Partner Series 3 | Primer Compañero 30 Aniversario Español",
    "url": "https://www.pokemillon.com/products/case-6-first-partner-series-3-primer-companero-30-aniversario-espanol"
@@ -1862,7 +1862,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 89.9,
+   "price": 84.9,
    "shop": "Pokemillon",
    "title": "Ditto Premium Box Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ditto-premium-box-30th"
@@ -1880,7 +1880,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 119.9,
+   "price": 112.9,
    "shop": "Pokemillon",
    "title": "Espeon ex and Umbreon ex Deck Pokémon 30th Anniversary",
    "url": "https://www.pokemillon.com/products/premium-deck-pokemon-30th-anniversary"
@@ -2498,7 +2498,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-2-collection-autocollant-30e-anniversaire-me05-5-noadkoko-et-lucario"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 74.9,
@@ -2561,5 +2561,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-22T21:35:30+00:00"
+ "updated": "2026-12-23T01:46:00+00:00"
 }

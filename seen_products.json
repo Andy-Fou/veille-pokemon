@@ -647,8 +647,8 @@
    "url": "https://flashstore.es/producto/pokemon-day-2027-collection/"
   },
   "147715": {
-   "available": false,
-   "price": 75.9,
+   "available": true,
+   "price": 64.9,
    "title": "Pokemon TCG: Valentine’s Box",
    "url": "https://flashstore.es/producto/pokemon-tcg-valentines-box/"
   },
@@ -1221,7 +1221,7 @@
   "coffret-pokemon-collection-journee-pokemon-2026-scelle-francais": {
    "available": null,
    "price": null,
-   "title": "Coffret - Pokemon - Collection Journée Pokémon 2026 - Scellé - Français",
+   "title": "coffret pokemon collection journee pokemon 2026 scelle francais.html",
    "url": "https://investcollect.com/eshop/p/coffret-pokemon-collection-journee-pokemon-2026-scelle-francais.html"
   },
   "coffret-pokemon-collection-poster-premium-mega-gardevoir-heros-transcendants-me02_5-scelle-francais": {
@@ -1636,7 +1636,7 @@
   },
   "10034143756617": {
    "available": false,
-   "price": 1338.0,
+   "price": 1337.0,
    "title": "Pokémon TCG - Display booster bundle Destined Rivals (ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-display-booster-bundle-rivales-predestinados"
   },
@@ -1678,7 +1678,7 @@
   },
   "10074734723401": {
    "available": false,
-   "price": 656.0,
+   "price": 655.0,
    "title": "Pokémon TCG - Case X10 ETB Ascended Heroes (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x10-etb-ascended-heroes-espanol"
   },
@@ -1702,7 +1702,7 @@
   },
   "10090869227849": {
    "available": false,
-   "price": 568.0,
+   "price": 567.0,
    "title": "Pokémon TCG - Case X10 ETB Fuegos fantasmales (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-etb-fuegos-fantasmales-espanol"
   },
@@ -1732,7 +1732,7 @@
   },
   "10112687833417": {
    "available": false,
-   "price": 1067.0,
+   "price": 1066.0,
    "title": "Pokémon TCG - Case X6 Booster box Perfect Order (Español & Ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x6-booster-box-perfect-order-espanol-ingles"
   },
@@ -1870,7 +1870,7 @@
   },
   "10177142653257": {
    "available": true,
-   "price": 61.0,
+   "price": 60.0,
    "title": "Magic The Gathering - Marvel Super Heroes Commander Decks (Inglés)",
    "url": "https://www.jjcollection.es/products/magic-the-gathering-commander-decks-ingles"
   },
@@ -2806,7 +2806,7 @@
   },
   "9912835735881": {
    "available": false,
-   "price": 204.0,
+   "price": 203.0,
    "title": "Pokémon TCG - Ultra Premium Collection Mega Charizard X Phantasmal Flames (ESPAÑOL) (Daño superficiales)",
    "url": "https://www.jjcollection.es/products/mega-evoluciones-phantasmal-flames-ultra-premiun-collection-espanol"
   },
@@ -2842,7 +2842,7 @@
   },
   "9923522134345": {
    "available": false,
-   "price": 192.0,
+   "price": 191.0,
    "title": "Magic The Gathering - Play Booster Box Final Fantasy (Inglés)",
    "url": "https://www.jjcollection.es/products/magic-the-gathering-play-booster-box-final-fantasy-ingles"
   },
@@ -50420,7 +50420,7 @@
   },
   "15265763459395": {
    "available": true,
-   "price": 89.9,
+   "price": 84.9,
    "title": "Ditto Premium Box Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ditto-premium-box-30th"
   },
@@ -52645,9 +52645,9 @@
    "url": "https://www.pokemillon.com/products/one-piece-sobre-judge-pack-vol-7"
   },
   "15339747606851": {
-   "available": true,
+   "available": false,
    "price": 62.9,
-   "title": "Yugioh! | Booster Box 24 Sobres Battles of Legend: Glorious Gallery Yu-Gi-Oh!",
+   "title": "Yugioh! Booster Box 24 Sobres Battles of Legend: Glorious Gallery Yu-Gi-Oh!",
    "url": "https://www.pokemillon.com/products/yu-gi-oh-caja-battles-of-legend-glorious-gallery"
   },
   "15339808358723": {
@@ -52970,7 +52970,7 @@
   },
   "15346158272835": {
    "available": true,
-   "price": 119.9,
+   "price": 112.9,
    "title": "Espeon ex and Umbreon ex Deck Pokémon 30th Anniversary",
    "url": "https://www.pokemillon.com/products/premium-deck-pokemon-30th-anniversary"
   },
@@ -53348,7 +53348,7 @@
   },
   "15351518822723": {
    "available": true,
-   "price": 27.9,
+   "price": 25.9,
    "title": "Lata Mega Dragonite ex",
    "url": "https://www.pokemillon.com/products/lata-mega-dragonite-ex"
   },
@@ -55040,7 +55040,7 @@
   },
   "15389945200963": {
    "available": true,
-   "price": 199.8,
+   "price": 149.5,
    "title": "Case 6 First Partner Series 3 | Primer Compañero 30 Aniversario Español",
    "url": "https://www.pokemillon.com/products/case-6-first-partner-series-3-primer-companero-30-aniversario-espanol"
   },
@@ -57368,7 +57368,7 @@
   },
   "15486697177411": {
    "available": true,
-   "price": 4.16,
+   "price": 3.69,
    "title": "One Piece | Sobre OP18 The Dominance of God OP-18",
    "url": "https://www.pokemillon.com/products/op18-sobre"
   },
@@ -57481,7 +57481,7 @@
    "url": "https://www.pokemillon.com/products/chimchar-mep-041-mep-black-star-promos"
   },
   "15487335924035": {
-   "available": true,
+   "available": false,
    "price": 49.9,
    "title": "Piplup (MEP 042) MEP Black Star Promos",
    "url": "https://www.pokemillon.com/products/piplup-mep-042-mep-black-star-promos-1"
@@ -58280,7 +58280,7 @@
   },
   "15503042707779": {
    "available": true,
-   "price": 3519.9,
+   "price": 3990.0,
    "title": "Caja 36 Sobres Cielos Rugientes | Roaring Skies Booster Box",
    "url": "https://www.pokemillon.com/products/caja-roaring-skies"
   },
@@ -58333,7 +58333,7 @@
    "url": "https://www.pokemillon.com/products/stranger-things-vol-2-panini"
   },
   "15507051643203": {
-   "available": false,
+   "available": true,
    "price": 9.9,
    "title": "Álbum Stranger Things vol 2 The Hawkins Legends Panini",
    "url": "https://www.pokemillon.com/products/album-stranger-things-vol-2-the-hawkins-legends-panini"
@@ -58521,7 +58521,7 @@
   "15516059140419": {
    "available": true,
    "price": 3.9,
-   "title": "Weiß Schwarz Sobre Goddess Of Victory: Nikke vol 1",
+   "title": "Weiß Schwarz Sobre Goddess Of Victory: Nikke Vol 1",
    "url": "https://www.pokemillon.com/products/weiss-schwarz-sobre-goddess-of-victory-nikke-vol-2-copia"
   },
   "15517273882947": {
@@ -100153,7 +100153,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-2-collection-autocollant-30e-anniversaire-me05-5-noadkoko-et-lucario"
   },
   "15992439767388": {
-   "available": true,
+   "available": false,
    "price": 74.9,
    "title": "Pokémon - Lot de 2 Decks Combat 30e Anniversaire ME05.5 : Mentali et Noctali ex",
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-2-decks-combat-30e-anniversaire-me05-5-mentali-et-noctali-ex"
