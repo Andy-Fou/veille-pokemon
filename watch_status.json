@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 274.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 274.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -494,7 +494,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 71.0,
+   "price": 72.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Elite Trainer Box 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-30th-celebration-ingles"
@@ -539,7 +539,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 109.0,
+   "price": 110.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Mega Gardevoir ex Premium Poster Collection (ES-LA)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol-copia"
@@ -566,7 +566,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Greninja Ex Box | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-greninja-ex-box-espanol"
@@ -602,7 +602,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Sylveon Ex Box | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-sylveon-ex-box-espanol"
@@ -638,7 +638,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration battle deck Espeon Ex | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-battle-deck-espeon-ex-espanol"
@@ -647,7 +647,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration battle deck Umbreon Ex | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-battle-deck-umbreon-ex-espanol"
@@ -838,7 +838,7 @@
    "kind": "anniv",
    "price": 19.99,
    "shop": "Le Bordel Magique",
-   "title": "Funism poké ball Palmsize Wonders 4 first partner 30th",
+   "title": "FUNISM poké ball Palmsize Wonders 4 first partner 30th",
    "url": "https://lebordelmagique.com/products/funism-poke-ball-palmsize-wonders-4-first-partner-30th"
   },
   {
@@ -939,6 +939,15 @@
    "shop": "Le Bordel Magique",
    "title": "Lot de Noël : 1 Tripack 30 ans + 1 Coffret cadre CHN",
    "url": "https://lebordelmagique.com/products/3-lot-de-noel-tripack-30-ans-coffret-pokemon-chn"
+  },
+  {
+   "available": true,
+   "country": "FR",
+   "kind": "anniv",
+   "price": 200.0,
+   "shop": "Le Bordel Magique",
+   "title": "Mewtwo ex 30th 157/128 CCC 10 GOLD LABEL",
+   "url": "https://lebordelmagique.com/products/mewtwo-ex-30th-157-128-ccc-10-gold-label"
   },
   {
    "available": false,
@@ -2561,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-24T07:53:33+00:00"
+ "updated": "2026-12-24T15:35:48+00:00"
 }
