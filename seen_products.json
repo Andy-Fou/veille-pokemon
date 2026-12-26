@@ -647,7 +647,7 @@
    "url": "https://flashstore.es/producto/pokemon-day-2027-collection/"
   },
   "147715": {
-   "available": true,
+   "available": false,
    "price": 64.9,
    "title": "Pokemon TCG: Valentine’s Box",
    "url": "https://flashstore.es/producto/pokemon-tcg-valentines-box/"
@@ -1678,7 +1678,7 @@
   },
   "10074734723401": {
    "available": false,
-   "price": 655.0,
+   "price": 656.0,
    "title": "Pokémon TCG - Case X10 ETB Ascended Heroes (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x10-etb-ascended-heroes-espanol"
   },
@@ -37397,7 +37397,7 @@
    "url": "https://metamorphcenter.com/products/value-box-topps-flagship-premier-league-2026-27"
   },
   "11293943824726": {
-   "available": true,
+   "available": false,
    "price": 9.95,
    "title": "4th Anniversary Four Emperors Treasure Get Campaign Pack One Piece Card Game - Japonés",
    "url": "https://metamorphcenter.com/products/4th-anniversary-four-emperors-treasure-get-campaign-pack-one-piece-japones"
@@ -54883,7 +54883,7 @@
    "url": "https://www.pokemillon.com/products/one-piece-premium-card-collection-best-selection-vol-6"
   },
   "15379281871171": {
-   "available": true,
+   "available": false,
    "price": 19.9,
    "title": "One Piece | Mazo ST-31 Red Monkey.D.Luffy ST31",
    "url": "https://www.pokemillon.com/products/one-piece-mazo-st-31-red-monkey-d-luffy"
@@ -55264,7 +55264,7 @@
    "available": false,
    "price": 79.9,
    "title": "Cynthia's Ambition (s9 114) Star Birth",
-   "url": "https://www.pokemillon.com/products/cynthias-ambition-brs-169-brilliant-stars"
+   "url": "https://www.pokemillon.com/products/cynthias-ambition-s9-114-star-birth"
   },
   "15389122920771": {
    "available": true,
