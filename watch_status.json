@@ -2039,7 +2039,7 @@
    "url": "https://www.pokemillon.com/products/pokemon-center-pokemon-30th-celebration-playmat"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
    "price": 34.9,
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-26T18:59:17+00:00"
+ "updated": "2026-12-26T22:44:18+00:00"
 }
