@@ -1,6 +1,6 @@
 {
  "errors": {
-  "Pika-Boutique": "404 Client Error: Not Found for url: https://pika-boutique.fr/products.json?limit=250&page=1",
+  "Pika-Boutique": "403 Client Error: Forbidden for url: https://pika-boutique.fr/products.json?limit=250&page=1",
   "PokeElite TCG": "HTTPSConnectionPool(host='pokeelitetcg.com', port=443): Max retries exceeded with url: /products.json?limit=250&page=1 (Caused by NewConnectionError(\"HTTPSConnection(host='pokeelitetcg.com', port=443)"
  },
  "products": [
@@ -1853,7 +1853,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 149.5,
+   "price": 149.48,
    "shop": "Pokemillon",
    "title": "Case 6 First Partner Series 3 | Primer Compañero 30 Aniversario Español",
    "url": "https://www.pokemillon.com/products/case-6-first-partner-series-3-primer-companero-30-aniversario-espanol"
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-27T16:38:47+00:00"
+ "updated": "2026-12-27T21:02:38+00:00"
 }

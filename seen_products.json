@@ -647,7 +647,7 @@
    "url": "https://flashstore.es/producto/pokemon-day-2027-collection/"
   },
   "147715": {
-   "available": true,
+   "available": false,
    "price": 64.9,
    "title": "Pokemon TCG: Valentine’s Box",
    "url": "https://flashstore.es/producto/pokemon-tcg-valentines-box/"
@@ -846,7 +846,7 @@
   },
   "5060": {
    "available": true,
-   "price": 179.9,
+   "price": 169.9,
    "title": "Pokémon 151 Booster Bundle",
    "url": "https://flashstore.es/producto/pokemon-151-booster-bundle/"
   },
@@ -1732,7 +1732,7 @@
   },
   "10112687833417": {
    "available": false,
-   "price": 1067.0,
+   "price": 1066.0,
    "title": "Pokémon TCG - Case X6 Booster box Perfect Order (Español & Ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x6-booster-box-perfect-order-espanol-ingles"
   },
@@ -2842,7 +2842,7 @@
   },
   "9923522134345": {
    "available": false,
-   "price": 192.0,
+   "price": 191.0,
    "title": "Magic The Gathering - Play Booster Box Final Fantasy (Inglés)",
    "url": "https://www.jjcollection.es/products/magic-the-gathering-play-booster-box-final-fantasy-ingles"
   },
@@ -3479,7 +3479,7 @@
    "url": "https://kairyu.fr/products/188-182-pomdorochi-copie"
   },
   "15562958471503": {
-   "available": true,
+   "available": false,
    "price": 34.9,
    "title": "190/182 Typhlosion de Luth",
    "url": "https://kairyu.fr/products/189-182-galopa-copie"
@@ -5495,7 +5495,7 @@
    "url": "https://kairyu.fr/products/047-088-mega-zygarde-ex-copie"
   },
   "16091083014479": {
-   "available": true,
+   "available": false,
    "price": 1.9,
    "title": "055/088 Méga-Airmure ex",
    "url": "https://kairyu.fr/products/053-088-yveltal-ex-copie"
@@ -10511,7 +10511,7 @@
    "url": "https://kairyu.fr/products/tg09-tg30-migalos"
   },
   "7879442366723": {
-   "available": true,
+   "available": false,
    "price": 3.9,
    "title": "TG08/TG30 Charmilly",
    "url": "https://kairyu.fr/products/tg08-tg30-charmilly"
@@ -20389,7 +20389,7 @@
    "url": "https://lebordelmagique.com/products/etb-me02-flammes-fantasmagoriques-1-tripack-me02"
   },
   "15903820546393": {
-   "available": true,
+   "available": false,
    "price": 9.99,
    "title": "Display ME02 Flammes Fantasmagoriques",
    "url": "https://lebordelmagique.com/products/lot-6-boosters-me02-flammes-fantasmagoriques"
@@ -37703,7 +37703,7 @@
    "url": "https://metamorphcenter.com/products/caja-cyberpunk-tcg-welcome-to-night-city-ingles"
   },
   "11472234578262": {
-   "available": true,
+   "available": false,
    "price": 66.95,
    "title": "Caja Aura Seeker M7 - Japonés",
    "url": "https://metamorphcenter.com/products/caja-aura-seeker-pokemon-japones"
@@ -46521,7 +46521,7 @@
   "14915914793283": {
    "available": true,
    "price": 156.9,
-   "title": "One Piece OP13 Carrying On His Will",
+   "title": "One Piece Caja 24 Sobres OP13 Carrying On His Will OP-13",
    "url": "https://www.pokemillon.com/products/one-piece-caja-24-op-13"
   },
   "14915916857667": {
@@ -48483,7 +48483,7 @@
   "15195909194051": {
    "available": false,
    "price": 25.9,
-   "title": "Topps | 25/26 NBA Flagship Basketball",
+   "title": "Topps 25/26 NBA Flagship Basketball",
    "url": "https://www.pokemillon.com/products/topps-25-26-nba-flagship-basketball"
   },
   "15196331049283": {
@@ -49351,7 +49351,7 @@
    "url": "https://www.pokemillon.com/products/sar-pack"
   },
   "15235575284035": {
-   "available": true,
+   "available": false,
    "price": 29.9,
    "title": "Booster Bundle Equilibrio Perfecto | Perfect Order",
    "url": "https://www.pokemillon.com/products/bundle-perfect-order"
@@ -50271,7 +50271,7 @@
   "15250182996291": {
    "available": true,
    "price": 44.9,
-   "title": "Magic | Lorwyn Eclipsed Commander Deck",
+   "title": "Magic Lorwyn Eclipsed Commander Deck",
    "url": "https://www.pokemillon.com/products/magic-lorwyn-eclipsed-commander-deck"
   },
   "15250453463363": {
@@ -52249,7 +52249,7 @@
    "url": "https://www.pokemillon.com/products/fundas-midnight-agent-the-cinema-greninja"
   },
   "15332832543043": {
-   "available": true,
+   "available": false,
    "price": 18.9,
    "title": "Fundas Midnight Agent -the cinema- Sylveon",
    "url": "https://www.pokemillon.com/products/fundas-midnight-agent-the-cinema-sylveon"
@@ -52921,7 +52921,7 @@
    "url": "https://www.pokemillon.com/products/yu-gi-oh-caja-battles-of-legend-glorious-gallery"
   },
   "15339808358723": {
-   "available": true,
+   "available": false,
    "price": 6.99,
    "title": "One Piece | Sobre OP16 The Time of the Battle",
    "url": "https://www.pokemillon.com/products/one-piece-sobre-op16"
@@ -55310,7 +55310,7 @@
   },
   "15389945200963": {
    "available": true,
-   "price": 149.5,
+   "price": 149.48,
    "title": "Case 6 First Partner Series 3 | Primer Compañero 30 Aniversario Español",
    "url": "https://www.pokemillon.com/products/case-6-first-partner-series-3-primer-companero-30-aniversario-espanol"
   },
@@ -56043,7 +56043,7 @@
   "15399980302659": {
    "available": true,
    "price": 59.9,
-   "title": "Magic | Ravnica: Cluedo Edition Bundle",
+   "title": "Magic Ravnica: Cluedo Edition Bundle",
    "url": "https://www.pokemillon.com/products/magic-ravnica-cluedo-edition-bundle"
   },
   "15400233926979": {
@@ -58835,6 +58835,12 @@
    "price": 199.0,
    "title": "Panini Grand Theft Auto GTA VI Hobby Box 2026",
    "url": "https://www.pokemillon.com/products/panini-grand-theft-auto-gta-vi-hobby-box-2026"
+  },
+  "15520912703811": {
+   "available": true,
+   "price": 39.9,
+   "title": "Topps Now Final Farewell Pack (2 Cartas)",
+   "url": "https://www.pokemillon.com/products/topps-now-final-farewell"
   },
   "7430823411958": {
    "available": false,
