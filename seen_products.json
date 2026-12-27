@@ -1678,7 +1678,7 @@
   },
   "10074734723401": {
    "available": false,
-   "price": 656.0,
+   "price": 655.0,
    "title": "Pokémon TCG - Case X10 ETB Ascended Heroes (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x10-etb-ascended-heroes-espanol"
   },
@@ -1702,7 +1702,7 @@
   },
   "10090869227849": {
    "available": false,
-   "price": 568.0,
+   "price": 567.0,
    "title": "Pokémon TCG - Case X10 ETB Fuegos fantasmales (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-etb-fuegos-fantasmales-espanol"
   },
@@ -1732,7 +1732,7 @@
   },
   "10112687833417": {
    "available": false,
-   "price": 1067.0,
+   "price": 1066.0,
    "title": "Pokémon TCG - Case X6 Booster box Perfect Order (Español & Ingles)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-case-x6-booster-box-perfect-order-espanol-ingles"
   },
@@ -2842,7 +2842,7 @@
   },
   "9923522134345": {
    "available": false,
-   "price": 192.0,
+   "price": 191.0,
    "title": "Magic The Gathering - Play Booster Box Final Fantasy (Inglés)",
    "url": "https://www.jjcollection.es/products/magic-the-gathering-play-booster-box-final-fantasy-ingles"
   },
@@ -38507,7 +38507,7 @@
    "url": "https://metamorphcenter.com/products/caja-black-bolt-coreano"
   },
   "9719673946454": {
-   "available": true,
+   "available": false,
    "price": 79.95,
    "title": "Caja White Flare - Coreano",
    "url": "https://metamorphcenter.com/products/caja-white-flare-coreano"
@@ -51811,7 +51811,7 @@
    "url": "https://www.pokemillon.com/products/magic-sobre-secrets-of-strixhaven-play-booster"
   },
   "15318522822979": {
-   "available": true,
+   "available": false,
    "price": 30.9,
    "title": "Magic | Sobre Secrets of Strixhaven Collector Booster",
    "url": "https://www.pokemillon.com/products/magic-sobre-secrets-of-strixhaven-collector-booster"
@@ -54134,13 +54134,13 @@
   },
   "15362802385219": {
    "available": true,
-   "price": 69.9,
+   "price": 59.9,
    "title": "Caja Figura Mewtwo Celebraciones 30 Aniversario | Celebrations 30th Figure",
    "url": "https://www.pokemillon.com/products/caja-figura-mewtwo-celebraciones-30-aniversario-celebrations-30th"
   },
   "15362803237187": {
    "available": true,
-   "price": 65.9,
+   "price": 59.9,
    "title": "Caja Figura Mew Celebraciones 30 Aniversario | Celebrations 30th Figure",
    "url": "https://www.pokemillon.com/products/caja-figura-mew-30th"
   },
@@ -58829,6 +58829,12 @@
    "price": 34.9,
    "title": "Topps Value Box Fórmula 1 Composite (8 Sobres) 2026",
    "url": "https://www.pokemillon.com/products/topps-value-box-formula-1-composite-8-sobres-2026"
+  },
+  "15520318849347": {
+   "available": false,
+   "price": 199.0,
+   "title": "Panini Grand Theft Auto GTA VI Hobby Box 2026",
+   "url": "https://www.pokemillon.com/products/panini-grand-theft-auto-gta-vi-hobby-box-2026"
   },
   "7430823411958": {
    "available": false,
@@ -72699,7 +72705,7 @@
    "url": "https://www.relictcg.com/products/display-pokemon-mega-evolution-regne-delta-me06-fr"
   },
   "16673252311385": {
-   "available": true,
+   "available": false,
    "price": 25.0,
    "title": "Road to Nationals Flesh and Blood - 2027 - 10 Jan 2027",
    "url": "https://www.relictcg.com/products/road-to-nationals-2027"
