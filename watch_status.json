@@ -140,7 +140,7 @@
    "url": "https://www.pokemillon.com/products/ultra-premium-30th-espeon"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "watch",
    "price": 409.9,
@@ -548,7 +548,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 63.0,
+   "price": 62.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Binder collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-binder-collection-espanol"
@@ -1180,7 +1180,7 @@
    "kind": "anniv",
    "price": 24.95,
    "shop": "Metamorph Center",
-   "title": "Caja Pokémon Day 2026 30 Aniversario – Español",
+   "title": "Caja Pokémon Day 2026 30 Aniversario - Español",
    "url": "https://metamorphcenter.com/products/caja-pokemon-day-2026-coleccion-especial-30-aniversario-espanol"
   },
   {
@@ -1189,7 +1189,7 @@
    "kind": "anniv",
    "price": 40.0,
    "shop": "Metamorph Center",
-   "title": "Caja Pokémon Day 2026 30 Aniversario – Inglés",
+   "title": "Caja Pokémon Day 2026 30 Aniversario - Inglés",
    "url": "https://metamorphcenter.com/products/caja-pokemon-day-2026-30-aniversario-ingles"
   },
   {
@@ -2147,7 +2147,7 @@
    "url": "https://www.relictcg.com/products/deck-pokemon-combat-celebrations-30-ans-mentali-fr"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 45.0,
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-28T08:52:19+00:00"
+ "updated": "2026-12-28T19:56:04+00:00"
 }
