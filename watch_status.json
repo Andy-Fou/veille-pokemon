@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 274.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 274.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -566,7 +566,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Greninja Ex Box | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-greninja-ex-box-espanol"
@@ -602,7 +602,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Sylveon Ex Box | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-sylveon-ex-box-espanol"
@@ -638,7 +638,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration battle deck Espeon Ex | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-battle-deck-espeon-ex-espanol"
@@ -647,7 +647,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 37.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration battle deck Umbreon Ex | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-battle-deck-umbreon-ex-espanol"
@@ -1859,7 +1859,7 @@
    "url": "https://www.pokemillon.com/products/case-6-first-partner-series-3-primer-companero-30-aniversario-espanol"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
    "price": 209.0,
@@ -1931,7 +1931,7 @@
    "url": "https://www.pokemillon.com/products/first-partner-serie-3-oscuridad-absoluta-pitch-black"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 49.9,
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-27T21:02:38+00:00"
+ "updated": "2026-12-28T01:23:40+00:00"
 }
