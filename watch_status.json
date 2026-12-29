@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 272.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 273.0,
+   "price": 272.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -1424,7 +1424,7 @@
    "price": null,
    "shop": "Philibert",
    "title": "Pokémon 30 ans - Mini Tin",
-   "url": "https://www.philibertnet.com/fr/pokemon/183080-pokemon-30-ans-mini-tin-0196214146297.html"
+   "url": "https://www.philibertnet.com/fr/pokemon/183080-pokemon-30-ans-mini-tin-196214146297.html"
   },
   {
    "available": null,
@@ -1931,7 +1931,7 @@
    "url": "https://www.pokemillon.com/products/first-partner-serie-3-oscuridad-absoluta-pitch-black"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
    "price": 49.9,
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-29T10:41:52+00:00"
+ "updated": "2026-12-29T18:41:42+00:00"
 }
