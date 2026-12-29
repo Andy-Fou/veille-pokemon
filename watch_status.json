@@ -548,7 +548,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 62.0,
+   "price": 63.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Binder collection | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-binder-collection-espanol"
@@ -1814,7 +1814,7 @@
    "url": "https://www.pokemillon.com/products/caja-knock-out-collection-celebraciones-30-aniversario-celebrations-30th"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "anniv",
    "price": 129.9,
@@ -1889,7 +1889,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 112.9,
+   "price": 109.9,
    "shop": "Pokemillon",
    "title": "Espeon ex and Umbreon ex Deck Pokémon 30th Anniversary",
    "url": "https://www.pokemillon.com/products/premium-deck-pokemon-30th-anniversary"
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-28T19:56:04+00:00"
+ "updated": "2026-12-29T02:52:54+00:00"
 }
