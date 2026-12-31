@@ -494,7 +494,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 71.0,
+   "price": 70.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Elite Trainer Box 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-elite-trainer-box-30th-celebration-ingles"
@@ -512,7 +512,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 35.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - First Partner Illustration Collection Series 2 (Inglés y Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-2-30th-anniversary-ingles-espanol"
@@ -521,7 +521,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 36.0,
+   "price": 35.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - First Partners Illustration Collection - Series 1 - 30th Anniversary (Ingles & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol"
@@ -2507,7 +2507,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-2-collection-autocollant-30e-anniversaire-me05-5-noadkoko-et-lucario"
   },
   {
-   "available": false,
+   "available": true,
    "country": "FR",
    "kind": "anniv",
    "price": 74.9,
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-31T09:09:52+00:00"
+ "updated": "2026-12-31T17:23:39+00:00"
 }
