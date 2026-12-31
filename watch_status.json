@@ -134,16 +134,16 @@
    "available": true,
    "country": "ES",
    "kind": "watch",
-   "price": 409.9,
+   "price": 404.9,
    "shop": "Pokemillon",
    "title": "Ultra Premium Espeon Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ultra-premium-30th-espeon"
   },
   {
-   "available": false,
+   "available": true,
    "country": "ES",
    "kind": "watch",
-   "price": 409.9,
+   "price": 423.9,
    "shop": "Pokemillon",
    "title": "Ultra Premium Umbreon Celebraciones 30 Aniversario | Celebrations 30th",
    "url": "https://www.pokemillon.com/products/ultra-premium-umbreon-30th"
@@ -1814,7 +1814,7 @@
    "url": "https://www.pokemillon.com/products/caja-knock-out-collection-celebraciones-30-aniversario-celebrations-30th"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 129.9,
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-30T21:13:59+00:00"
+ "updated": "2026-12-31T01:47:15+00:00"
 }
