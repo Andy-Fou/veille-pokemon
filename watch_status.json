@@ -35,7 +35,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 271.0,
+   "price": 270.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection Day | Espeon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-espeon-ex-ingles-espanol"
@@ -44,7 +44,7 @@
    "available": false,
    "country": "ES",
    "kind": "watch",
-   "price": 271.0,
+   "price": 270.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Ultra Premium Collection Night | Umbreon ex (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-umbreon-ex-ingles-espanol-copia"
@@ -503,7 +503,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 55.0,
+   "price": 54.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Figure Collection Mew 30th Celebration (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-figure-collection-mew-espanol"
@@ -539,7 +539,7 @@
    "available": true,
    "country": "ES",
    "kind": "anniv",
-   "price": 109.0,
+   "price": 108.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Mega Gardevoir ex Premium Poster Collection (ES-LA)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-first-partners-illustration-collection-series-1-30th-anniversary-ingles-espanol-copia"
@@ -557,7 +557,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 55.0,
+   "price": 54.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG — 30th Celebration Figure Collection Mewtwo | (Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-30th-celebration-figure-collection-mewtwo-espanol"
@@ -1007,7 +1007,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 40.0,
+   "price": 39.0,
    "shop": "Masterset",
    "title": "Pokémon - Pokebox - 30e Anniversaire - Amphinobi-ex",
    "url": "https://masterset.store/products/pok-mon-pokebox-30e-anniversaire-amphinobi-ex"
@@ -1016,7 +1016,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 40.0,
+   "price": 39.0,
    "shop": "Masterset",
    "title": "Pokémon - Pokebox - 30e Anniversaire - Nymphali-ex",
    "url": "https://masterset.store/products/pok-mon-pokebox-30e-anniversaire-nymphali-ex"
@@ -1025,7 +1025,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 27.0,
+   "price": 26.0,
    "shop": "Masterset",
    "title": "Pokémon – Blind box Palmsize Wonders First Partner 30th Anniversary",
    "url": "https://masterset.store/products/pokemon-blind-box-palmsize-wonders-first-partner-30th-anniversary"
@@ -1034,7 +1034,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 77.0,
+   "price": 76.0,
    "shop": "Masterset",
    "title": "Ultra Pro - Zip PRO-Binder 12 cases - MTG 30th Anniv.",
    "url": "https://masterset.store/products/ultra-pro-zip-pro-binder-12-cases-mtg-30th-anniv"
@@ -1079,7 +1079,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 64.0,
+   "price": 63.0,
    "shop": "Masterset",
    "title": "[LIMITE 1] Pokémon - Coffret Collection Classeur - 30e Anniversaire",
    "url": "https://masterset.store/products/pok-mon-coffret-collection-classeur-30e-anniversaire"
@@ -1151,7 +1151,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 40.0,
+   "price": 39.0,
    "shop": "Masterset",
    "title": "[Limite de 1] [1 au choix] Pokémon - Coffret 4 boosters - 30e Anniversaire - Amphinobi-ex ou Nymphali-ex",
    "url": "https://masterset.store/products/limite-de-1-1-au-choix-pokemon-coffret-4-boosters-30e-anniversaire-amphinobi-ex-ou-nymphali-ex"
@@ -1859,7 +1859,7 @@
    "url": "https://www.pokemillon.com/products/case-6-first-partner-series-3-primer-companero-30-aniversario-espanol"
   },
   {
-   "available": true,
+   "available": false,
    "country": "ES",
    "kind": "anniv",
    "price": 209.0,
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-31T01:47:15+00:00"
+ "updated": "2026-12-31T09:09:52+00:00"
 }
