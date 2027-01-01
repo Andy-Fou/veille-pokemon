@@ -485,7 +485,7 @@
    "available": false,
    "country": "ES",
    "kind": "anniv",
-   "price": 43.0,
+   "price": 44.0,
    "shop": "JJ Collection",
    "title": "Pokémon TCG - Booster Bundle 30th Celebration (Inglés & Español)",
    "url": "https://www.jjcollection.es/products/pokemon-tcg-booster-bundle-30th-celebration-ingles-espanol"
@@ -1115,7 +1115,7 @@
    "available": false,
    "country": "FR",
    "kind": "anniv",
-   "price": 109.0,
+   "price": 108.0,
    "shop": "Masterset",
    "title": "[Limite 1] Pokemon - ETB (Coffret dresseur d'élite) - 30e Anniversaire (+Acrylique)",
    "url": "https://masterset.store/products/pokemon-etb-coffret-dresseur-d-lite-30e-anniversaire"
@@ -2498,7 +2498,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 59.9,
@@ -2525,7 +2525,7 @@
    "url": "https://tradingcardsxxx.fr/products/pokemon-lot-de-6-boosters-me05-5-30e-anniversaire"
   },
   {
-   "available": true,
+   "available": false,
    "country": "FR",
    "kind": "anniv",
    "price": 29.9,
@@ -2570,5 +2570,5 @@
    "url": "https://tradingcardsxxx.fr/products/sv-pokemon-display-de-10-mini-tin-me05-5-30e-anniversaire"
   }
  ],
- "updated": "2026-12-31T22:52:01+00:00"
+ "updated": "2027-01-01T03:40:43+00:00"
 }
